@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/americandreamw1/betguard-daily-board/schema/research-board.v1.json",
+  "title": "BetGuard daily research board",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "date", "generatedAt", "slate", "ranked", "slips", "caveat"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "Slate date in America/New_York, YYYY-MM-DD" },
+    "generatedAt": { "type": "string", "format": "date-time" },
+    "slate": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["away", "home", "tipoffEt", "notes"],
+        "properties": {
+          "away": { "type": "string", "minLength": 2, "maxLength": 5 },
+          "home": { "type": "string", "minLength": 2, "maxLength": 5 },
+          "tipoffEt": { "type": "string" },
+          "notes": { "type": "string" }
+        }
+      }
+    },
+    "ranked": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/rankedPick" }
+    },
+    "slips": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/slip" }
+    },
+    "caveat": { "type": "string", "minLength": 20 }
+  },
+  "$defs": {
+    "side": { "type": "string", "enum": ["More", "Less"] },
+    "stat": { "type": "string", "enum": ["PTS", "REB", "AST", "PRA", "PR", "PA", "RA", "3PM", "STL", "BLK", "BS", "TO", "FS"] },
+    "lineSource": {
+      "type": "string",
+      "pattern": "^(PrizePicks|estimated|sportsbook:.+)$",
+      "description": "PrizePicks, estimated (never present as posted), or sportsbook:<book>"
+    },
+    "rankedPick": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rank", "player", "team", "opp", "game", "stat", "side", "line", "lineSource", "rating", "hitPct", "reasons", "risk"],
+      "properties": {
+        "rank": { "type": "integer", "minimum": 1 },
+        "player": { "type": "string", "minLength": 3 },
+        "team": { "type": "string", "minLength": 2, "maxLength": 5 },
+        "opp": { "type": "string", "minLength": 2, "maxLength": 5 },
+        "game": { "type": "string" },
+        "stat": { "$ref": "#/$defs/stat" },
+        "side": { "$ref": "#/$defs/side" },
+        "line": { "type": "number" },
+        "lineSource": { "$ref": "#/$defs/lineSource" },
+        "rating": { "type": "number", "minimum": 1, "maximum": 10 },
+        "hitPct": { "type": "number", "minimum": 0, "maximum": 100, "description": "Estimated hit chance, 0–100" },
+        "reasons": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "risk": { "type": "string" }
+      }
+    },
+    "slip": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "type", "legs", "fullSlipHitPct", "notes", "correlations"],
+      "properties": {
+        "name": { "type": "string" },
+        "type": { "type": "string", "enum": ["Power", "Flex"] },
+        "legs": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["player", "team", "stat", "side", "line", "hitPct"],
+            "properties": {
+              "player": { "type": "string" },
+              "team": { "type": "string" },
+              "stat": { "$ref": "#/$defs/stat" },
+              "side": { "$ref": "#/$defs/side" },
+              "line": { "type": "number" },
+              "hitPct": { "type": "number", "minimum": 0, "maximum": 100 }
+            }
+          }
+        },
+        "fullSlipHitPct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "notes": { "type": "string" },
+        "correlations": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
