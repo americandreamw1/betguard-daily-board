@@ -1,247 +1,304 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-01",
-  "generatedAt": "2026-12-01T22:55:11Z",
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T06:55:00Z",
   "slate": [
     {
-      "away": "IND",
-      "home": "CLE",
+      "away": "MEM",
+      "home": "DET",
       "tipoffEt": "7:00 PM",
-      "notes": "CLE -2.5, 235.5 (DraftKings). Evan Mobley out (toe). Official 5:00 PM ET NBA report lists Tyrese Haliburton Probable (hamstring); ESPN's injury status is mixed (Out flag, Probable comment) — confirm closer to tip. T.J. McConnell questionable; James Harden questionable (illness)."
+      "notes": "DET -7.5, O/U 217.5. MEM back-to-back; Edey, Boozer, Grant, Pippen Jr., Jackson out (ESPN). DET: Duren out, Cade Cunningham questionable."
     },
     {
-      "away": "MEM",
+      "away": "DEN",
       "home": "PHI",
       "tipoffEt": "7:00 PM",
-      "notes": "PHI -3.5, 224.5. Jaylen Brown out (hamstring). Memphis missing Zach Edey, Jerami Grant, Cameron Boozer (all out). Isaiah Stewart questionable."
+      "notes": "DEN -6.5, O/U 226.5. PHI back-to-back; Jaylen Brown out. Christian Braun questionable (illness)."
     },
     {
-      "away": "ATL",
-      "home": "MIA",
+      "away": "CHA",
+      "home": "BOS",
       "tipoffEt": "7:30 PM",
-      "notes": "MIA -3.5, 235.5. Giannis Antetokounmpo probable (leg tightness). CJ McCollum out (calf) for Atlanta; Nickeil Alexander-Walker questionable (illness). Pelle Larsson questionable."
+      "notes": "BOS -12.5, O/U 206.5. CHA without Knueppel and Schroder."
+    },
+    {
+      "away": "ORL",
+      "home": "DAL",
+      "tipoffEt": "8:00 PM",
+      "notes": "DAL -1.5, O/U 218.5. ORL without Banchero, Isaac, Penda; DAL without Lively, Sasser; Caleb Martin doubtful."
     },
     {
       "away": "NY",
-      "home": "CHI",
+      "home": "MIL",
       "tipoffEt": "8:00 PM",
-      "notes": "NY -8.5, 221.5. Knicks without Josh Hart, Andre Drummond and Jordan Clarkson (all out). Norman Powell out for Chicago; Josh Giddey available. Large spread — late-game minutes risk if it gets away."
+      "notes": "NY -8.5, O/U 221.5. NY back-to-back; Hart, Clarkson, Drummond out (ESPN). MIL: Turner out, Jaquez questionable."
+    },
+    {
+      "away": "LAL",
+      "home": "NO",
+      "tipoffEt": "8:00 PM",
+      "notes": "LAL -9.5, O/U 229.5. NO: Jones, Mathurin, Missi questionable; Murphy probable; Dejounte Murray out. LAL: Thybulle questionable."
+    },
+    {
+      "away": "BKN",
+      "home": "OKC",
+      "tipoffEt": "8:00 PM",
+      "notes": "OKC -11.5, O/U 221.5. OKC without Holmgren, Jalen Williams, Wallace, Jaylin Williams, Sorber; Mara and Topic reportedly back. BKN without Traore, Wagner."
+    },
+    {
+      "away": "IND",
+      "home": "ATL",
+      "tipoffEt": "8:00 PM",
+      "notes": "ATL -6.5, O/U 229.5. Both on a back-to-back. IND: Haliburton out (rest, ESPN). ATL: McCollum, Landale, Gueye, Newell, Veesaar out (ESPN)."
     },
     {
       "away": "TOR",
-      "home": "HOU",
-      "tipoffEt": "8:30 PM",
-      "notes": "HOU -6.5, 214.5 (lowest total on the slate). Kawhi Leonard and RJ Barrett out for Toronto. Fred VanVleet out (rest) for Houston. Scottie Barnes scored 41 in his last game."
+      "home": "SA",
+      "tipoffEt": "8:00 PM",
+      "notes": "SA -12.5, O/U 216.5. TOR back-to-back without Kawhi Leonard and RJ Barrett. SA: Castle, Harris out; Champagnie questionable."
     },
     {
-      "away": "LAC",
+      "away": "SAC",
       "home": "PHX",
       "tipoffEt": "9:00 PM",
-      "notes": "PHX -6.5, 222.5. Bradley Beal out for the Clippers; Mark Williams out (shoulder) for Phoenix."
-    },
-    {
-      "away": "UTAH",
-      "home": "GS",
-      "tipoffEt": "10:00 PM",
-      "notes": "GS -4.5, 216.5. Warriors without Stephen Curry, Jimmy Butler, Kristaps Porzingis and Moses Moody (all out); Brandin Podziemski and De'Anthony Melton questionable. Jazz without Lauri Markkanen and Jaren Jackson Jr."
+      "notes": "PHX -10.5, O/U 224.5. PHX back-to-back; Mark Williams out. SAC: LaVine, Simmons out."
     },
     {
       "away": "MIN",
-      "home": "POR",
-      "tipoffEt": "11:00 PM",
-      "notes": "POR -2.5, 216.5. Minnesota without Anthony Edwards and LaMelo Ball (both out). Portland without Damian Lillard, Shaedon Sharpe and Robert Williams III; Deni Avdija questionable (quad)."
+      "home": "LAC",
+      "tipoffEt": "10:30 PM",
+      "notes": "MIN -4.5, O/U 216.5. Both on a back-to-back. MIN without Edwards, Ball, DiVincenzo, Clark (ESPN). LAC without Beal (ESPN)."
     }
   ],
   "ranked": [
     {
       "rank": 1,
-      "player": "Davion Mitchell",
-      "team": "MIA",
-      "opp": "ATL",
-      "game": "ATL @ MIA",
+      "player": "Cedric Coward",
+      "team": "MEM",
+      "opp": "DET",
+      "game": "MEM @ DET",
       "stat": "PTS",
       "side": "More",
-      "line": 13.5,
-      "lineSource": "PrizePicks",
-      "rating": 8,
-      "hitPct": 69,
-      "reasons": [
-        "Last 10 (ESPN): 14, 12, 20, 14, 24, 16, 15, 22, 19, 17 — cleared 13.5 in 9 of 10 (avg 17.3).",
-        "Posted PrizePicks points line is 13.5 (same number on Underdog and Dabble in the morning snapshot; DraftKings Pick6 was 14.5).",
-        "Giannis is only probable (leg tightness), not a confirmed absence, so this is a role-stable line rather than a blow-up usage bet."
-      ],
-      "risk": "Low"
-    },
-    {
-      "rank": 2,
-      "player": "Dyson Daniels",
-      "team": "ATL",
-      "opp": "MIA",
-      "game": "ATL @ MIA",
-      "stat": "REB",
-      "side": "More",
-      "line": 7.5,
+      "line": 14.5,
       "lineSource": "PrizePicks",
       "rating": 8,
       "hitPct": 68,
       "reasons": [
-        "Last 10 (ESPN): 9, 6, 14, 8, 10, 10, 9, 6, 10, 9 — cleared 7.5 in 8 of 10 (avg 9.1).",
-        "CJ McCollum is out (calf), which should keep Daniels on the floor and in the glass mix.",
-        "Nickeil Alexander-Walker is questionable (illness); if he sits, Atlanta's wing minutes consolidate further."
+        "Last 10 (ESPN): 24, 16, 22, 14, 16, 23, 19, 20, 18, 23 - cleared 14.5 in 9 of 10 (avg 19.5); 29.2 min/g.",
+        "Posted PrizePicks line 14.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "Memphis frontcourt/creators out per ESPN: Zach Edey, Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson (MEM had not yet submitted to the official 1:30 AM report).",
+        "Detroit without Jalen Duren (out); Cade Cunningham upgraded to questionable on the official report."
       ],
-      "risk": "Low"
+      "risk": "Medium - MEM on a back-to-back (won at PHI Dec 1, Coward 24 pts) vs a DET -7.5 favorite; blowout could trim minutes."
     },
     {
-      "rank": 3,
-      "player": "Scottie Barnes",
-      "team": "TOR",
-      "opp": "HOU",
-      "game": "TOR @ HOU",
-      "stat": "PTS",
-      "side": "More",
-      "line": 25.5,
-      "lineSource": "PrizePicks",
-      "rating": 8,
-      "hitPct": 64,
-      "reasons": [
-        "Last 10 (ESPN): 41, 34, 31, 29, 20, 30, 17, 22, 29, 41 — cleared 25.5 in 7 of 10 (avg 29.4), including 41 in the most recent game.",
-        "Kawhi Leonard and RJ Barrett are both out, so Barnes should keep a heavy usage share.",
-        "Houston is a 6.5-point home favorite with the night's lowest total (214.5), so efficiency and pace are the main counters."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 4,
-      "player": "Amen Thompson",
-      "team": "HOU",
-      "opp": "TOR",
-      "game": "TOR @ HOU",
-      "stat": "PTS",
-      "side": "More",
-      "line": 16.5,
-      "lineSource": "PrizePicks",
-      "rating": 8,
-      "hitPct": 63,
-      "reasons": [
-        "Last 10 (ESPN): 22, 20, 18, 20, 22, 15, 26, 12, 19, 8 — cleared 16.5 in 7 of 10 (avg 18.2).",
-        "Fred VanVleet is out (rest), which has often opened a few more on-ball and transition touches for Thompson.",
-        "Toronto is shorthanded on the wing (Leonard, Barrett out), but the 214.5 total still caps raw scoring a bit."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 5,
-      "player": "Alperen Sengun",
-      "team": "HOU",
-      "opp": "TOR",
-      "game": "TOR @ HOU",
-      "stat": "PTS",
-      "side": "More",
-      "line": 19.5,
-      "lineSource": "PrizePicks",
-      "rating": 8,
-      "hitPct": 63,
-      "reasons": [
-        "Last 10 (ESPN): 27, 21, 23, 20, 28, 7, 23, 19, 43, 19 — cleared 19.5 in 7 of 10 (avg 23.0).",
-        "This PrizePicks number was still 19.5 on GetOdds at 5:37 PM ET.",
-        "The 7-point dud and two 19s keep this from a higher rating, and the low game total is a modest headwind."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 6,
-      "player": "Karl-Anthony Towns",
-      "team": "NY",
-      "opp": "CHI",
-      "game": "NY @ CHI",
-      "stat": "PRA",
-      "side": "More",
-      "line": 39.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 62,
-      "reasons": [
-        "Last 10 (ESPN) PRA: 42, 33, 29, 48, 38, 40, 48, 43, 40, 40 — cleared 39.5 in 7 of 10 (avg 40.1).",
-        "Josh Hart and Andre Drummond are out, so Towns should see more work on the glass and as a short-roll option.",
-        "New York is a 8.5-point favorite — if the game breaks open, late-quarter counting stats can shrink."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 7,
-      "player": "Cedric Coward",
-      "team": "MEM",
-      "opp": "PHI",
-      "game": "MEM @ PHI",
-      "stat": "PTS",
-      "side": "More",
-      "line": 17,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 59,
-      "reasons": [
-        "Last 10 (ESPN): 16, 22, 14, 16, 23, 19, 20, 18, 23, 14 — cleared 17 in 6 of 10 (avg 18.5).",
-        "Zach Edey, Jerami Grant and Cameron Boozer are all out, which should keep Coward in a featured wing role.",
-        "Six-of-ten is only a modest raw edge; Philadelphia is a home favorite, so efficiency can swing."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 8,
-      "player": "Jalen Johnson",
-      "team": "ATL",
-      "opp": "MIA",
-      "game": "ATL @ MIA",
-      "stat": "REB",
-      "side": "More",
-      "line": 9.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 58,
-      "reasons": [
-        "Last 10 (ESPN): 12, 12, 11, 6, 12, 11, 11, 7, 7, 7 — cleared 9.5 in 6 of 10 (avg 9.6).",
-        "CJ McCollum is out; a 235.5 total helps the raw rebound pool.",
-        "Three straight 7-board games in this sample keep the edge modest. Same-game overlap with Daniels if both are used."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 9,
-      "player": "Ayo Dosunmu",
-      "team": "MIN",
-      "opp": "POR",
-      "game": "MIN @ POR",
-      "stat": "PTS",
-      "side": "More",
-      "line": 19.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 59,
-      "reasons": [
-        "Last 10 (ESPN): 34, 27, 16, 23, 19, 6, 30, 8, 24, 18 — cleared 19.5 in 5 of 10 (avg 20.5), with two single-digit duds.",
-        "Anthony Edwards and LaMelo Ball are both out, which is a real usage bump — the raw 5-of-10 understates the spot if that holds.",
-        "The volatility (6 and 8-point games) is why this is not higher. Deni Avdija is questionable for Portland."
-      ],
-      "risk": "Medium"
-    },
-    {
-      "rank": 10,
-      "player": "Keyonte George",
-      "team": "UTAH",
-      "opp": "GS",
-      "game": "UTAH @ GS",
+      "rank": 2,
+      "player": "Zion Williamson",
+      "team": "NO",
+      "opp": "LAL",
+      "game": "LAL @ NO",
       "stat": "PTS",
       "side": "More",
       "line": 21.5,
       "lineSource": "PrizePicks",
-      "rating": 6,
-      "hitPct": 57,
+      "rating": 8,
+      "hitPct": 66,
       "reasons": [
-        "Last 10 (ESPN): 32, 25, 14, 15, 14, 30, 30, 13, 27, 13 — cleared 21.5 in 5 of 10 (avg 21.3).",
-        "Lauri Markkanen and Jaren Jackson Jr. are out, so George should keep the primary creation role.",
-        "Golden State is also shorthanded (Curry, Butler, Porzingis, Moody out), but a 5-of-10 hit rate is only a small edge even with the usage bump."
+        "Last 10 (ESPN): 34, 25, 25, 22, 24, 16, 24, 22, 29, 25 - over 21.5 in 9 of 10 (avg 24.6); 32.8 min/g.",
+        "Posted PrizePicks line 21.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "Highest total on the slate (229.5, DraftKings via ESPN). Official 1:30 AM report: Herbert Jones, Bennedict Mathurin, Yves Missi questionable; Trey Murphy III probable; Dejounte Murray out - usage stays concentrated.",
+        "Zion is not on the injury report; NO rested Dec 1."
       ],
-      "risk": "Medium"
+      "risk": "Medium - LAL -9.5; a lopsided game can cut Zion's fourth quarter."
+    },
+    {
+      "rank": 3,
+      "player": "Ajay Mitchell",
+      "team": "OKC",
+      "opp": "BKN",
+      "game": "BKN @ OKC",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 18.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 64,
+      "reasons": [
+        "Last 10 (ESPN): 16, 24, 25, 12, 17, 8, 13, 14, 14, 12 - stayed under 18.5 in 8 of 10 (avg 15.5).",
+        "PrizePicks 18.5 per the GetOdds public props feed (updated 1:49 AM ET); FanDuel 18.5 over -104 / under -128, Pinnacle no-vig over 48.1% - market leans under.",
+        "OKC -11.5 (DraftKings via ESPN): blowout script limits starter minutes; Aday Mara and Nikola Topic reported back (X/Thunder news), adding rotation bodies."
+      ],
+      "risk": "Medium - OKC still missing Holmgren, Jalen Williams, Cason Wallace, Jaylin Williams; a usage spike is the main path to the over."
+    },
+    {
+      "rank": 4,
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "opp": "DEN",
+      "game": "DEN @ PHI",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 27.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 62,
+      "reasons": [
+        "Last 10 (ESPN): 29, 17, 14, 30, 22, 17, 24, 27, 27, 24 - under 27.5 in 8 of 10 (avg 23.1); season 25.1.",
+        "Posted PrizePicks line 27.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "PHI on a back-to-back (lost 97-103 to MEM on Dec 1; Maxey 29) and LeBron/Embiid share the load."
+      ],
+      "risk": "Medium-High - Jaylen Brown out (hamstring) raises Maxey's usage and DEN-PHI total is 226.5; Maxey has a 30+ ceiling."
+    },
+    {
+      "rank": 5,
+      "player": "Wendell Carter Jr.",
+      "team": "ORL",
+      "opp": "DAL",
+      "game": "ORL @ DAL",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 11.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "Last 10 (ESPN): 11, 17, 9, 9, 8, 15, 10, 12, 9, 8 - under 11.5 in 7 of 10 (avg 10.8).",
+        "PrizePicks 11.5 per the GetOdds public props feed (updated 1:49 AM ET); Pinnacle hangs 10.5 (no-vig over 50%), so the PrizePicks number sits a point above the sharp line."
+      ],
+      "risk": "Medium - Banchero out (ankle) frees touches, and DAL is thin up front (Lively out, Caleb Martin doubtful)."
+    },
+    {
+      "rank": 6,
+      "player": "Dyson Daniels",
+      "team": "ATL",
+      "opp": "IND",
+      "game": "IND @ ATL",
+      "stat": "REB",
+      "side": "More",
+      "line": 7.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 63,
+      "reasons": [
+        "Last 10 (ESPN): 10, 9, 6, 14, 8, 10, 10, 9, 6, 10 rebounds - over 7.5 in 8 of 10 (avg 9.2); 33.7 min/g.",
+        "Posted PrizePicks line 7.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "ATL frontcourt depth thin per ESPN: Jock Landale, Mouhamed Gueye, Asa Newell, Henri Veesaar out (plus CJ McCollum). Total 229.5 = lots of misses to rebound."
+      ],
+      "risk": "Medium - both teams on a back-to-back; IND's Ivica Zubac (10.1 rpg) competes for boards. Both clubs had not yet submitted to the 1:30 AM report."
+    },
+    {
+      "rank": 7,
+      "player": "Julius Randle",
+      "team": "BKN",
+      "opp": "OKC",
+      "game": "BKN @ OKC",
+      "stat": "PTS",
+      "side": "More",
+      "line": 19.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10 (ESPN): 20, 28, 21, 28, 29, 27, 17, 33, 22, 17 - over 19.5 in 8 of 10 (avg 24.2); 33.5 min/g.",
+        "Posted PrizePicks line 19.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "BKN missing Nolan Traore and Moritz Wagner (official report), keeping Randle's usage high; OKC defense is without Holmgren, Jalen Williams and Cason Wallace."
+      ],
+      "risk": "Medium-High - OKC -11.5; if Brooklyn gets buried Randle could sit the fourth."
+    },
+    {
+      "rank": 8,
+      "player": "Anthony Black",
+      "team": "ORL",
+      "opp": "DAL",
+      "game": "ORL @ DAL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 11.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10 (ESPN): 7, 5, 14, 13, 15, 20, 5, 22, 26, 18 - over 11.5 in 7 of 10 (avg 14.5); 35-37 min in 3 of last 4.",
+        "PrizePicks 11.5 per the GetOdds public props feed (updated 1:49 AM ET); FanDuel over -136, Pinnacle no-vig over 52.7%.",
+        "Banchero, Jonathan Isaac, Noah Penda out for ORL (official report) - Black's role has grown."
+      ],
+      "risk": "Medium - low-floor scorer (three games of 5-7 in the last 10)."
+    },
+    {
+      "rank": 9,
+      "player": "Naz Reid",
+      "team": "CHA",
+      "opp": "BOS",
+      "game": "CHA @ BOS",
+      "stat": "PTS",
+      "side": "More",
+      "line": 15.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 59,
+      "reasons": [
+        "Last 10 (ESPN): 16, 27, 18, 24, 12, 23, 17, 16, 25, 14 - over 15.5 in 8 of 10 (avg 19.2); 35-39 min in 4 of last 5.",
+        "PrizePicks 15.5 in both the PrizePicks NBA page and GetOdds feed; Pinnacle no-vig over 50.6%.",
+        "Kon Knueppel and Dennis Schroder out (official report) - Reid is a top option."
+      ],
+      "risk": "Medium-High - lowest total on the slate (206.5) and BOS -12.5; blowout minutes risk."
+    },
+    {
+      "rank": 10,
+      "player": "Darius Garland",
+      "team": "LAC",
+      "opp": "MIN",
+      "game": "MIN @ LAC",
+      "stat": "AST",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 58,
+      "reasons": [
+        "Last 10 (ESPN): 7, 8, 9, 4, 8, 2, 5, 7, 7, 7 assists - over 6.5 in 7 of 10 (avg 6.4); 33.1 min/g.",
+        "Posted PrizePicks line 6.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "Bradley Beal out for LAC (ESPN) leaves Garland as the primary creator; MIN without Anthony Edwards, LaMelo Ball, Donte DiVincenzo (ESPN)."
+      ],
+      "risk": "Medium - both teams on a back-to-back; LAC/MIN had not submitted to the 1:30 AM report; 7-assist outcomes sit right on the line."
+    },
+    {
+      "rank": 11,
+      "player": "Victor Wembanyama",
+      "team": "SA",
+      "opp": "TOR",
+      "game": "TOR @ SA",
+      "stat": "PTS",
+      "side": "More",
+      "line": 30.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 56,
+      "reasons": [
+        "Last 10 (ESPN): 40, 25, 44, 50, 32, 25, 26, 12, 32, 40 - over 30.5 in 6 of 10 (avg 32.6).",
+        "Posted PrizePicks line 30.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET).",
+        "Stephon Castle and Tobias Harris out (official report) - more shots for Wemby; SA rested since Nov 29 while TOR is on a back-to-back without Kawhi Leonard and RJ Barrett."
+      ],
+      "risk": "High - SA -12.5 means a blowout could cap him near 30 minutes; volatile game log (12 to 50)."
+    },
+    {
+      "rank": 12,
+      "player": "Jalen Brunson",
+      "team": "NY",
+      "opp": "MIL",
+      "game": "NY @ MIL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 26.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "Last 10 (ESPN): 27, 20, 27, 19, 22, 30, 21, 31, 28, 33 - over 26.5 in 6 of 10 (avg 25.8); 35.6 min/g.",
+        "Posted PrizePicks line 26.5 from the PrizePicks NBA page (prizepicks.com/sport/nba, 'Updated 1 minute ago', fetched ~1:52 AM ET) (was 25.5 in an earlier snapshot).",
+        "Josh Hart and Jordan Clarkson out for NY (ESPN); MIL is 4-18 and missing Myles Turner."
+      ],
+      "risk": "High - NY on a back-to-back and -8.5 favorite; line already moved up a point."
     }
   ],
   "slips": [
@@ -250,45 +307,47 @@
       "type": "Power",
       "legs": [
         {
-          "player": "Davion Mitchell",
-          "team": "MIA",
+          "player": "Cedric Coward",
+          "team": "MEM",
           "stat": "PTS",
           "side": "More",
-          "line": 13.5,
-          "hitPct": 69
+          "line": 14.5,
+          "hitPct": 68
         },
         {
-          "player": "Scottie Barnes",
-          "team": "TOR",
+          "player": "Zion Williamson",
+          "team": "NO",
           "stat": "PTS",
           "side": "More",
-          "line": 25.5,
+          "line": 21.5,
+          "hitPct": 66
+        },
+        {
+          "player": "Ajay Mitchell",
+          "team": "OKC",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 18.5,
           "hitPct": 64
-        },
-        {
-          "player": "Karl-Anthony Towns",
-          "team": "NY",
-          "stat": "PRA",
-          "side": "More",
-          "line": 39.5,
-          "hitPct": 62
         }
       ],
-      "fullSlipHitPct": 27.4,
-      "notes": "Three different games, no teammates or opposing players. Full-slip figure is the product of the per-leg estimates (69% × 64% × 62%), which assumes independence. Typical 3-pick Power payout is 5× — verify in the app. Not a recommendation to bet.",
-      "correlations": []
+      "fullSlipHitPct": 28.7,
+      "notes": "Product of per-leg estimates: 68% x 66% x 64% = 28.7%. Three different games, so the independence assumption is reasonable. All three lines are posted PrizePicks numbers.",
+      "correlations": [
+        "No same-game, teammate or opponent pairs."
+      ]
     },
     {
       "name": "5-pick Flex",
       "type": "Flex",
       "legs": [
         {
-          "player": "Davion Mitchell",
-          "team": "MIA",
+          "player": "Tyrese Maxey",
+          "team": "PHI",
           "stat": "PTS",
-          "side": "More",
-          "line": 13.5,
-          "hitPct": 69
+          "side": "Less",
+          "line": 27.5,
+          "hitPct": 62
         },
         {
           "player": "Dyson Daniels",
@@ -296,39 +355,40 @@
           "stat": "REB",
           "side": "More",
           "line": 7.5,
-          "hitPct": 68
+          "hitPct": 63
         },
         {
-          "player": "Scottie Barnes",
-          "team": "TOR",
+          "player": "Wendell Carter Jr.",
+          "team": "ORL",
           "stat": "PTS",
-          "side": "More",
-          "line": 25.5,
-          "hitPct": 64
+          "side": "Less",
+          "line": 11.5,
+          "hitPct": 61
         },
         {
-          "player": "Karl-Anthony Towns",
-          "team": "NY",
-          "stat": "PRA",
-          "side": "More",
-          "line": 39.5,
-          "hitPct": 62
-        },
-        {
-          "player": "Ayo Dosunmu",
-          "team": "MIN",
+          "player": "Julius Randle",
+          "team": "BKN",
           "stat": "PTS",
           "side": "More",
           "line": 19.5,
-          "hitPct": 59
+          "hitPct": 60
+        },
+        {
+          "player": "Darius Garland",
+          "team": "LAC",
+          "stat": "AST",
+          "side": "More",
+          "line": 6.5,
+          "hitPct": 58
         }
       ],
-      "fullSlipHitPct": 11,
-      "notes": "Product of the five per-leg estimates (69% × 68% × 64% × 62% × 59%) under an independence assumption that is already weaker because Mitchell and Daniels share ATL @ MIA. Typical 5-pick Flex pays if 3+ legs hit — verify the table in PrizePicks. Not a recommendation to bet.",
+      "fullSlipHitPct": 8.3,
+      "notes": "fullSlipHitPct = all 5 legs hit = 62% x 63% x 61% x 60% x 58% = 8.3% (independence assumed). Because a 5-pick Flex still pays with 3+ or 4+ correct, the same per-leg numbers give P(4+ hit) = 35.1% and P(3+ hit) = 69.6% (binomial-style sum over independent legs). Verify the current payout table in PrizePicks.",
       "correlations": [
-        "Same game: Davion Mitchell (MIA) and Dyson Daniels (ATL) — shared pace and blowout risk in ATL @ MIA."
+        "Five different games - no same-game, teammate or opponent pairs.",
+        "Randle (BKN) shares a game with Power-slip leg Ajay Mitchell (OKC) - cross-slip only."
       ]
     }
   ],
-  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Every line on this board is a posted PrizePicks number gathered from public pick'em listings on Tempo Odds (snapshot Tue Dec 1, 2026, 1:15 PM UTC / 8:15 AM ET). GetOdds still showed several of the same PrizePicks numbers at 5:37 PM ET, including Barnes 25.5 and Sengun 19.5 — but lines move, so confirm in the PrizePicks app before relying on a number. No estimated lines are included on this board. Form is each player's last 10 games played from ESPN game logs. Hit percentages start from that last-10 rate, are pulled toward 50%, then adjusted for injuries and matchup notes from the official NBA 5:00 PM ET injury report, ESPN, and DraftKings game spreads/totals on ESPN; they are not market-implied probabilities. Suggested-parlay full-slip percentages assume independent legs, which same-game combinations violate. Haliburton's status was inconsistent across sources at publish time. 21+ where legal."
+  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Lines were gathered around 1:50 AM ET Wed Dec 2, 2026 from the public PrizePicks NBA page and the GetOdds public props feed (PrizePicks, FanDuel, Pinnacle columns); every line on this board is a posted PrizePicks number - no estimated lines. Lines move, so confirm in the PrizePicks app. Form is each player's last 10 games from ESPN game logs. Injury info is from the official NBA 1:30 AM ET report (several teams NOT YET SUBMITTED) plus ESPN injury lists, which are preliminary at this hour. Hit percentages start from the last-10 rate, are pulled toward 50%, then adjusted for injuries, rest and spread/total context; they are not market-implied probabilities. Slip percentages assume independent legs. 21+ where legal."
 }
