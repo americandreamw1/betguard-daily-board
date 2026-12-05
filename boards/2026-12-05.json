@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T06:56:35Z",
+  "slate": [
+    {
+      "away": "BOS",
+      "home": "DET",
+      "tipoffEt": "7:30 PM",
+      "notes": "BOS 14-8 at DET 14-7. DraftKings: BOS -4.5, total 206.5. DET OUT: Cade Cunningham (knee), Jalen Duren (hamstring/ankle), Taurean Prince; Ebuka Okorie questionable. BOS has no injury listings."
+    },
+    {
+      "away": "MEM",
+      "home": "POR",
+      "tipoffEt": "10:00 PM",
+      "notes": "MEM 15-8 at POR 15-7. DraftKings: POR -3.5, total 224.5. POR on a back-to-back (beat UTAH Dec 4). POR OUT: Damian Lillard, Shaedon Sharpe, Vit Krejci, Yang Hansen; Jrue Holiday (shoulder) and Robert Williams III (illness) questionable. MEM OUT: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson, Richie Saunders."
+    }
+  ],
+  "ranked": [
+    {
+      "rank": 1,
+      "player": "Isaiah Joe",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "STL",
+      "side": "More",
+      "line": 0.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 8,
+      "hitPct": 67,
+      "reasons": [
+        "DraftKings posted 0.5 (over ~-238, ~66% no-vig)",
+        "At least 1 steal in 7 of his last 8 games (4,3,1,1,1,3,0,1)",
+        "Starting and playing 31-36 min with Cade Cunningham out"
+      ],
+      "risk": "Medium – single-event stat; one quiet night busts it"
+    },
+    {
+      "rank": 2,
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "BLK",
+      "side": "More",
+      "line": 0.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 8,
+      "hitPct": 66,
+      "reasons": [
+        "DraftKings posted 0.5 (over ~-239, ~66% no-vig)",
+        "Blocked a shot in 7 of last 10 (2,1,2,1,4,2,0,0,0,2)",
+        "Jalen Duren (ankle/hamstring) OUT, so more rim duty for Thompson; 29-38 min"
+      ],
+      "risk": "Medium – 0 blocks in 3 of the last 10"
+    },
+    {
+      "rank": 3,
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "REB",
+      "side": "Less",
+      "line": 2.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 63,
+      "reasons": [
+        "DraftKings posted 2.5 (under ~-186, ~61% no-vig)",
+        "2 or fewer rebounds in 7 of his last 10 (1,2,1,3,3,0,1,2,4,2)",
+        "Low 206.5 game total means fewer missed-shot chances"
+      ],
+      "risk": "Low-Medium – one long rebound can push it to 3"
+    },
+    {
+      "rank": 4,
+      "player": "Cam Spencer",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
+      "stat": "AST",
+      "side": "More",
+      "line": 4.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "DraftKings posted 4.5, down from a 5.5 open (over ~-155, ~57% no-vig)",
+        "5+ assists in 8 of last 10 (5,7,6,4,4,5,5,11,7,9)",
+        "Scotty Pippen Jr. OUT, so Spencer handles the ball; 224.5 total is the higher-pace game"
+      ],
+      "risk": "Medium – bench role, 21-30 min"
+    },
+    {
+      "rank": 5,
+      "player": "Derrick White",
+      "team": "BOS",
+      "opp": "DET",
+      "game": "BOS @ DET",
+      "stat": "3PM",
+      "side": "More",
+      "line": 1.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "DraftKings posted 1.5 (over ~-165, ~58% no-vig)",
+        "2+ threes in 8 of last 10 (4,2,2,2,2,2,0,1,4,3)",
+        "Steady 27-32 min starter; Boston at full health"
+      ],
+      "risk": "Medium – low game total; Detroit defends the arc well"
+    },
+    {
+      "rank": 6,
+      "player": "Donovan Clingan",
+      "team": "POR",
+      "opp": "MEM",
+      "game": "MEM @ POR",
+      "stat": "REB",
+      "side": "More",
+      "line": 11.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 58,
+      "reasons": [
+        "DraftKings posted 11.5 (about even, ~49% no-vig)",
+        "12+ boards in 8 of last 10 (14,13,13,12,8,18,13,13,12,10)",
+        "Memphis without Cameron Boozer (9.2 RPG), Jerami Grant and GG Jackson; Robert Williams III and Yang Hansen out or doubtful for POR"
+      ],
+      "risk": "Medium-High – Portland on a back-to-back (played Utah on Dec 4); minutes/foul risk"
+    },
+    {
+      "rank": 7,
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opp": "MEM",
+      "game": "MEM @ POR",
+      "stat": "PRA",
+      "side": "More",
+      "line": 38.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "DraftKings posted 38.5, down from a 40.5 open (~50% no-vig)",
+        "39+ PRA in 8 of last 10 (44,42,14,40,52,41,34,39,44,42)",
+        "With Lillard and Sharpe out (and Holiday questionable) he is the main creator: 27/8/10 on Dec 4"
+      ],
+      "risk": "High – back-to-back and possible minutes management; 14-PRA dud on Nov 29"
+    },
+    {
+      "rank": 8,
+      "player": "Ty Jerome",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 20.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "DraftKings posted 20.5, down from a 21.5 open (~50% no-vig)",
+        "Under 20.5 in 7 of last 10 (17,12,11,18,17,29,18,17,22,27); only 1 of last 7 over",
+        "Limited to 25-29 min"
+      ],
+      "risk": "Medium-High – Memphis missing shot creators; tired Portland defense on a back-to-back could open it up"
+    },
+    {
+      "rank": 9,
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opp": "DET",
+      "game": "BOS @ DET",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 26.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 56,
+      "reasons": [
+        "DraftKings posted 26.5 (~50% no-vig)",
+        "Under 26.5 in 7 of last 10 (17,22,23,20,41,27,24,24,32,24); last 4 all 23 or fewer",
+        "Lowest total on the slate (206.5), and Ausar Thompson is an elite on-ball defender"
+      ],
+      "risk": "High – 41- and 32-point ceilings; heavy usage, 26 PPG"
+    },
+    {
+      "rank": 10,
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "REB",
+      "side": "Less",
+      "line": 7.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "DraftKings posted 7.5 (under ~-131, ~53% no-vig)",
+        "Under 7.5 in 6 of last 10; only 3 and 4 boards in the 2 games without Duren",
+        "Playmaking more (6 AST in both games without Cade Cunningham)"
+      ],
+      "risk": "High – Duren out should open up rebounds"
+    },
+    {
+      "rank": 11,
+      "player": "Cedric Coward",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
+      "stat": "PR",
+      "side": "More",
+      "line": 24.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "DraftKings posted 24.5 (over ~-122, ~51% no-vig)",
+        "25+ PR in 6 of last 10 (22,27,29,25,24,25,30,23,23,26)",
+        "Boozer and Grant out leaves more rebounds and shots; plays 25-33 min"
+      ],
+      "risk": "Medium-High – rebounds swing between 3 and 13"
+    }
+  ],
+  "slips": [
+    {
+      "name": "3-pick Power",
+      "type": "Power",
+      "legs": [
+        {
+          "player": "Isaiah Joe",
+          "team": "DET",
+          "stat": "STL",
+          "side": "More",
+          "line": 0.5,
+          "hitPct": 67
+        },
+        {
+          "player": "Cam Spencer",
+          "team": "MEM",
+          "stat": "AST",
+          "side": "More",
+          "line": 4.5,
+          "hitPct": 61
+        },
+        {
+          "player": "Derrick White",
+          "team": "BOS",
+          "stat": "3PM",
+          "side": "More",
+          "line": 1.5,
+          "hitPct": 61
+        }
+      ],
+      "fullSlipHitPct": 24.9,
+      "notes": "Product of the leg estimates (0.67 x 0.61 x 0.61), treated as independent. Covers 3 different teams across both games, so no teammate stacking. All lines are DraftKings player props; PrizePicks lines could be different.",
+      "correlations": [
+        "Joe (DET) and White (BOS) are opponents in BOS @ DET; roughly neutral correlation",
+        "Spencer is in the other game (MEM @ POR), so independent"
+      ]
+    },
+    {
+      "name": "5-pick Flex",
+      "type": "Flex",
+      "legs": [
+        {
+          "player": "Ausar Thompson",
+          "team": "DET",
+          "stat": "BLK",
+          "side": "More",
+          "line": 0.5,
+          "hitPct": 66
+        },
+        {
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "stat": "REB",
+          "side": "Less",
+          "line": 2.5,
+          "hitPct": 63
+        },
+        {
+          "player": "Donovan Clingan",
+          "team": "POR",
+          "stat": "REB",
+          "side": "More",
+          "line": 11.5,
+          "hitPct": 58
+        },
+        {
+          "player": "Ty Jerome",
+          "team": "MEM",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 20.5,
+          "hitPct": 57
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 26.5,
+          "hitPct": 56
+        }
+      ],
+      "fullSlipHitPct": 7.7,
+      "notes": "fullSlipHitPct = all 5 legs hit (product of the legs, treated as independent) = 7.7%. Chance of 4 or more of 5 (Flex still pays) is about 33.6% under the same assumption.",
+      "correlations": [
+        "Thompson and Robinson are teammates (DET)",
+        "Tatum PTS Less and Thompson BLK More are opponents in the same game; Thompson likely guards Tatum, so they lean the same way (positive correlation)",
+        "Robinson REB Less and Tatum PTS Less both benefit if BOS @ DET plays slow and low-scoring (206.5 total)",
+        "Clingan REB More and Jerome PTS Less are opponents in MEM @ POR; Clingan's rim protection helps both, a mild positive correlation"
+      ]
+    }
+  ],
+  "caveat": "Educational research board, not betting advice. Lines are DraftKings player props pulled from ESPN around 2 AM ET, and the injury data comes from the official NBA report of 1:30 AM ET Dec 5. Both are preliminary and can change before tipoff. Hit percentages are model estimates."
+}

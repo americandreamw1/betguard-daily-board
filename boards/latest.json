@@ -1,219 +1,230 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T07:00:49Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T06:56:35Z",
   "slate": [
     {
-      "away": "PHI",
-      "home": "ATL",
-      "tipoffEt": "7:00 PM",
-      "notes": "NBA Cup quarterfinal (knockout), Prime Video. PHI 18-5 vs ATL 13-8; DK PHI -1.5, total 227.5. PHI: Jaylen Brown, Dean Wade, Ariel Hukporti out; Embiid, LeBron, Barlow off the report after resting Wednesday. ATL: McCollum, Gueye, Newell, Veesaar out. Both teams had Thursday off."
+      "away": "BOS",
+      "home": "DET",
+      "tipoffEt": "7:30 PM",
+      "notes": "BOS 14-8 at DET 14-7. DraftKings: BOS -4.5, total 206.5. DET OUT: Cade Cunningham (knee), Jalen Duren (hamstring/ankle), Taurean Prince; Ebuka Okorie questionable. BOS has no injury listings."
     },
     {
-      "away": "SA",
-      "home": "DAL",
-      "tipoffEt": "9:30 PM",
-      "notes": "NBA Cup quarterfinal (knockout), Prime Video. SA 18-5 vs DAL 12-9; DK SA -8.5, total 222.5. SA: Tobias Harris, Jayden Quaintance out; Castle (hip) off the report after sitting Wednesday. DAL: Lively, Biberovic, de Larrea out; Caleb Martin and Marcus Sasser doubtful; Tobi Lawal questionable. Blowout risk for SA starters' 4th-quarter minutes."
+      "away": "MEM",
+      "home": "POR",
+      "tipoffEt": "10:00 PM",
+      "notes": "MEM 15-8 at POR 15-7. DraftKings: POR -3.5, total 224.5. POR on a back-to-back (beat UTAH Dec 4). POR OUT: Damian Lillard, Shaedon Sharpe, Vit Krejci, Yang Hansen; Jrue Holiday (shoulder) and Robert Williams III (illness) questionable. MEM OUT: Cameron Boozer, Jerami Grant, Scotty Pippen Jr., GG Jackson, Richie Saunders."
     }
   ],
   "ranked": [
     {
-      "player": "Nickeil Alexander-Walker",
-      "team": "ATL",
-      "opp": "PHI",
-      "game": "PHI @ ATL",
-      "stat": "PTS",
-      "side": "Less",
-      "line": 21.5,
-      "lineSource": "PrizePicks",
+      "rank": 1,
+      "player": "Isaiah Joe",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "STL",
+      "side": "More",
+      "line": 0.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 8,
+      "hitPct": 67,
+      "reasons": [
+        "DraftKings posted 0.5 (over ~-238, ~66% no-vig)",
+        "At least 1 steal in 7 of his last 8 games (4,3,1,1,1,3,0,1)",
+        "Starting and playing 31-36 min with Cade Cunningham out"
+      ],
+      "risk": "Medium – single-event stat; one quiet night busts it"
+    },
+    {
+      "rank": 2,
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "BLK",
+      "side": "More",
+      "line": 0.5,
+      "lineSource": "sportsbook:DraftKings",
       "rating": 8,
       "hitPct": 66,
       "reasons": [
-        "Last 10 (ESPN): 20, 16, 20, 19, 17, 27, 20, 19, 17, 9 - under 21.5 in 9 of 10 (avg 18.4) on ~32 min/g.",
-        "Posted PrizePicks 21.5 (GetOdds public props feed, updated 1:55 AM ET); FanDuel 21.5 +102/-136 (no-vig under ~53%); DraftKings has him at 20.5.",
-        "Volume-dependent: 39.8% FG season; 6-19, 6-19, 7-20 type nights keep him in the high teens even on big attempt counts; 3-14 (0-6 3PT) on Wednesday.",
-        "CJ McCollum (calf) out 4+ weeks already priced in - NAW has been the No. 2 option for most of this 10-game stretch and still only cleared 21.5 once.",
-        "PHI perimeter D (Edgecombe 1.6 STL, Maxey) and a rested LeBron/Embiid return should slow pace vs. the shorthanded Wednesday version."
+        "DraftKings posted 0.5 (over ~-239, ~66% no-vig)",
+        "Blocked a shot in 7 of last 10 (2,1,2,1,4,2,0,0,0,2)",
+        "Jalen Duren (ankle/hamstring) OUT, so more rim duty for Thompson; 29-38 min"
       ],
-      "risk": "Medium - 15-20 FGA shooter; one hot 3PT night (6-10 vs DET) beats it. NBA Cup quarterfinal (knockout) could push his minutes to 36+.",
-      "rank": 1
+      "risk": "Medium – 0 blocks in 3 of the last 10"
     },
     {
-      "player": "Stephon Castle",
-      "team": "SA",
-      "opp": "DAL",
-      "game": "SA @ DAL",
-      "stat": "AST",
-      "side": "More",
-      "line": 5.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 64,
-      "reasons": [
-        "Last 10 (ESPN): 6, 9, 7, 12, 6, 11, 9, 9, 9, 8 - over 5.5 in 10 of 10 (avg 8.6); season 6.6 APG.",
-        "Posted DraftKings line 5.5 (Over -140 / Under +107, via ESPN odds feed); no-vig over ~55%. Not yet posted in the PrizePicks column of the public feed at 2 AM - check the app, PP may hang 6.5.",
-        "Rotowire: Castle (hip) sat Wednesday but is NOT on Friday's injury report (official 1:45 AM report confirms). Last 5 played: 23.6 / 6.6 / 9.2.",
-        "DAL backcourt thinned - Caleb Martin (ankle) and Marcus Sasser doubtful, Lively out; Spurs initiate through Castle + Wembanyama screen actions."
-      ],
-      "risk": "Medium - first game back from a hip issue (possible minutes cap); Fox/Harper share creation; SA -8.5 blowout could trim 4th-quarter run.",
-      "rank": 2
-    },
-    {
-      "player": "Jalen Johnson",
-      "team": "ATL",
-      "opp": "PHI",
-      "game": "PHI @ ATL",
-      "stat": "AST",
+      "rank": 3,
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "REB",
       "side": "Less",
-      "line": 7.5,
+      "line": 2.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 7,
       "hitPct": 63,
       "reasons": [
-        "Last 10 (ESPN): 4, 10, 5, 11, 6, 0, 3, 7, 7, 4 - under 7.5 in 8 of 10, 0 of last 5 over (season 6.0 APG).",
-        "Posted DraftKings 7.5 (Over +107 / Under -141, via ESPN odds feed); FanDuel is at 6.5 (-144 over) - books split, so confirm the PrizePicks number (not in the PP column of the public feed at 2 AM).",
-        "With McCollum out, Johnson has turned scorer: 11+ FGM in 3 straight, 26/29/26 pts - usage is going to shots, not dimes.",
-        "Daniels (5.8 APG) and Flemings (4.2) share the initiating load."
+        "DraftKings posted 2.5 (under ~-186, ~61% no-vig)",
+        "2 or fewer rebounds in 7 of his last 10 (1,2,1,3,3,0,1,2,4,2)",
+        "Low 206.5 game total means fewer missed-shot chances"
       ],
-      "risk": "Medium - 10- and 11-assist games in this sample; if PP posts 6.5 instead of 7.5 this becomes a coin flip.",
-      "rank": 3
+      "risk": "Low-Medium – one long rebound can push it to 3"
     },
     {
-      "player": "Kyrie Irving",
-      "team": "DAL",
-      "opp": "SA",
-      "game": "SA @ DAL",
-      "stat": "PTS",
-      "side": "Less",
-      "line": 22.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 62,
-      "reasons": [
-        "Last 10 (ESPN): 21, 35, 10, 34, 17, 25, 16, 11, 15, 15 - under 22.5 in 7 of 10 and 4 of last 5 (avg 19.9; 5-13 and 3-11 FG in last two).",
-        "Posted PrizePicks 22.5 (GetOdds feed, 1:55 AM ET); FanDuel 22.5 -118/-112, DraftKings 22.5 -104/-123 (no-vig ~50/50).",
-        "Matchup: SA defense anchored by Wembanyama (3.8 BPG) with Castle/Vassell (1.7 STL) on the perimeter; Spurs held TOR to 109.",
-        "Cooper Flagg (24.6 PPG, 6.9 APG) now runs the offense - Rotowire notes Irving 'doesn't have to dominate possessions'."
-      ],
-      "risk": "Medium - Sasser/Martin doubtful means more Kyrie ball-handling; he has 34/35-point spikes; elimination game could raise his shot volume.",
-      "rank": 4
-    },
-    {
-      "player": "Dylan Harper",
-      "team": "SA",
-      "opp": "DAL",
-      "game": "SA @ DAL",
+      "rank": 4,
+      "player": "Cam Spencer",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
       "stat": "AST",
-      "side": "Less",
-      "line": 4.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 62,
-      "reasons": [
-        "Last 10 (ESPN): 3, 4, 4, 10, 4, 4, 2, 3, 6, 4 - under 4.5 in 8 of 10 (season 4.5 APG incl. Castle-out games).",
-        "Posted PrizePicks 4.5 (GetOdds feed); FanDuel 4.5 -118/-112, DraftKings 4.5 -116/-114.",
-        "Harper started Wednesday only because Castle (hip) sat - Castle is off the injury report, so Harper likely shifts back toward a scoring role (31 pts, 13-19 FG, 4 ast Wed).",
-        "Fox (5.4 APG) + Castle (6.6) soak up primary playmaking."
-      ],
-      "risk": "Low-Medium - if Castle is held out late or limited, Harper's on-ball share rises (10-assist game in sample).",
-      "rank": 5
-    },
-    {
-      "player": "LeBron James",
-      "team": "PHI",
-      "opp": "ATL",
-      "game": "PHI @ ATL",
-      "stat": "PTS",
       "side": "More",
-      "line": 18.5,
-      "lineSource": "PrizePicks",
-      "rating": 6,
+      "line": 4.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
       "hitPct": 61,
       "reasons": [
-        "Last 10 (ESPN game log): 8, 22, 11, 15, 22, 21, 23, 25, 21, 20 - over in 7 of 10 and 20+ in each of his last 6 appearances (22.0 PPG, 32.7 MPG per Rotowire).",
-        "Posted PrizePicks 18.5 (GetOdds feed); FanDuel 18.5 -114/-114, DraftKings 18.5 -116/-110.",
-        "Rested: sat Wednesday's back-to-back second leg (back) and is NOT on Friday's official report; Jaylen Brown (hamstring) and Dean Wade out keep his touches up.",
-        "ATL is thin up front (Newell, Gueye, Veesaar, McCollum all out) - LeBron's 50.7% FG at the rim/mid should play."
+        "DraftKings posted 4.5, down from a 5.5 open (over ~-155, ~57% no-vig)",
+        "5+ assists in 8 of last 10 (5,7,6,4,4,5,5,11,7,9)",
+        "Scotty Pippen Jr. OUT, so Spencer handles the ball; 224.5 total is the higher-pace game"
       ],
-      "risk": "Medium - Embiid back takes usage; back issue at age 41; PHI-ATL total 227.5, competitive spread (PHI -1.5) so no blowout-minutes concern.",
-      "rank": 6
+      "risk": "Medium – bench role, 21-30 min"
     },
     {
-      "player": "Victor Wembanyama",
-      "team": "SA",
-      "opp": "DAL",
-      "game": "SA @ DAL",
+      "rank": 5,
+      "player": "Derrick White",
+      "team": "BOS",
+      "opp": "DET",
+      "game": "BOS @ DET",
       "stat": "3PM",
       "side": "More",
       "line": 1.5,
       "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
+      "rating": 7,
       "hitPct": 61,
       "reasons": [
-        "Last 10 (ESPN game log): 2, 0, 4, 1, 2, 5, 3, 2, 1, 3 made threes - 2+ in 7 of 10 (3-5 from deep Wednesday).",
-        "Posted DraftKings 1.5 (Over -174 / Under +132, opened at 2.5); no-vig over ~62%. Wembanyama is not in the PrizePicks column of the public feed at 2 AM - if PP posts 2.5, this pick does not carry over.",
-        "Not on Friday's injury report; he skipped Monday at MIL (2nd night of a back-to-back) and played 35 min Wednesday."
+        "DraftKings posted 1.5 (over ~-165, ~58% no-vig)",
+        "2+ threes in 8 of last 10 (4,2,2,2,2,2,0,1,4,3)",
+        "Steady 27-32 min starter; Boston at full health"
       ],
-      "risk": "Medium - heavily juiced price; 32.6% 3PT shooter, so a 1-for-5 night is common; blowout could cut 4th-quarter attempts.",
-      "rank": 7
+      "risk": "Medium – low game total; Detroit defends the arc well"
     },
     {
-      "player": "Victor Wembanyama",
-      "team": "SA",
-      "opp": "DAL",
-      "game": "SA @ DAL",
-      "stat": "PTS",
+      "rank": 6,
+      "player": "Donovan Clingan",
+      "team": "POR",
+      "opp": "MEM",
+      "game": "MEM @ POR",
+      "stat": "REB",
       "side": "More",
-      "line": 30.5,
+      "line": 11.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 6,
       "hitPct": 58,
       "reasons": [
-        "Last 8 played (ESPN box scores): 26, 25, 32, 50, 44, 25, 40, 34 - 30+ in 5 of his last 6 appearances; 31.0 PPG season.",
-        "Posted DraftKings 30.5 (Over -114 / Under -112, via ESPN odds feed); not in the PrizePicks column at 2 AM.",
-        "DAL interior is short: Dereck Lively II out (foot), Gafford only 22.6 MPG; Mavs have allowed 125+ three times in their last 10.",
-        "NBA Cup quarterfinal - starters should play full minutes unless it gets out of hand."
+        "DraftKings posted 11.5 (about even, ~49% no-vig)",
+        "12+ boards in 8 of last 10 (14,13,13,12,8,18,13,13,12,10)",
+        "Memphis without Cameron Boozer (9.2 RPG), Jerami Grant and GG Jackson; Robert Williams III and Yang Hansen out or doubtful for POR"
       ],
-      "risk": "Medium-High - SA -8.5: a 20-point lead costs him the 4th quarter; Harper (31 Wed) and Castle return share shots.",
-      "rank": 8
+      "risk": "Medium-High – Portland on a back-to-back (played Utah on Dec 4); minutes/foul risk"
     },
     {
-      "player": "P.J. Washington",
-      "team": "DAL",
-      "opp": "SA",
-      "game": "SA @ DAL",
-      "stat": "PTS",
+      "rank": 7,
+      "player": "Deni Avdija",
+      "team": "POR",
+      "opp": "MEM",
+      "game": "MEM @ POR",
+      "stat": "PRA",
       "side": "More",
-      "line": 12.5,
-      "lineSource": "PrizePicks",
+      "line": 38.5,
+      "lineSource": "sportsbook:DraftKings",
       "rating": 6,
-      "hitPct": 58,
+      "hitPct": 57,
       "reasons": [
-        "Last 5 (ESPN game log): 21, 14, 7, 11, 19 - over in 3 of 5; season 13.7 PPG in 30.4 MPG.",
-        "Posted PrizePicks 12.5 (GetOdds feed); FanDuel over -102 / under -130 - market leans over (no-vig ~59%).",
-        "Moved back into the starting unit; played 44 min Wednesday (19 pts, 4-10 3PT). Caleb Martin (ankle) and Sasser doubtful keep his minutes high."
+        "DraftKings posted 38.5, down from a 40.5 open (~50% no-vig)",
+        "39+ PRA in 8 of last 10 (44,42,14,40,52,41,34,39,44,42)",
+        "With Lillard and Sharpe out (and Holiday questionable) he is the main creator: 27/8/10 on Dec 4"
       ],
-      "risk": "Medium - streaky 34.5% 3PT shooter; Wembanyama's rim protection pushes him to the perimeter.",
-      "rank": 9
+      "risk": "High – back-to-back and possible minutes management; 14-PRA dud on Nov 29"
     },
     {
-      "player": "Cooper Flagg",
-      "team": "DAL",
-      "opp": "SA",
-      "game": "SA @ DAL",
-      "stat": "AST",
-      "side": "More",
-      "line": 6.5,
-      "lineSource": "PrizePicks",
-      "rating": 5,
+      "rank": 8,
+      "player": "Ty Jerome",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 20.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "DraftKings posted 20.5, down from a 21.5 open (~50% no-vig)",
+        "Under 20.5 in 7 of last 10 (17,12,11,18,17,29,18,17,22,27); only 1 of last 7 over",
+        "Limited to 25-29 min"
+      ],
+      "risk": "Medium-High – Memphis missing shot creators; tired Portland defense on a back-to-back could open it up"
+    },
+    {
+      "rank": 9,
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opp": "DET",
+      "game": "BOS @ DET",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 26.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
       "hitPct": 56,
       "reasons": [
-        "Last 10 (ESPN): 3, 5, 4, 9, 8, 4, 12, 8, 5, 10 - over 6.5 in 5 of 10, 3 of last 5; 6.9 APG season.",
-        "Posted PrizePicks 6.5 (GetOdds feed); FanDuel 6.5 -112/-118, DraftKings 6.5 -131/+100 (DK leans over).",
-        "With Martin (3.9 APG last 8) and Sasser doubtful, more creation runs through Flagg (half of Dallas' 20 assists Wednesday)."
+        "DraftKings posted 26.5 (~50% no-vig)",
+        "Under 26.5 in 7 of last 10 (17,22,23,20,41,27,24,24,32,24); last 4 all 23 or fewer",
+        "Lowest total on the slate (206.5), and Ausar Thompson is an elite on-ball defender"
       ],
-      "risk": "Medium - SA's length forces tough shots, depressing assist conversion; Kyrie also handles.",
-      "rank": 10
+      "risk": "High – 41- and 32-point ceilings; heavy usage, 26 PPG"
+    },
+    {
+      "rank": 10,
+      "player": "Ausar Thompson",
+      "team": "DET",
+      "opp": "BOS",
+      "game": "BOS @ DET",
+      "stat": "REB",
+      "side": "Less",
+      "line": 7.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "DraftKings posted 7.5 (under ~-131, ~53% no-vig)",
+        "Under 7.5 in 6 of last 10; only 3 and 4 boards in the 2 games without Duren",
+        "Playmaking more (6 AST in both games without Cade Cunningham)"
+      ],
+      "risk": "High – Duren out should open up rebounds"
+    },
+    {
+      "rank": 11,
+      "player": "Cedric Coward",
+      "team": "MEM",
+      "opp": "POR",
+      "game": "MEM @ POR",
+      "stat": "PR",
+      "side": "More",
+      "line": 24.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "DraftKings posted 24.5 (over ~-122, ~51% no-vig)",
+        "25+ PR in 6 of last 10 (22,27,29,25,24,25,30,23,23,26)",
+        "Boozer and Grant out leaves more rebounds and shots; plays 25-33 min"
+      ],
+      "risk": "Medium-High – rebounds swing between 3 and 13"
     }
   ],
   "slips": [
@@ -222,35 +233,35 @@
       "type": "Power",
       "legs": [
         {
-          "player": "Nickeil Alexander-Walker",
-          "team": "ATL",
-          "stat": "PTS",
-          "side": "Less",
-          "line": 21.5,
-          "hitPct": 66
+          "player": "Isaiah Joe",
+          "team": "DET",
+          "stat": "STL",
+          "side": "More",
+          "line": 0.5,
+          "hitPct": 67
         },
         {
-          "player": "Kyrie Irving",
-          "team": "DAL",
-          "stat": "PTS",
-          "side": "Less",
-          "line": 22.5,
-          "hitPct": 62
-        },
-        {
-          "player": "Dylan Harper",
-          "team": "SA",
+          "player": "Cam Spencer",
+          "team": "MEM",
           "stat": "AST",
-          "side": "Less",
+          "side": "More",
           "line": 4.5,
-          "hitPct": 62
+          "hitPct": 61
+        },
+        {
+          "player": "Derrick White",
+          "team": "BOS",
+          "stat": "3PM",
+          "side": "More",
+          "line": 1.5,
+          "hitPct": 61
         }
       ],
-      "fullSlipHitPct": 25.4,
-      "notes": "Product of per-leg estimates: 66% x 62% x 62% = 25.4% (independence assumed). All three are posted PrizePicks lines (GetOdds feed, 1:55 AM ET). Two unders on volume scorers plus a role-based assist under.",
+      "fullSlipHitPct": 24.9,
+      "notes": "Product of the leg estimates (0.67 x 0.61 x 0.61), treated as independent. Covers 3 different teams across both games, so no teammate stacking. All lines are DraftKings player props; PrizePicks lines could be different.",
       "correlations": [
-        "Kyrie Irving (DAL) PTS Less and Dylan Harper (SA) AST Less are opponents in SA @ DAL - roughly neutral; a slow, half-court game helps both.",
-        "Kyrie Irving PTS Less / Dylan Harper AST Less both lean on Castle returning: if Castle is ruled out late, Harper's assist under weakens and SA's defense loses a top perimeter stopper (bad for both) - check the 5 PM report."
+        "Joe (DET) and White (BOS) are opponents in BOS @ DET; roughly neutral correlation",
+        "Spencer is in the other game (MEM @ POR), so independent"
       ]
     },
     {
@@ -258,55 +269,55 @@
       "type": "Flex",
       "legs": [
         {
-          "player": "Nickeil Alexander-Walker",
-          "team": "ATL",
-          "stat": "PTS",
-          "side": "Less",
-          "line": 21.5,
+          "player": "Ausar Thompson",
+          "team": "DET",
+          "stat": "BLK",
+          "side": "More",
+          "line": 0.5,
           "hitPct": 66
         },
         {
-          "player": "Kyrie Irving",
-          "team": "DAL",
-          "stat": "PTS",
+          "player": "Duncan Robinson",
+          "team": "DET",
+          "stat": "REB",
           "side": "Less",
-          "line": 22.5,
-          "hitPct": 62
+          "line": 2.5,
+          "hitPct": 63
         },
         {
-          "player": "Dylan Harper",
-          "team": "SA",
-          "stat": "AST",
-          "side": "Less",
-          "line": 4.5,
-          "hitPct": 62
-        },
-        {
-          "player": "LeBron James",
-          "team": "PHI",
-          "stat": "PTS",
+          "player": "Donovan Clingan",
+          "team": "POR",
+          "stat": "REB",
           "side": "More",
-          "line": 18.5,
-          "hitPct": 61
-        },
-        {
-          "player": "P.J. Washington",
-          "team": "DAL",
-          "stat": "PTS",
-          "side": "More",
-          "line": 12.5,
+          "line": 11.5,
           "hitPct": 58
+        },
+        {
+          "player": "Ty Jerome",
+          "team": "MEM",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 20.5,
+          "hitPct": 57
+        },
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 26.5,
+          "hitPct": 56
         }
       ],
-      "fullSlipHitPct": 9,
-      "notes": "All-5 hit = product 66% x 62% x 62% x 61% x 58% = 9.0% (independence assumed). Flex pays reduced on 4/5: P(at least 4 of 5) = 36.8%; P(at least 3 of 5) = 71.3%. All five are posted PrizePicks lines.",
+      "fullSlipHitPct": 7.7,
+      "notes": "fullSlipHitPct = all 5 legs hit (product of the legs, treated as independent) = 7.7%. Chance of 4 or more of 5 (Flex still pays) is about 33.6% under the same assumption.",
       "correlations": [
-        "Same game PHI @ ATL: Nickeil Alexander-Walker PTS Less (ATL) and LeBron James PTS More (PHI) are opponents - mildly positive (PHI controlling the game script lowers ATL scoring).",
-        "Same game SA @ DAL: Kyrie Irving PTS Less and P.J. Washington PTS More are teammates - mildly positive (shots Kyrie doesn't take flow to the next options like Washington).",
-        "Kyrie Irving (DAL) and Dylan Harper (SA) are opponents in the same game - roughly neutral.",
-        "Castle's status (SA) affects Harper AST Less; Embiid/LeBron status affects LeBron PTS More - recheck both at the 5 PM ET official report."
+        "Thompson and Robinson are teammates (DET)",
+        "Tatum PTS Less and Thompson BLK More are opponents in the same game; Thompson likely guards Tatum, so they lean the same way (positive correlation)",
+        "Robinson REB Less and Tatum PTS Less both benefit if BOS @ DET plays slow and low-scoring (206.5 total)",
+        "Clingan REB More and Jerome PTS Less are opponents in MEM @ POR; Clingan's rim protection helps both, a mild positive correlation"
       ]
     }
   ],
-  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Lines were gathered around 1:55-2:05 AM ET Fri Dec 4, 2026: PrizePicks numbers come from the PrizePicks column of the GetOdds public props feed (Data: getoddsapi.com) because the PrizePicks API blocks automated fetches; DraftKings numbers come from ESPN's public odds feed. Wembanyama, Castle and Jalen Johnson's assist line were not in the PrizePicks column at this hour, so those use posted DraftKings lines and may differ on PrizePicks. No estimated lines on this board. Injury info is from the official NBA 1:45 AM ET report plus ESPN/Rotowire notes, which are preliminary at this hour (Martin and Sasser doubtful, Lawal questionable). Form is each player's last 10 games from ESPN. Hit percentages start from the last-10 rate, are pulled toward 50% and blended with the no-vig market price, then adjusted for injuries, minutes and spread/total context; slip percentages assume independent legs. 21+ where legal."
+  "caveat": "Educational research board, not betting advice. Lines are DraftKings player props pulled from ESPN around 2 AM ET, and the injury data comes from the official NBA report of 1:30 AM ET Dec 5. Both are preliminary and can change before tipoff. Hit percentages are model estimates."
 }
