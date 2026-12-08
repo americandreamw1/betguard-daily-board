@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:59:14Z",
+  "slate": [
+    {
+      "away": "BOS",
+      "home": "ATL",
+      "tipoffEt": "7:00 PM",
+      "notes": "BOS -5.5, O/U 216.5 (DraftKings via ESPN). BOS 15-8, ATL 14-8; ATL won the Nov 27 meeting 87-86. ATL out: Luguentz Dort (shoulder, new), CJ McCollum (calf), Mouhamed Gueye (foot), Asa Newell (toe), Henri Veesaar (knee). BOS: no one listed on the 1:30 AM report."
+    },
+    {
+      "away": "SAS",
+      "home": "MEM",
+      "tipoffEt": "9:30 PM",
+      "notes": "SAS -8.5, O/U 219.5. SAS 19-5, MEM 16-8; first meeting. SAS out: Tobias Harris (calf), Jayden Quaintance (knee). MEM: Cedric Coward, Ty Jerome, Jerami Grant and Scotty Pippen Jr. questionable; Cameron Boozer and GG Jackson out. Coward props skipped because of his status."
+    }
+  ],
+  "ranked": [
+    {
+      "rank": 1,
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opp": "ATL",
+      "game": "BOS @ ATL",
+      "stat": "PA",
+      "side": "Less",
+      "line": 33.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 62,
+      "reasons": [
+        "Last 10 (ESPN, oldest to newest): 38, 28, 27, 33, 49, 25, 30, 32, 24, 33 - under 33.5 in 8 of 10 (avg 31.9); under in 5 straight; season over only 6 of 23 (26%).",
+        "Posted PrizePicks 33.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 33.5 -110/-120 (no-vig over 50.9%), so the market is near a coin flip while the history leans under.",
+        "Low total (216.5). He had 25 PA (20 pts, 5 ast on 8-22 shooting) in the 87-86 loss at ATL on Nov 27; Dyson Daniels guards him."
+      ],
+      "risk": "Medium - a 49-PA game is in the sample; usage spike if BOS leans on him in a close game."
+    },
+    {
+      "rank": 2,
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 16.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "Last 10: 20, 10, 21, 19, 28, 20, 26, 17, 27, 14 - over 16.5 in 8 of 10 (avg 20.2) on 29-37 min; season over 14 of 27.",
+        "Posted PrizePicks 16.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 16.5 -130/-102 (no-vig over 52.8%) - market agrees.",
+        "MEM backcourt is thin: Pippen Jr. and Jerome questionable, GG Jackson out. Tobias Harris out keeps SAS usage concentrated."
+      ],
+      "risk": "Medium - SAS -8.5 blowout could cut 4th-quarter minutes; scored 14 last game."
+    },
+    {
+      "rank": 3,
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "PRA",
+      "side": "More",
+      "line": 36.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10: 48, 30, 39, 38, 23, 39, 45, 45, 38, 38 - over 36.5 in 8 of 10 (avg 38.3), over in 5 straight; 34-40 min.",
+        "Posted PrizePicks 36.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 36.5 -120/-110 (no-vig over 51.2%).",
+        "Had 39 PRA (24/12/3) vs BOS on Nov 27. ATL is down Dort (new, shoulder), McCollum, Gueye, Newell and Veesaar, so his usage and rebounding load go up."
+      ],
+      "risk": "Medium - lowest-total game (216.5) and BOS defends well; foul trouble is the main miss path."
+    },
+    {
+      "rank": 4,
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "opp": "ATL",
+      "game": "BOS @ ATL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10: 8, 17, 15, 6, 21, 11, 12, 12, 12, 10 - over 8.5 in 8 of 10 (avg 12.4), 5 straight; season over 15 of 24.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -130/-102, Pinnacle -113/-117 (no-vig ~50%).",
+        "ATL frontcourt is gutted (Gueye, Newell, Veesaar out; Okongwu is the only real big). Queta had 11 pts and 22 reb in the Nov 27 meeting."
+      ],
+      "risk": "Medium - low line but low-volume role; one foul-trouble night kills it."
+    },
+    {
+      "rank": 5,
+      "player": "Nickeil Alexander-Walker",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 3.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 59,
+      "reasons": [
+        "Last 10: 1, 2, 3, 2, 6, 2, 3, 2, 0, 3 - under 3.5 (3 or fewer) in 9 of 10 (avg 2.4); 0 overs in the last 5; season over 11 of 26.",
+        "Posted PrizePicks 3.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 3.5 -112/-118 (no-vig under ~51%).",
+        "Went 2-11 from three vs BOS on Nov 27; BOS runs teams off the line."
+      ],
+      "risk": "Medium - Dort out means more shots for NAW; one hot night beats it."
+    },
+    {
+      "rank": 6,
+      "player": "Isaiah Stewart",
+      "team": "MEM",
+      "opp": "SAS",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "Last 10: 12, 11, 8, 10, 11, 10, 14, 9, 6, 13 - over 8.5 in 8 of 10 (avg 10.4) on 14-23 min; season over 12 of 19.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -122/-108 (no-vig over 51.4%).",
+        "Boozer out and Grant questionable keep him in a steady frontcourt role."
+      ],
+      "risk": "Medium-High - Wembanyama protects the rim; blowout or foul trouble limits a 20-minute player."
+    },
+    {
+      "rank": 7,
+      "player": "Ty Jerome",
+      "team": "MEM",
+      "opp": "SAS",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 18.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "Last 10: 22, 17, 18, 29, 17, 18, 11, 12, 17, 15 - under 18.5 in 8 of 10 (avg 17.6); under in 5 straight.",
+        "Posted PrizePicks 18.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 18.5 -112/-118 (no-vig under ~51%).",
+        "Questionable with right hamstring soreness on the 1:30 AM report - if he plays, minutes may be managed; SAS defense ranks among the best."
+      ],
+      "risk": "High - status uncertain (PrizePicks voids if he sits); Pippen out pushes usage toward him."
+    },
+    {
+      "rank": 8,
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "AST",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "Last 10: 9, 7, 12, 6, 11, 9, 9, 9, 8, 4 - over 6.5 in 8 of 10 (avg 8.4); season 12 of 27.",
+        "Posted PrizePicks 6.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 6.5 -112/-118 (no-vig over 49.4%) - market is neutral.",
+        "Primary initiator role with Fox; MEM's guard injuries help pace in transition."
+      ],
+      "risk": "Medium - just 4 assists last game; Fox/Harper share creation. Highly correlated with Castle PTS."
+    },
+    {
+      "rank": 9,
+      "player": "Dyson Daniels",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "REB",
+      "side": "More",
+      "line": 8,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 56,
+      "reasons": [
+        "Last 10: 9, 10, 10, 8, 14, 6, 9, 9, 7, 10 - over 8 in 7 of 10 (avg 9.2; one push at 8).",
+        "Posted PrizePicks 8 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)) is half a point below FanDuel/Pinnacle 8.5 (+104/-138), a small edge for More.",
+        "ATL bigs missing (Gueye, Newell, Veesaar) so guards crash the glass more."
+      ],
+      "risk": "Medium-High - books lean under at 8.5; Queta grabbed 22 boards in the last meeting."
+    },
+    {
+      "rank": 10,
+      "player": "Keldon Johnson",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 56,
+      "reasons": [
+        "Last 10: 4, 10, 10, 12, 3, 3, 9, 16, 2, 8 - over 6.5 in 6 of 10 (avg 7.7); season over 18 of 28 (64%).",
+        "Posted PrizePicks 6.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 6.5 -125/-106 (no-vig over 51.9%).",
+        "Tobias Harris out keeps bench forward minutes open; a blowout helps bench scoring."
+      ],
+      "risk": "Medium-High - streaky (2 points two games ago)."
+    },
+    {
+      "rank": 11,
+      "player": "Julian Champagnie",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "Last 10: 14, 20, 9, 22, 11, 7, 14, 27, 0, 6 - over 8.5 in 7 of 10 (avg 13.0); season over 17 of 28.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 8.5 -130/-102 (no-vig over 52.8%).",
+        "Starting role with Harris out, 21-37 min."
+      ],
+      "risk": "High - 0 and 6 in his last two; pure 3-point variance."
+    },
+    {
+      "rank": 12,
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 54,
+      "reasons": [
+        "Last 10: 7, 14, 8, 7, 18, 4, 12, 3, 16, 7 - over 8.5 in 4 of 10 (avg 9.6); season 9 of 20.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -106/-125 (no-vig over 48.1%).",
+        "Bet on role: Dort (shoulder) is out for the first time, freeing about 29 wing minutes; Kispert has been at 12-19 min."
+      ],
+      "risk": "High - history is under; this is a minutes-bump bet and BOS defends wings well."
+    }
+  ],
+  "slips": [
+    {
+      "name": "3-pick Power",
+      "type": "Power",
+      "legs": [
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PA",
+          "side": "Less",
+          "line": 33.5,
+          "hitPct": 62
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SAS",
+          "stat": "PTS",
+          "side": "More",
+          "line": 16.5,
+          "hitPct": 61
+        },
+        {
+          "player": "Jalen Johnson",
+          "team": "ATL",
+          "stat": "PRA",
+          "side": "More",
+          "line": 36.5,
+          "hitPct": 60
+        }
+      ],
+      "fullSlipHitPct": 22.7,
+      "notes": "Top three legs by hit %. Full-slip % = product of per-leg %s (independent legs). One leg per angle: Tatum PA Less, Castle PTS More, Jalen Johnson PRA More. Recheck lines in the app before entry.",
+      "correlations": [
+        "Tatum (BOS) and Jalen Johnson (ATL) are opponents in the same game: a slow, low-scoring game (216.5 total) helps Tatum Less but hurts Johnson More - mild negative correlation, partly offset because Johnson's rebounding/usage rises with ATL injuries regardless of pace.",
+        "Castle is in the other game (SAS @ MEM) - independent."
+      ]
+    },
+    {
+      "name": "5-pick Flex",
+      "type": "Flex",
+      "legs": [
+        {
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PA",
+          "side": "Less",
+          "line": 33.5,
+          "hitPct": 62
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SAS",
+          "stat": "PTS",
+          "side": "More",
+          "line": 16.5,
+          "hitPct": 61
+        },
+        {
+          "player": "Jalen Johnson",
+          "team": "ATL",
+          "stat": "PRA",
+          "side": "More",
+          "line": 36.5,
+          "hitPct": 60
+        },
+        {
+          "player": "Neemias Queta",
+          "team": "BOS",
+          "stat": "PTS",
+          "side": "More",
+          "line": 8.5,
+          "hitPct": 60
+        },
+        {
+          "player": "Isaiah Stewart",
+          "team": "MEM",
+          "stat": "PTS",
+          "side": "More",
+          "line": 8.5,
+          "hitPct": 57
+        }
+      ],
+      "fullSlipHitPct": 7.8,
+      "notes": "Power legs plus Queta PTS More 8.5 and Isaiah Stewart PTS More 8.5. 5 of 5 = 7.8%, 4+ = 33.7%, 3+ = 68.3% (independent legs, product method).",
+      "correlations": [
+        "Three legs in BOS @ ATL (Tatum, Queta, Jalen Johnson). Queta and Tatum are teammates: if Queta scores more inside, it slightly helps Tatum Less (fewer touches) - mildly positive pair.",
+        "Queta (BOS) vs Jalen Johnson (ATL) are opposing frontcourt players: Johnson's boards come partly from Queta's misses; mild negative.",
+        "Castle (SAS) and Stewart (MEM) are opponents: a SAS blowout helps Castle early but can cut Stewart's minutes - mild negative."
+      ]
+    }
+  ],
+  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Lines gathered about 1:35-2:00 AM ET Tue Dec 8, 2026: PrizePicks numbers come from the PrizePicks column of the GetOdds public props feed (Data: getoddsapi.com) because the PrizePicks API blocks automated fetches; FanDuel/Pinnacle prices from the same feed. No estimated lines on this board. Injury info is from the official NBA 1:30 AM ET report plus ESPN and is preliminary (Jerome, Coward, Grant, Pippen Jr. questionable). Form = last 10 games from ESPN game logs. Hit % blends last-10 and season hit rates, pulled toward 50% and toward the no-vig market price, then adjusted for injuries, minutes and spread/total; slip % assumes independent legs. 21+ where legal."
+}

@@ -1,261 +1,249 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-07",
-  "generatedAt": "2026-12-07T06:55:47Z",
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:59:14Z",
   "slate": [
     {
-      "away": "MIA",
-      "home": "IND",
+      "away": "BOS",
+      "home": "ATL",
       "tipoffEt": "7:00 PM",
-      "notes": "IND -1.5, O/U 236.5 (DraftKings via ESPN). MIA 14-7, IND 8-14. MIA: Giannis Antetokounmpo (toe) and Pelle Larsson (ankle) questionable. IND: Sheppard, Furphy, Quenton Jackson out; Haliburton not listed (returned Dec 2)."
+      "notes": "BOS -5.5, O/U 216.5 (DraftKings via ESPN). BOS 15-8, ATL 14-8; ATL won the Nov 27 meeting 87-86. ATL out: Luguentz Dort (shoulder, new), CJ McCollum (calf), Mouhamed Gueye (foot), Asa Newell (toe), Henri Veesaar (knee). BOS: no one listed on the 1:30 AM report."
     },
     {
-      "away": "CHA",
-      "home": "TOR",
-      "tipoffEt": "7:30 PM",
-      "notes": "TOR -6.5, O/U 210.5. CHA: Kon Knueppel out (hamstring, about 4 weeks), Coby White questionable (back). TOR: Kawhi Leonard (knee) and Jackson-Davis out, RJ Barrett questionable. No props posted in the feed at 1:51 AM ET, so no picks from this game."
-    },
-    {
-      "away": "BKN",
-      "home": "CHI",
-      "tipoffEt": "8:00 PM",
-      "notes": "CHI -3.5, O/U 230.5. BKN: Traore and Wagner out, Demin probable. CHI: Norman Powell doubtful (hamstring), Caleb Wilson out (hand, 4-6 weeks). Only CHI props posted so far."
-    },
-    {
-      "away": "GS",
-      "home": "NO",
-      "tipoffEt": "8:00 PM",
-      "notes": "GS -3.5, O/U 230.5. GS: Curry questionable (oblique, out since Nov 12); Butler, Moody, Payton out; Porzingis away from the team. NO: Mathurin questionable, Matkovic probable."
+      "away": "SAS",
+      "home": "MEM",
+      "tipoffEt": "9:30 PM",
+      "notes": "SAS -8.5, O/U 219.5. SAS 19-5, MEM 16-8; first meeting. SAS out: Tobias Harris (calf), Jayden Quaintance (knee). MEM: Cedric Coward, Ty Jerome, Jerami Grant and Scotty Pippen Jr. questionable; Cameron Boozer and GG Jackson out. Coward props skipped because of his status."
     }
   ],
   "ranked": [
     {
       "rank": 1,
-      "player": "Kelly Oubre Jr.",
-      "team": "IND",
-      "opp": "MIA",
-      "game": "MIA @ IND",
-      "stat": "PTS",
-      "side": "More",
-      "line": 11.5,
+      "player": "Jayson Tatum",
+      "team": "BOS",
+      "opp": "ATL",
+      "game": "BOS @ ATL",
+      "stat": "PA",
+      "side": "Less",
+      "line": 33.5,
       "lineSource": "PrizePicks",
-      "rating": 8,
-      "hitPct": 64,
+      "rating": 7,
+      "hitPct": 62,
       "reasons": [
-        "Last 10 (ESPN, oldest to newest): 16, 16, 17, 17, 15, 20, 8, 19, 17, 14 - over 11.5 in 9 of 10 (avg 15.9) on 17-37 min; season over in 15 of 24.",
-        "Posted PrizePicks 11.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 11.5 -140/+106 and FanDuel -130/-102 (no-vig over 54.6%) - the market agrees with the over.",
-        "IND wings are thin: Sheppard (meniscus surgery), Furphy and Quenton Jackson all out on the 1:45 AM official report. Highest total on the slate (236.5)."
+        "Last 10 (ESPN, oldest to newest): 38, 28, 27, 33, 49, 25, 30, 32, 24, 33 - under 33.5 in 8 of 10 (avg 31.9); under in 5 straight; season over only 6 of 23 (26%).",
+        "Posted PrizePicks 33.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 33.5 -110/-120 (no-vig over 50.9%), so the market is near a coin flip while the history leans under.",
+        "Low total (216.5). He had 25 PA (20 pts, 5 ast on 8-22 shooting) in the 87-86 loss at ATL on Nov 27; Dyson Daniels guards him."
       ],
-      "risk": "Low-Medium - the one miss was an 8-point, 17-minute blowout loss to PHI; Haliburton's return could take a few shots."
+      "risk": "Medium - a 49-PA game is in the sample; usage spike if BOS leans on him in a close game."
     },
     {
       "rank": 2,
-      "player": "Ivica Zubac",
-      "team": "IND",
-      "opp": "MIA",
-      "game": "MIA @ IND",
-      "stat": "PTS",
-      "side": "Less",
-      "line": 12.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 61,
-      "reasons": [
-        "Last 10 (ESPN): 12, 8, 4, 21, 10, 14, 5, 14, 5, 12 - under 12.5 in 7 of 10 (avg 10.5); season 10.5 ppg, over in only 7 of 21.",
-        "Posted PrizePicks 12.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 12.5 +100/-132 (no-vig under 53.2%) - the market leans under.",
-        "Miami's frontcourt of Bam Adebayo and Giannis Antetokounmpo is a tough paint matchup; Zubac's role is boards (10.7 rpg L10), not shots (3-7 to 6-13 FGA)."
-      ],
-      "risk": "Medium - fast-paced 236.5 total and Haliburton lobs could push him over; if Giannis (toe, questionable) sits, the paint opens up."
-    },
-    {
-      "rank": 3,
-      "player": "Derik Queen",
-      "team": "NO",
-      "opp": "GS",
-      "game": "GS @ NO",
-      "stat": "PTS",
-      "side": "More",
-      "line": 9.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 61,
-      "reasons": [
-        "Last 10 (ESPN): 10, 17, 9, 11, 15, 11, 11, 22, 7, 12 - over 9.5 in 8 of 10 (avg 12.5); season 11.3, over in 17 of 27.",
-        "Posted PrizePicks 9.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 9.5 -130/-102 and FanDuel -136/+102 (no-vig over 52.8%).",
-        "Golden State's frontcourt is depleted: Porzingis stepped away from the team, Payton out (knee). Queen is efficient (5-8, 4-7 recently)."
-      ],
-      "risk": "Medium - minutes swing from 16 to 35; a 7-point, 19-minute game two outings ago."
-    },
-    {
-      "rank": 4,
-      "player": "Pascal Siakam",
-      "team": "IND",
-      "opp": "MIA",
-      "game": "MIA @ IND",
-      "stat": "REB",
-      "side": "Less",
-      "line": 6.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 60,
-      "reasons": [
-        "Last 10 (ESPN): 3, 2, 4, 7, 6, 8, 2, 5, 2, 8 rebounds - under 6.5 in 7 of 10 (avg 4.7); season 5.3, under in 16 of 25.",
-        "Posted PrizePicks 6.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 6.5 -108/-123 (no-vig under 51.5%).",
-        "Zubac eats IND's defensive boards (10.7 L10), and Miami crashes with Adebayo/Antetokounmpo."
-      ],
-      "risk": "Medium - two 8-rebound games in the window; more misses in a high-total game."
-    },
-    {
-      "rank": 5,
-      "player": "Zion Williamson",
-      "team": "NO",
-      "opp": "GS",
-      "game": "GS @ NO",
-      "stat": "PTS",
-      "side": "More",
-      "line": 20.5,
-      "lineSource": "PrizePicks",
-      "rating": 7,
-      "hitPct": 60,
-      "reasons": [
-        "Last 10 (ESPN): 29, 22, 24, 16, 24, 22, 25, 25, 34, 18 - over 20.5 in 8 of 10 (avg 23.9) on 31-40 min, shooting about 60% in the last six games.",
-        "Posted PrizePicks 20.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 20.5 -120/-110 (no-vig over 51%).",
-        "GSW rim protection is thin with Porzingis gone and Payton out; Draymond (24-27 min) is the only real matchup. Close spread (GS -3.5, O/U 230.5)."
-      ],
-      "risk": "Medium - 18 last game against LAL; NOP is 7-16 and Zion's minutes can be managed on short rest."
-    },
-    {
-      "rank": 6,
-      "player": "Trey Murphy III",
-      "team": "NO",
-      "opp": "GS",
-      "game": "GS @ NO",
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
       "stat": "PTS",
       "side": "More",
       "line": 16.5,
       "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "Last 10: 20, 10, 21, 19, 28, 20, 26, 17, 27, 14 - over 16.5 in 8 of 10 (avg 20.2) on 29-37 min; season over 14 of 27.",
+        "Posted PrizePicks 16.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 16.5 -130/-102 (no-vig over 52.8%) - market agrees.",
+        "MEM backcourt is thin: Pippen Jr. and Jerome questionable, GG Jackson out. Tobias Harris out keeps SAS usage concentrated."
+      ],
+      "risk": "Medium - SAS -8.5 blowout could cut 4th-quarter minutes; scored 14 last game."
+    },
+    {
+      "rank": 3,
+      "player": "Jalen Johnson",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "PRA",
+      "side": "More",
+      "line": 36.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10: 48, 30, 39, 38, 23, 39, 45, 45, 38, 38 - over 36.5 in 8 of 10 (avg 38.3), over in 5 straight; 34-40 min.",
+        "Posted PrizePicks 36.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 36.5 -120/-110 (no-vig over 51.2%).",
+        "Had 39 PRA (24/12/3) vs BOS on Nov 27. ATL is down Dort (new, shoulder), McCollum, Gueye, Newell and Veesaar, so his usage and rebounding load go up."
+      ],
+      "risk": "Medium - lowest-total game (216.5) and BOS defends well; foul trouble is the main miss path."
+    },
+    {
+      "rank": 4,
+      "player": "Neemias Queta",
+      "team": "BOS",
+      "opp": "ATL",
+      "game": "BOS @ ATL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10: 8, 17, 15, 6, 21, 11, 12, 12, 12, 10 - over 8.5 in 8 of 10 (avg 12.4), 5 straight; season over 15 of 24.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -130/-102, Pinnacle -113/-117 (no-vig ~50%).",
+        "ATL frontcourt is gutted (Gueye, Newell, Veesaar out; Okongwu is the only real big). Queta had 11 pts and 22 reb in the Nov 27 meeting."
+      ],
+      "risk": "Medium - low line but low-volume role; one foul-trouble night kills it."
+    },
+    {
+      "rank": 5,
+      "player": "Nickeil Alexander-Walker",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 3.5,
+      "lineSource": "PrizePicks",
       "rating": 6,
       "hitPct": 59,
       "reasons": [
-        "Last 10 (ESPN): 19, 15, 18, 10, 26, 17, 9, 25, 30, 21 - over 16.5 in 7 of 10 (avg 19.0), with 25, 30 and 21 in his last three on 34-35 min.",
-        "Posted PrizePicks 16.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 16.5 -136/+103 and FanDuel -130/-102 (no-vig over 53.9%) - the market leans over.",
-        "Bennedict Mathurin (plantar fasciitis) questionable - if he sits, more wing shots go to Murphy."
+        "Last 10: 1, 2, 3, 2, 6, 2, 3, 2, 0, 3 - under 3.5 (3 or fewer) in 9 of 10 (avg 2.4); 0 overs in the last 5; season over 11 of 26.",
+        "Posted PrizePicks 3.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 3.5 -112/-118 (no-vig under ~51%).",
+        "Went 2-11 from three vs BOS on Nov 27; BOS runs teams off the line."
       ],
-      "risk": "Medium - low floor (9, 10 in the window, 4-14 shooting vs PHX)."
+      "risk": "Medium - Dort out means more shots for NAW; one hot night beats it."
+    },
+    {
+      "rank": 6,
+      "player": "Isaiah Stewart",
+      "team": "MEM",
+      "opp": "SAS",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "Last 10: 12, 11, 8, 10, 11, 10, 14, 9, 6, 13 - over 8.5 in 8 of 10 (avg 10.4) on 14-23 min; season over 12 of 19.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -122/-108 (no-vig over 51.4%).",
+        "Boozer out and Grant questionable keep him in a steady frontcourt role."
+      ],
+      "risk": "Medium-High - Wembanyama protects the rim; blowout or foul trouble limits a 20-minute player."
     },
     {
       "rank": 7,
-      "player": "Josh Giddey",
-      "team": "CHI",
-      "opp": "BKN",
-      "game": "BKN @ CHI",
+      "player": "Ty Jerome",
+      "team": "MEM",
+      "opp": "SAS",
+      "game": "SAS @ MEM",
       "stat": "PTS",
       "side": "Less",
-      "line": 12.5,
+      "line": 18.5,
       "lineSource": "PrizePicks",
       "rating": 6,
-      "hitPct": 58,
+      "hitPct": 57,
       "reasons": [
-        "Last 10 (ESPN): 15, 8, 4, 18, 2, 23, 4, 12, 6, 12 - under 12.5 in 7 of 10 (avg 10.4); season 10.0 ppg, under in 18 of 25.",
-        "Posted PrizePicks 12.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 12.5 -114/-114 (no-vig 50%).",
-        "Giddey is a facilitator (5-22 ast) and shooting inefficiently (2-9, 2-11 recently); Buzelis, Smith and Hield take the scoring load."
+        "Last 10: 22, 17, 18, 29, 17, 18, 11, 12, 17, 15 - under 18.5 in 8 of 10 (avg 17.6); under in 5 straight.",
+        "Posted PrizePicks 18.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 18.5 -112/-118 (no-vig under ~51%).",
+        "Questionable with right hamstring soreness on the 1:30 AM report - if he plays, minutes may be managed; SAS defense ranks among the best."
       ],
-      "risk": "Medium-High - Norman Powell doubtful (hamstring) and Caleb Wilson out (hand) free up shots; he had 23 and 18 in the window."
+      "risk": "High - status uncertain (PrizePicks voids if he sits); Pippen out pushes usage toward him."
     },
     {
       "rank": 8,
-      "player": "Davion Mitchell",
-      "team": "MIA",
-      "opp": "IND",
-      "game": "MIA @ IND",
-      "stat": "PTS",
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "AST",
       "side": "More",
-      "line": 14.5,
+      "line": 6.5,
       "lineSource": "PrizePicks",
       "rating": 6,
       "hitPct": 57,
       "reasons": [
-        "Last 10 (ESPN): 22, 15, 16, 24, 14, 20, 12, 14, 16, 16 - over 14.5 in 7 of 10 (avg 16.9) on 32-40 min; season over in 15 of 25.",
-        "Posted PrizePicks 14.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 14.5 -100/-132 (no-vig over 46.8%) - the market leans under, so rated lower than his form.",
-        "Giannis (toe) and Pelle Larsson (ankle) both questionable - either absence pushes more usage and minutes to Mitchell; IND is 8-14 with a thin backcourt."
+        "Last 10: 9, 7, 12, 6, 11, 9, 9, 9, 8, 4 - over 6.5 in 8 of 10 (avg 8.4); season 12 of 27.",
+        "Posted PrizePicks 6.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 6.5 -112/-118 (no-vig over 49.4%) - market is neutral.",
+        "Primary initiator role with Fox; MEM's guard injuries help pace in transition."
       ],
-      "risk": "Medium - market disagrees with the form; two of the three misses were 14s."
+      "risk": "Medium - just 4 assists last game; Fox/Harper share creation. Highly correlated with Castle PTS."
     },
     {
       "rank": 9,
-      "player": "Andrew Nembhard",
-      "team": "IND",
-      "opp": "MIA",
-      "game": "MIA @ IND",
-      "stat": "PRA",
-      "side": "Less",
-      "line": 24.5,
+      "player": "Dyson Daniels",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "REB",
+      "side": "More",
+      "line": 8,
       "lineSource": "PrizePicks",
       "rating": 6,
-      "hitPct": 57,
+      "hitPct": 56,
       "reasons": [
-        "Last 10 (ESPN): 27, 29, 22, 23, 26, 23, 21, 19, 12, 24 PRA - under 24.5 in 7 of 10, including all of his last 5 (avg 22.6).",
-        "Posted PrizePicks 24.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); FanDuel 24.5 -112/-118 (no-vig over 49.3%).",
-        "Haliburton is back (returned Dec 2 after a month out), which takes ball-handling and assists away from Nembhard."
+        "Last 10: 9, 10, 10, 8, 14, 6, 9, 9, 7, 10 - over 8 in 7 of 10 (avg 9.2; one push at 8).",
+        "Posted PrizePicks 8 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)) is half a point below FanDuel/Pinnacle 8.5 (+104/-138), a small edge for More.",
+        "ATL bigs missing (Gueye, Newell, Veesaar) so guards crash the glass more."
       ],
-      "risk": "Medium - if Haliburton sits or is limited, Nembhard goes back to primary handler (27-29 PRA games came in that role)."
+      "risk": "Medium-High - books lean under at 8.5; Queta grabbed 22 boards in the last meeting."
     },
     {
       "rank": 10,
-      "player": "Bam Adebayo",
-      "team": "MIA",
-      "opp": "IND",
-      "game": "MIA @ IND",
-      "stat": "PRA",
-      "side": "Less",
-      "line": 33.5,
+      "player": "Keldon Johnson",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
+      "stat": "PTS",
+      "side": "More",
+      "line": 6.5,
       "lineSource": "PrizePicks",
       "rating": 5,
       "hitPct": 56,
       "reasons": [
-        "Last 10 (ESPN): 54, 29, 7, 32, 51, 31, 32, 31, 23, 45 PRA - under 33.5 in 7 of 10; season 30.0, under in 17 of 23.",
-        "Posted PrizePicks 33.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 33.5 -112/-118 (no-vig under 50.6%).",
-        "Zubac is a strong defensive rebounder for IND; Giannis takes most of the boards and post touches when he plays."
+        "Last 10: 4, 10, 10, 12, 3, 3, 9, 16, 2, 8 - over 6.5 in 6 of 10 (avg 7.7); season over 18 of 28 (64%).",
+        "Posted PrizePicks 6.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 6.5 -125/-106 (no-vig over 51.9%).",
+        "Tobias Harris out keeps bench forward minutes open; a blowout helps bench scoring."
       ],
-      "risk": "High - boom games (54, 51, 45); if Giannis (toe) is ruled out, Bam's usage spikes - recheck before tip."
+      "risk": "Medium-High - streaky (2 points two games ago)."
     },
     {
       "rank": 11,
-      "player": "Jalen Green",
-      "team": "NO",
-      "opp": "GS",
-      "game": "GS @ NO",
+      "player": "Julian Champagnie",
+      "team": "SAS",
+      "opp": "MEM",
+      "game": "SAS @ MEM",
       "stat": "PTS",
       "side": "More",
-      "line": 12.5,
-      "lineSource": "PrizePicks",
-      "rating": 5,
-      "hitPct": 56,
-      "reasons": [
-        "Last 10 (ESPN): 12, 9, 16, 18, 14, 25, 16, 5, 15, 13 - over 12.5 in 7 of 10 (avg 14.3), 4 of his last 5.",
-        "Posted PrizePicks 12.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle 12.5 -120/-110 (no-vig over 51%).",
-        "Mathurin questionable - Green's minutes (19-37) go up when NOP's wings are short."
-      ],
-      "risk": "Medium-High - minutes vary a lot; a 5-point game three outings ago."
-    },
-    {
-      "rank": 12,
-      "player": "Stephen Curry",
-      "team": "GS",
-      "opp": "NO",
-      "game": "GS @ NO",
-      "stat": "PTS",
-      "side": "Less",
-      "line": 21.5,
+      "line": 8.5,
       "lineSource": "PrizePicks",
       "rating": 5,
       "hitPct": 55,
       "reasons": [
-        "Hasn't played since Nov 12 (right oblique tear, left after 6 min); questionable Monday per Steve Kerr and the official report.",
-        "Posted PrizePicks 21.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:51 AM ET)); Pinnacle has 22.5 with under -166 (no-vig over 41.7%) and FanDuel 21.5 -114/-114 - books expect a minutes-managed return.",
-        "Pre-injury he averaged 27.8 in his previous 10 - this is purely a minutes-restriction play."
+        "Last 10: 14, 20, 9, 22, 11, 7, 14, 27, 0, 6 - over 8.5 in 7 of 10 (avg 13.0); season over 17 of 28.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel/Pinnacle 8.5 -130/-102 (no-vig over 52.8%).",
+        "Starting role with Harris out, 21-37 min."
       ],
-      "risk": "High - may be ruled out (PrizePicks removes a DNP leg); with Porzingis, Butler and Moody out, usage is huge if minutes are normal."
+      "risk": "High - 0 and 6 in his last two; pure 3-point variance."
+    },
+    {
+      "rank": 12,
+      "player": "Corey Kispert",
+      "team": "ATL",
+      "opp": "BOS",
+      "game": "BOS @ ATL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 8.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 54,
+      "reasons": [
+        "Last 10: 7, 14, 8, 7, 18, 4, 12, 3, 16, 7 - over 8.5 in 4 of 10 (avg 9.6); season 9 of 20.",
+        "Posted PrizePicks 8.5 (PrizePicks column of the GetOdds public props feed (getoddsapi.com, updated 1:35 AM ET)); FanDuel 8.5 -106/-125 (no-vig over 48.1%).",
+        "Bet on role: Dort (shoulder) is out for the first time, freeing about 29 wing minutes; Kispert has been at 12-19 min."
+      ],
+      "risk": "High - history is under; this is a minutes-bump bet and BOS defends wings well."
     }
   ],
   "slips": [
@@ -264,35 +252,35 @@
       "type": "Power",
       "legs": [
         {
-          "player": "Kelly Oubre Jr.",
-          "team": "IND",
-          "stat": "PTS",
-          "side": "More",
-          "line": 11.5,
-          "hitPct": 64
-        },
-        {
-          "player": "Ivica Zubac",
-          "team": "IND",
-          "stat": "PTS",
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PA",
           "side": "Less",
-          "line": 12.5,
+          "line": 33.5,
+          "hitPct": 62
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SAS",
+          "stat": "PTS",
+          "side": "More",
+          "line": 16.5,
           "hitPct": 61
         },
         {
-          "player": "Derik Queen",
-          "team": "NO",
-          "stat": "PTS",
+          "player": "Jalen Johnson",
+          "team": "ATL",
+          "stat": "PRA",
           "side": "More",
-          "line": 9.5,
-          "hitPct": 61
+          "line": 36.5,
+          "hitPct": 60
         }
       ],
-      "fullSlipHitPct": 23.8,
-      "notes": "Top three legs by hit %. Full-slip % = product of the per-leg %s (assumes independent legs). PrizePicks lines from the GetOdds feed at 1:51 AM ET; check them in the app and recheck Giannis's status before entry.",
+      "fullSlipHitPct": 22.7,
+      "notes": "Top three legs by hit %. Full-slip % = product of per-leg %s (independent legs). One leg per angle: Tatum PA Less, Castle PTS More, Jalen Johnson PRA More. Recheck lines in the app before entry.",
       "correlations": [
-        "Teammates, same game (MIA @ IND): Oubre PTS More + Zubac PTS Less. Mildly positive - they share IND's shots, so an Oubre scoring night usually means fewer looks for Zubac. Both are exposed if Giannis sits (more paint points for Zubac).",
-        "Queen (NO vs GS) is a separate game - independent."
+        "Tatum (BOS) and Jalen Johnson (ATL) are opponents in the same game: a slow, low-scoring game (216.5 total) helps Tatum Less but hurts Johnson More - mild negative correlation, partly offset because Johnson's rebounding/usage rises with ATL injuries regardless of pace.",
+        "Castle is in the other game (SAS @ MEM) - independent."
       ]
     },
     {
@@ -300,54 +288,54 @@
       "type": "Flex",
       "legs": [
         {
-          "player": "Kelly Oubre Jr.",
-          "team": "IND",
-          "stat": "PTS",
-          "side": "More",
-          "line": 11.5,
-          "hitPct": 64
+          "player": "Jayson Tatum",
+          "team": "BOS",
+          "stat": "PA",
+          "side": "Less",
+          "line": 33.5,
+          "hitPct": 62
         },
         {
-          "player": "Derik Queen",
-          "team": "NO",
+          "player": "Stephon Castle",
+          "team": "SAS",
           "stat": "PTS",
           "side": "More",
-          "line": 9.5,
+          "line": 16.5,
           "hitPct": 61
         },
         {
-          "player": "Pascal Siakam",
-          "team": "IND",
-          "stat": "REB",
-          "side": "Less",
-          "line": 6.5,
+          "player": "Jalen Johnson",
+          "team": "ATL",
+          "stat": "PRA",
+          "side": "More",
+          "line": 36.5,
           "hitPct": 60
         },
         {
-          "player": "Zion Williamson",
-          "team": "NO",
+          "player": "Neemias Queta",
+          "team": "BOS",
           "stat": "PTS",
           "side": "More",
-          "line": 20.5,
+          "line": 8.5,
           "hitPct": 60
         },
         {
-          "player": "Josh Giddey",
-          "team": "CHI",
+          "player": "Isaiah Stewart",
+          "team": "MEM",
           "stat": "PTS",
-          "side": "Less",
-          "line": 12.5,
-          "hitPct": 58
+          "side": "More",
+          "line": 8.5,
+          "hitPct": 57
         }
       ],
-      "fullSlipHitPct": 8.2,
-      "notes": "fullSlipHitPct = all 5 hit (product of legs, assumes independent legs). Same assumption: exactly 4 of 5 = 26.6%, at least 4 of 5 = 34.7%, at least 3 of 5 = 69.3%.",
+      "fullSlipHitPct": 7.8,
+      "notes": "Power legs plus Queta PTS More 8.5 and Isaiah Stewart PTS More 8.5. 5 of 5 = 7.8%, 4+ = 33.7%, 3+ = 68.3% (independent legs, product method).",
       "correlations": [
-        "Teammates, same game (GS @ NO): Queen PTS More + Zion PTS More. Slightly negative - they compete for paint touches - but both benefit from GSW's missing size (Porzingis, Payton).",
-        "Teammates, same game (MIA @ IND): Oubre PTS More + Siakam REB Less. Roughly neutral.",
-        "Giddey PTS Less (BKN @ CHI) is a separate game - independent."
+        "Three legs in BOS @ ATL (Tatum, Queta, Jalen Johnson). Queta and Tatum are teammates: if Queta scores more inside, it slightly helps Tatum Less (fewer touches) - mildly positive pair.",
+        "Queta (BOS) vs Jalen Johnson (ATL) are opposing frontcourt players: Johnson's boards come partly from Queta's misses; mild negative.",
+        "Castle (SAS) and Stewart (MEM) are opponents: a SAS blowout helps Castle early but can cut Stewart's minutes - mild negative."
       ]
     }
   ],
-  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Lines were gathered around 1:51-2:05 AM ET Mon Dec 7, 2026: PrizePicks numbers come from the PrizePicks column of the GetOdds public props feed (Data: getoddsapi.com) because the PrizePicks API blocks automated fetches; Pinnacle/FanDuel prices are from the same feed. No estimated lines on this board. Injury info is from the official NBA 1:45 AM ET report plus ESPN injury notes, which are preliminary at this hour (Giannis, Curry, Larsson, Coby White, Barrett, Mathurin questionable; Powell doubtful). Form is each player's last 10 games from ESPN game logs. Hit percentages start from the last-10 and season hit rates, are pulled toward 50% and blended with the no-vig market price, then adjusted for injuries, minutes and spread/total context; slip percentages assume independent legs. 21+ where legal."
+  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Lines gathered about 1:35-2:00 AM ET Tue Dec 8, 2026: PrizePicks numbers come from the PrizePicks column of the GetOdds public props feed (Data: getoddsapi.com) because the PrizePicks API blocks automated fetches; FanDuel/Pinnacle prices from the same feed. No estimated lines on this board. Injury info is from the official NBA 1:30 AM ET report plus ESPN and is preliminary (Jerome, Coward, Grant, Pippen Jr. questionable). Form = last 10 games from ESPN game logs. Hit % blends last-10 and season hit rates, pulled toward 50% and toward the no-vig market price, then adjusted for injuries, minutes and spread/total; slip % assumes independent legs. 21+ where legal."
 }
