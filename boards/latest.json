@@ -1,41 +1,161 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-11",
-  "generatedAt": "2026-12-11T06:52:23Z",
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T06:55:00Z",
   "slate": [
     {
-      "away": "SAS",
-      "home": "BOS",
+      "away": "MIL",
+      "home": "MEM",
+      "tipoffEt": "5:00 PM",
+      "notes": "DK: MEM -9.5, total 226.5. MIL: Kuzma, Turner OUT; Trent Jr. QUESTIONABLE. MEM: Jerome, Boozer, GG Jackson, K. Lopez OUT."
+    },
+    {
+      "away": "CHA",
+      "home": "WSH",
+      "tipoffEt": "7:00 PM",
+      "notes": "DK: WSH -1.5, total 216.5. CHA: Knueppel OUT. WSH: Champagnie, Vukcevic, Watkins OUT."
+    },
+    {
+      "away": "ORL",
+      "home": "PHI",
+      "tipoffEt": "7:30 PM",
+      "notes": "DK: PHI -3.5, total 215.5. Both on 2nd night of a back-to-back. ORL: Banchero, Isaac, Penda OUT; Morales QUESTIONABLE. PHI: Jaylen Brown, Wade, Hukporti OUT."
+    },
+    {
+      "away": "GS",
+      "home": "CLE",
       "tipoffEt": "8:00 PM",
-      "notes": "NBA Cup Final at Hinkle Fieldhouse, Indianapolis (neutral site; BOS listed home), on Prime. Doesn't count in standings/season stats. DK: SAS -1.5, total 211.5, SAS ML -130. SAS 20-5 (117.4 PF/106.8 PA), BOS 16-8 (111.3 PF/102.7 PA). SAS won 126-105 on Nov 29. NBA injury report 1:45 AM ET: SAS Wembanyama (L knee contusion) and Harper (R ankle sprain) QUESTIONABLE; Harris, K. Johnson, Kornet, Quaintance OUT; BOS none listed."
+      "notes": "DK: CLE -3.5, total 233.5. GS: Butler, Moody, Porzingis OUT; Draymond Green (neck), Melton, Bassey QUESTIONABLE. CLE: Porter Jr., M. Thomas (illness) QUESTIONABLE."
+    },
+    {
+      "away": "NY",
+      "home": "MIA",
+      "tipoffEt": "8:30 PM",
+      "notes": "DK: MIA -2.5, total 224.5. NY: Clarkson, McBride OUT; Anunoby (hamstring) QUESTIONABLE. MIA: Larsson DOUBTFUL; Giannis, Klay AVAILABLE."
+    },
+    {
+      "away": "MIN",
+      "home": "PHX",
+      "tipoffEt": "9:00 PM",
+      "notes": "DK: MIN -1.5, total 216.5. MIN: Edwards, LaMelo Ball, DiVincenzo OUT; Beringer, J. Clark QUESTIONABLE. PHX: Kennard DOUBTFUL, M. Williams OUT."
+    },
+    {
+      "away": "DEN",
+      "home": "UTAH",
+      "tipoffEt": "9:30 PM",
+      "notes": "DK: DEN -5.5, total 235.5 (slate high). DEN: S. Jones OUT. UTAH: JJJ, Josh Green OUT; Nurkic, Mykhailiuk QUESTIONABLE."
+    },
+    {
+      "away": "ATL",
+      "home": "POR",
+      "tipoffEt": "10:00 PM",
+      "notes": "DK: POR -1.5, total 227.5. ATL: McCollum, Dort, Gueye, Newell, Veesaar OUT. POR: Holiday, Sharpe, Krejci OUT; Lillard DOUBTFUL; Yang QUESTIONABLE."
     }
   ],
   "ranked": [
     {
       "rank": 1,
-      "player": "De'Aaron Fox",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
+      "player": "Kentavious Caldwell-Pope",
+      "team": "PHI",
+      "opp": "ORL",
+      "game": "ORL @ PHI",
       "stat": "3PM",
-      "side": "Less",
-      "line": 1.5,
+      "side": "More",
+      "line": 0.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 8,
-      "hitPct": 66,
+      "hitPct": 74,
       "reasons": [
-        "L10: 0.6 3PM/game, under 1.5 in 8 of 10 (0 made in six straight from Nov 14–Nov 29); season 0.9/game, 2+ made only 7/22.",
-        "Low-volume perimeter role next to Castle/Harper/Vassell; 0-2 from three vs BOS on Nov 29.",
-        "DraftKings Under 1.5 at -217 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
+        "L10: 1.5 3PM/game, 1+ made in 9 of 10; season 23 of 28.",
+        "Jaylen Brown (hamstring) and Dean Wade OUT for PHI — more wing minutes; 2-5 3PA floor most nights.",
+        "DraftKings Over 0.5 at -225 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
       ],
-      "risk": "Trend ticking up: 2 made in 2 of his last 3 (Dec 3, Dec 9). If Harper (ankle) sits, Fox's on-ball usage rises."
+      "risk": "Played 25 min on the Friday back-to-back; a 0-for in a short-minute night (like Nov 24, 0-4) is the only path to a miss."
     },
     {
       "rank": 2,
-      "player": "Derrick White",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
+      "player": "Anthony Black",
+      "team": "ORL",
+      "opp": "PHI",
+      "game": "ORL @ PHI",
+      "stat": "RA",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 66,
+      "reasons": [
+        "L10: 9.4 R+A, over 6.5 in 9 of 10; season 16 of 18.",
+        "Banchero, Isaac and Penda OUT keeps Black at 30+ min as a primary handler/rebounding guard.",
+        "DraftKings Over 6.5 at -128 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Second night of a back-to-back (25 min vs CHI Fri); low-assist games (Nov 25: 4/2) happen when bench guards close."
+    },
+    {
+      "rank": 3,
+      "player": "Cam Spencer",
+      "team": "MEM",
+      "opp": "MIL",
+      "game": "MIL @ MEM",
+      "stat": "AST",
+      "side": "Less",
+      "line": 7.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 66,
+      "reasons": [
+        "L10: 6.0 AST, over 7.5 just 1 of 10 (11 on Nov 20); season 6 of 29.",
+        "Line inflated by Ty Jerome OUT, but Spencer has been the starter through that stretch and topped out at 7 in his last 9.",
+        "MEM -9.5 — blowout script trims starters' 4th-quarter minutes.",
+        "DraftKings Under 7.5 at -128 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Minutes trending up (37 at SAS Dec 9); MIL without Turner/Kuzma could make it a high-assist shootout."
+    },
+    {
+      "rank": 4,
+      "player": "Donovan Mitchell",
+      "team": "CLE",
+      "opp": "GS",
+      "game": "GS @ CLE",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 2.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 64,
+      "reasons": [
+        "L10: 1.9 3PM, over 2.5 just 1 of 10 (4 on Dec 6); season 6 of 26.",
+        "Volume down to ~6 3PA lately; scoring via drives/FTs (20+ in every L10 game).",
+        "Near-even price — best value of the cold-shooting unders.",
+        "DraftKings Under 2.5 at -108 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Total is 233.5 (highest pace game on the slate); one hot night (4+ makes) beats it."
+    },
+    {
+      "rank": 5,
+      "player": "VJ Edgecombe",
+      "team": "PHI",
+      "opp": "ORL",
+      "game": "ORL @ PHI",
+      "stat": "AST",
+      "side": "More",
+      "line": 3.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 64,
+      "reasons": [
+        "L10: 5.7 AST, 4+ in 9 of 10; 34.7 min L10.",
+        "Jaylen Brown OUT shifts more creation to Edgecombe/Maxey.",
+        "DraftKings Over 3.5 at -129 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Back-to-back; Orlando's length/defense held him to 3 AST only once in L10 (Dec 11 vs DET)."
+    },
+    {
+      "rank": 6,
+      "player": "Dillon Brooks",
+      "team": "PHX",
+      "opp": "MIN",
+      "game": "MIN @ PHX",
       "stat": "3PM",
       "side": "More",
       "line": 1.5,
@@ -43,202 +163,125 @@
       "rating": 7,
       "hitPct": 64,
       "reasons": [
-        "L10: 1.9 3PM/game, 2+ made in 8 of 10; season 1.9/game, over 14/23.",
-        "Steady 28–35 min; volume 6–12 3PA most nights; hit 2-3 from three vs SAS on Nov 29.",
-        "DraftKings Over 1.5 at -177 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
+        "L10: 2.4 3PM, 2+ in 8 of 10, including 5 straight (5,3,2,3,2).",
+        "Volume 4–6 3PA nightly in 30+ min; Kennard doubtful and M. Williams out leave shots for Brooks.",
+        "DraftKings Over 1.5 at -180 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
       ],
-      "risk": "Heavy juice already prices the edge; a 0-for night (like Nov 19 at DEN, 0-7) kills it."
+      "risk": "Heavy juice; 0-3 nights (Nov 26, Nov 28) show variance on low attempt counts."
     },
     {
-      "rank": 3,
-      "player": "Payton Pritchard",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
+      "rank": 7,
+      "player": "Ayo Dosunmu",
+      "team": "MIN",
+      "opp": "PHX",
+      "game": "MIN @ PHX",
+      "stat": "REB",
+      "side": "Less",
+      "line": 4.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 63,
+      "reasons": [
+        "L10: 3.5 REB, over 4.5 in 2 of 10; season 8 of 29.",
+        "Role is scoring guard (34 min with Edwards, Ball, DiVincenzo OUT) — usage up, not boards.",
+        "DraftKings Under 4.5 at -164 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "34–38 min workload; 5–6 boards happens (Nov 30, Dec 11). Beringer questionable could open more glass."
+    },
+    {
+      "rank": 8,
+      "player": "Bones Hyland",
+      "team": "MIN",
+      "opp": "PHX",
+      "game": "MIN @ PHX",
+      "stat": "AST",
+      "side": "Less",
+      "line": 4.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 62,
+      "reasons": [
+        "L10: 3.7 AST, 5+ in only 2 of 10; season 5 of 30.",
+        "Shooting-first role (6–12 3PA lately); Dosunmu and Kuminga handle much of the creation.",
+        "DraftKings Under 4.5 at -158 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "With Ball/Edwards out, Hyland is up to 25–28 min — he had 8 AST on Dec 2."
+    },
+    {
+      "rank": 9,
+      "player": "Tyrese Maxey",
+      "team": "PHI",
+      "opp": "ORL",
+      "game": "ORL @ PHI",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 2.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 62,
+      "reasons": [
+        "L10: 1.4 3PM, 3+ in just 2 of 10; 0-4 and 0-6 in his last two.",
+        "ORL-PHI total 215.5 is among the slate's lowest; Orlando defends the arc well.",
+        "DraftKings Under 2.5 at -190 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Brown OUT bumps Maxey's usage; a bounce-back 3–4 make night is very possible for a high-volume shooter."
+    },
+    {
+      "rank": 10,
+      "player": "Jamal Murray",
+      "team": "DEN",
+      "opp": "UTAH",
+      "game": "DEN @ UTAH",
+      "stat": "RA",
+      "side": "Less",
+      "line": 9.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 61,
+      "reasons": [
+        "L10: 8.0 R+A, over 9.5 in 1 of 10; season 9 of 25.",
+        "Scoring-heavy stretch (36, 39, 45 pts games) with assists at 3–7.",
+        "DraftKings Under 9.5 at -124 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+      ],
+      "risk": "Utah is a soft, fast defense (total 235.5); a 7-assist/4-rebound night beats it."
+    },
+    {
+      "rank": 11,
+      "player": "Karl-Anthony Towns",
+      "team": "NY",
+      "opp": "MIA",
+      "game": "NY @ MIA",
       "stat": "AST",
       "side": "More",
       "line": 3.5,
       "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 62,
-      "reasons": [
-        "L10: 4.6 AST, 4+ in 7 of 10; season over 16/24.",
-        "9 assists in 27 min vs SAS on Nov 29; 5 AST in each of his last 4 games, 30+ min recently.",
-        "DraftKings Over 3.5 at -164 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Bench-to-starter minute swings; blowout script (lost by 21 to SAS last meeting) can cap minutes."
-    },
-    {
-      "rank": 4,
-      "player": "Victor Wembanyama",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
-      "stat": "PR",
-      "side": "More",
-      "line": 42.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 61,
-      "reasons": [
-        "L10: 48.1 PR, over 42.5 in 8 of 10; L10 MIN 34.1, 35.1 PTS / 13.0 REB.",
-        "Torched BOS for 40 pts/10 reb (7 blk) on Nov 29; Kornet out removes backup-center minutes, more glass for Wemby.",
-        "Plans to play: 'I intend to play every game of my career' (Dec 10).",
-        "DraftKings Over 42.5 at -113 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "QUESTIONABLE (left knee contusion). Coach Johnson said they won't risk long-term health for the Cup game; minutes cap or late scratch possible. BOS allows only 102.7 PPG."
-    },
-    {
-      "rank": 5,
-      "player": "Stephon Castle",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
-      "stat": "AST",
-      "side": "More",
-      "line": 6.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
+      "rating": 6,
       "hitPct": 60,
       "reasons": [
-        "L10: 7.9 AST, 7+ in 7 of 10; 9 AST vs BOS on Nov 29.",
-        "L10 MIN 33.3 (up from 30.9 season); primary initiator with Harper hobbled and Keldon Johnson/Harris out.",
-        "DraftKings Over 6.5 at -115 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
+        "L10: 5.0 AST, 4+ in 8 of 10.",
+        "Clarkson and McBride OUT, Anunoby questionable — more offense runs through Towns at the elbow.",
+        "DraftKings Over 3.5 at -147 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
       ],
-      "risk": "If Wembanyama sits or is limited, finishing quality drops; SAS spreads creation among Fox/Harper."
-    },
-    {
-      "rank": 6,
-      "player": "Victor Wembanyama",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
-      "stat": "PTS",
-      "side": "More",
-      "line": 29.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 59,
-      "reasons": [
-        "L10: 35.1 PTS, 30+ in 7 of 10 (40, 34, 40, 44, 50, 32, 35); 13-23 FG, 13-15 FT vs BOS on Nov 29.",
-        "Usage spike with Harper questionable and Johnson/Harris out.",
-        "DraftKings Over 29.5 at -119 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Same knee-contusion/minutes risk as the PR leg; BOS is a top defense (102.7 PPG allowed)."
-    },
-    {
-      "rank": 7,
-      "player": "Devin Vassell",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
-      "stat": "3PM",
-      "side": "More",
-      "line": 1.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 59,
-      "reasons": [
-        "L10: 2.4 3PM, 2+ in 7 of 10; 2-5 from three vs BOS Nov 29.",
-        "32+ min in 4 of last 5 with Keldon Johnson (hamstring) and Tobias Harris (calf) out.",
-        "DraftKings Over 1.5 at -147 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Streaky: 1-7 from three on Dec 5; low floor if shots go to Wemby/Castle."
-    },
-    {
-      "rank": 8,
-      "player": "Neemias Queta",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
-      "stat": "PTS",
-      "side": "More",
-      "line": 9.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 57,
-      "reasons": [
-        "L10: 12.4 PTS, 10+ in 8 of 10; efficient (6-7 FG for 12 vs SAS Nov 29).",
-        "L10 MIN 25.7; starting C role over Mitchell Robinson.",
-        "DraftKings Over 9.5 at -104 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Wembanyama's rim protection (6.6 team BLK/game) and foul trouble (4–6 PF in several games) can cut minutes."
-    },
-    {
-      "rank": 9,
-      "player": "Stephon Castle",
-      "team": "SAS",
-      "opp": "BOS",
-      "game": "SAS @ BOS",
-      "stat": "PTS",
-      "side": "More",
-      "line": 17.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 56,
-      "reasons": [
-        "L10: 20.2 PTS, over in 7 of 10; 27 and 20 in last two games he played.",
-        "Free-throw volume up (10-11 FT on Dec 9).",
-        "DraftKings Over 17.5 at -113 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Scored 17 (just under) vs BOS Nov 29; inefficient nights (4-12 FG Dec 9) possible vs strong Celtics defense."
-    },
-    {
-      "rank": 10,
-      "player": "Derrick White",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
-      "stat": "PA",
-      "side": "More",
-      "line": 16.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 5,
-      "hitPct": 56,
-      "reasons": [
-        "L10: 17.6 PA, over in 7 of 10; season 17.8, over 14/23.",
-        "19 PA (14 pts, 5 ast) vs SAS Nov 29.",
-        "DraftKings Over 16.5 at -122 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Shares creation with Tatum/Pritchard/George; two L10 duds at 11."
-    },
-    {
-      "rank": 11,
-      "player": "Jayson Tatum",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
-      "stat": "REB",
-      "side": "More",
-      "line": 7.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 5,
-      "hitPct": 55,
-      "reasons": [
-        "L10: 8.6 REB, 8+ in 6 of 10; 36.2 L10 MIN.",
-        "SAS thinner up front with Kornet, Harris and Johnson out.",
-        "DraftKings Over 7.5 at -104 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
-      ],
-      "risk": "Wembanyama dominates the glass (12.3 RPG); Tatum had 7 vs SAS Nov 29; season over only 8/22."
+      "risk": "Miami's switching/Adebayo can push him to scoring; 2 AST on Dec 6."
     },
     {
       "rank": 12,
-      "player": "Paul George",
-      "team": "BOS",
-      "opp": "SAS",
-      "game": "SAS @ BOS",
+      "player": "Zach Edey",
+      "team": "MEM",
+      "opp": "MIL",
+      "game": "MIL @ MEM",
       "stat": "PTS",
       "side": "Less",
-      "line": 16.5,
+      "line": 10.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 5,
-      "hitPct": 53,
+      "hitPct": 59,
       "reasons": [
-        "L10: 15.2 PTS, over in only 4 of 10; 9 pts on 3-15 FG Dec 9, 12 vs SAS Nov 29.",
-        "Volatile shooting (1-8, 0-5, 1-5 from three in recent games).",
-        "DraftKings Under 16.5 at -107 (via ESPN odds feed, ~1:50 AM ET); PrizePicks line not publicly fetchable — confirm on app."
+        "L10: 8.6 PTS, over 10.5 in 2 of 10; only ~19 min/night.",
+        "MEM -9.5 blowout risk caps minutes further.",
+        "DraftKings Under 10.5 at -107 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
       ],
-      "risk": "Season avg 18.6 with 36/27/28-point ceilings; one hot shooting night beats this."
+      "risk": "MIL missing Turner and Kuzma — thin frontcourt could let Edey feast (23 pts vs WSH Nov 17)."
     }
   ],
   "slips": [
@@ -247,36 +290,34 @@
       "type": "Power",
       "legs": [
         {
-          "player": "De'Aaron Fox",
-          "team": "SAS",
+          "player": "Kentavious Caldwell-Pope",
+          "team": "PHI",
           "stat": "3PM",
+          "side": "More",
+          "line": 0.5,
+          "hitPct": 74
+        },
+        {
+          "player": "Cam Spencer",
+          "team": "MEM",
+          "stat": "AST",
           "side": "Less",
-          "line": 1.5,
+          "line": 7.5,
           "hitPct": 66
         },
         {
-          "player": "Derrick White",
-          "team": "BOS",
+          "player": "Donovan Mitchell",
+          "team": "CLE",
           "stat": "3PM",
-          "side": "More",
-          "line": 1.5,
+          "side": "Less",
+          "line": 2.5,
           "hitPct": 64
-        },
-        {
-          "player": "Stephon Castle",
-          "team": "SAS",
-          "stat": "AST",
-          "side": "More",
-          "line": 6.5,
-          "hitPct": 60
         }
       ],
-      "fullSlipHitPct": 25.3,
-      "notes": "Product of per-leg estimates (independence assumed). Avoids the Wembanyama-status legs; all three lines are DraftKings numbers — PrizePicks may differ.",
+      "fullSlipHitPct": 31.3,
+      "notes": "All 3 must hit: 0.74 × 0.66 × 0.64 = 31.3% (independence assumed). Three different games to limit shared-script risk. If KCP isn't offered at 0.5 on PrizePicks, swap in Anthony Black R+A More 6.5 (66%).",
       "correlations": [
-        "Same game (single-game slate): all legs SAS @ BOS.",
-        "Fox 3PM Less and Castle AST More are teammates: if Harper sits, both see more usage — mildly helps Castle, mildly hurts Fox Less.",
-        "White 3PM More is opponent to both SAS legs; little direct correlation."
+        "No same-game legs; all three are independent games (ORL@PHI, MIL@MEM, GS@CLE)."
       ]
     },
     {
@@ -284,55 +325,54 @@
       "type": "Flex",
       "legs": [
         {
-          "player": "De'Aaron Fox",
-          "team": "SAS",
-          "stat": "3PM",
-          "side": "Less",
-          "line": 1.5,
+          "player": "Anthony Black",
+          "team": "ORL",
+          "stat": "RA",
+          "side": "More",
+          "line": 6.5,
           "hitPct": 66
         },
         {
-          "player": "Derrick White",
-          "team": "BOS",
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "stat": "AST",
+          "side": "More",
+          "line": 3.5,
+          "hitPct": 64
+        },
+        {
+          "player": "Dillon Brooks",
+          "team": "PHX",
           "stat": "3PM",
           "side": "More",
           "line": 1.5,
           "hitPct": 64
         },
         {
-          "player": "Payton Pritchard",
-          "team": "BOS",
+          "player": "Bones Hyland",
+          "team": "MIN",
           "stat": "AST",
-          "side": "More",
-          "line": 3.5,
+          "side": "Less",
+          "line": 4.5,
           "hitPct": 62
         },
         {
-          "player": "Victor Wembanyama",
-          "team": "SAS",
-          "stat": "PR",
-          "side": "More",
-          "line": 42.5,
+          "player": "Jamal Murray",
+          "team": "DEN",
+          "stat": "RA",
+          "side": "Less",
+          "line": 9.5,
           "hitPct": 61
-        },
-        {
-          "player": "Stephon Castle",
-          "team": "SAS",
-          "stat": "AST",
-          "side": "More",
-          "line": 6.5,
-          "hitPct": 60
         }
       ],
-      "fullSlipHitPct": 9.6,
-      "notes": "All-5 hit = product of legs (9.6%). Est. P(at least 4 of 5) ≈ 38.3%, P(at least 3 of 5) ≈ 72.7% (independence assumed). Swap the Wembanyama leg (e.g., Vassell 3PM More 1.5) if he's ruled out or minutes-limited.",
+      "fullSlipHitPct": 10.2,
+      "notes": "All-5 = product of legs (10.2%). Est. P(at least 4 of 5) ≈ 39.8%, P(at least 3 of 5) ≈ 74.0% (independence assumed).",
       "correlations": [
-        "Same game: all legs SAS @ BOS.",
-        "Castle AST More + Wembanyama PR More are positively correlated (Castle feeds Wemby; both rise if Harper sits).",
-        "White 3PM More + Pritchard AST More are BOS teammates: positively correlated (Pritchard creating for White).",
-        "Fox 3PM Less is slightly negatively correlated with a Harper scratch (more Fox usage)."
+        "Opponents, same game: Black (ORL) R+A More and Edgecombe (PHI) AST More — mildly positive (pace/possessions), both on a back-to-back.",
+        "Opponents, same game: Brooks (PHX) 3PM More and Hyland (MIN) AST Less — roughly independent; a MIN shootout would hurt Hyland Less slightly.",
+        "Murray (DEN @ UTAH) independent of the others."
       ]
     }
   ],
-  "caveat": "Educational research board, not betting advice. Lines are DraftKings numbers pulled ~1:50 AM ET via ESPN; PrizePicks lines may differ. Injury report and lines are preliminary at this hour — Wembanyama and Harper are questionable; re-check before tip (8:00 PM ET)."
+  "caveat": "Educational research board, not betting advice. Lines are DraftKings numbers pulled ~1:50 AM ET via ESPN; PrizePicks lines may differ. Injury report (1:45 AM ET) and lines are preliminary at this hour — re-check Green, Anunoby, Trent Jr., Nurkic and Lillard before tip."
 }
