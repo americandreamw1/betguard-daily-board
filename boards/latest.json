@@ -1,287 +1,237 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T06:55:00Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T06:48:39.993Z",
   "slate": [
     {
-      "away": "MIL",
-      "home": "MEM",
+      "away": "BOS",
+      "home": "BKN",
+      "tipoffEt": "3:00 PM",
+      "notes": "DK: BOS -8.5, total 212.5. BOS on a back-to-back; Paul George and Neemias Queta questionable (rest). BKN: Grant Nelson, Nolan Traore, Moritz Wagner OUT."
+    },
+    {
+      "away": "TOR",
+      "home": "OKC",
+      "tipoffEt": "3:30 PM",
+      "notes": "DK: OKC -4.5, total 223.5. TOR: Kawhi Leonard, Trayce Jackson-Davis OUT; Murray-Boyles questionable. OKC: Holmgren, Jalen Williams, Cason Wallace, Sorber OUT."
+    },
+    {
+      "away": "DET",
+      "home": "IND",
       "tipoffEt": "5:00 PM",
-      "notes": "DK: MEM -9.5, total 226.5. MIL: Kuzma, Turner OUT; Trent Jr. QUESTIONABLE. MEM: Jerome, Boozer, GG Jackson, K. Lopez OUT."
+      "notes": "DK: IND -1.5, total 218.5. DET: Cade Cunningham, Jalen Duren, Paul Reed, Taurean Prince, Javonte Green OUT. IND: Haliburton questionable (calf); Furphy, Quenton Jackson, Sheppard OUT."
     },
     {
-      "away": "CHA",
-      "home": "WSH",
+      "away": "HOU",
+      "home": "CHI",
+      "tipoffEt": "6:00 PM",
+      "notes": "DK: HOU -10.5, total 226.5. CHI: Norman Powell, Caleb Wilson OUT; Leonard Miller questionable (illness)."
+    },
+    {
+      "away": "LAC",
+      "home": "SA",
       "tipoffEt": "7:00 PM",
-      "notes": "DK: WSH -1.5, total 216.5. CHA: Knueppel OUT. WSH: Champagnie, Vukcevic, Watkins OUT."
+      "notes": "DK: SA -6.5, total 221.5. No DK player props posted yet. SA: Wembanyama (hip), Dylan Harper, Tobias Harris questionable; De'Aaron Fox, Keldon Johnson OUT. LAC: Bradley Beal, Jordan Miller OUT."
     },
     {
-      "away": "ORL",
-      "home": "PHI",
-      "tipoffEt": "7:30 PM",
-      "notes": "DK: PHI -3.5, total 215.5. Both on 2nd night of a back-to-back. ORL: Banchero, Isaac, Penda OUT; Morales QUESTIONABLE. PHI: Jaylen Brown, Wade, Hukporti OUT."
-    },
-    {
-      "away": "GS",
-      "home": "CLE",
-      "tipoffEt": "8:00 PM",
-      "notes": "DK: CLE -3.5, total 233.5. GS: Butler, Moody, Porzingis OUT; Draymond Green (neck), Melton, Bassey QUESTIONABLE. CLE: Porter Jr., M. Thomas (illness) QUESTIONABLE."
-    },
-    {
-      "away": "NY",
-      "home": "MIA",
-      "tipoffEt": "8:30 PM",
-      "notes": "DK: MIA -2.5, total 224.5. NY: Clarkson, McBride OUT; Anunoby (hamstring) QUESTIONABLE. MIA: Larsson DOUBTFUL; Giannis, Klay AVAILABLE."
-    },
-    {
-      "away": "MIN",
-      "home": "PHX",
+      "away": "NO",
+      "home": "SAC",
       "tipoffEt": "9:00 PM",
-      "notes": "DK: MIN -1.5, total 216.5. MIN: Edwards, LaMelo Ball, DiVincenzo OUT; Beringer, J. Clark QUESTIONABLE. PHX: Kennard DOUBTFUL, M. Williams OUT."
-    },
-    {
-      "away": "DEN",
-      "home": "UTAH",
-      "tipoffEt": "9:30 PM",
-      "notes": "DK: DEN -5.5, total 235.5 (slate high). DEN: S. Jones OUT. UTAH: JJJ, Josh Green OUT; Nurkic, Mykhailiuk QUESTIONABLE."
-    },
-    {
-      "away": "ATL",
-      "home": "POR",
-      "tipoffEt": "10:00 PM",
-      "notes": "DK: POR -1.5, total 227.5. ATL: McCollum, Dort, Gueye, Newell, Veesaar OUT. POR: Holiday, Sharpe, Krejci OUT; Lillard DOUBTFUL; Yang QUESTIONABLE."
+      "notes": "DK: NO -4.5, total 230.5. NO: Mathurin, Matkovic questionable. SAC: Keegan Murray questionable, Ben Simmons OUT. Zach LaVine is not on the report but has not played since Nov 24 (low lines suggest a return or a minutes limit), so the board avoids him."
     }
   ],
   "ranked": [
     {
       "rank": 1,
-      "player": "Kentavious Caldwell-Pope",
-      "team": "PHI",
-      "opp": "ORL",
-      "game": "ORL @ PHI",
-      "stat": "3PM",
+      "player": "Aday Mara",
+      "team": "OKC",
+      "opp": "TOR",
+      "game": "TOR @ OKC",
+      "stat": "PTS",
       "side": "More",
-      "line": 0.5,
+      "line": 9.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 8,
-      "hitPct": 74,
+      "hitPct": 70,
       "reasons": [
-        "L10: 1.5 3PM/game, 1+ made in 9 of 10; season 23 of 28.",
-        "Jaylen Brown (hamstring) and Dean Wade OUT for PHI — more wing minutes; 2-5 3PA floor most nights.",
-        "DraftKings Over 0.5 at -225 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 13.3 PTS, over 9.5 in 10 of 10; season 16 of 24.",
+        "Chet Holmgren OUT (knee), so Mara keeps starting-center minutes (21–32 min lately).",
+        "TOR is thin up front: Trayce Jackson-Davis OUT, Collin Murray-Boyles questionable.",
+        "DraftKings Over 9.5 at -126 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "Played 25 min on the Friday back-to-back; a 0-for in a short-minute night (like Nov 24, 0-4) is the only path to a miss."
+      "risk": "Low-usage big; a 21-minute foul-trouble night (like Nov 14, 10 pts) sits right on the line."
     },
     {
       "rank": 2,
-      "player": "Anthony Black",
-      "team": "ORL",
-      "opp": "PHI",
-      "game": "ORL @ PHI",
-      "stat": "RA",
-      "side": "More",
+      "player": "Derrick White",
+      "team": "BOS",
+      "opp": "BKN",
+      "game": "BOS @ BKN",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 2.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 8,
+      "hitPct": 70,
+      "reasons": [
+        "L10: 2.2 3PM; 3+ made in only 2 of 10 (both 4s); season 6 of 26.",
+        "Second night of a back-to-back (36 min vs SA on Dec 12); BOS -8.5 means a blowout could cut his 4th quarter.",
+        "DraftKings Under 2.5 at -169 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
+      ],
+      "risk": "He hit 4 in two of his last five; a hot night or more minutes if Paul George rests (questionable, rest) beats it."
+    },
+    {
+      "rank": 3,
+      "player": "Marcus Smart",
+      "team": "HOU",
+      "opp": "CHI",
+      "game": "HOU @ CHI",
+      "stat": "PTS",
+      "side": "Less",
       "line": 6.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 7,
       "hitPct": 66,
       "reasons": [
-        "L10: 9.4 R+A, over 6.5 in 9 of 10; season 16 of 18.",
-        "Banchero, Isaac and Penda OUT keeps Black at 30+ min as a primary handler/rebounding guard.",
-        "DraftKings Over 6.5 at -128 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 4.5 PTS, under 6.5 in 9 of 10; season 14 of 20 under.",
+        "Bench role at 17–28 min with a low shot volume; 0 threes made in 6 of last 10.",
+        "DraftKings Under 6.5 at -112 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "Second night of a back-to-back (25 min vs CHI Fri); low-assist games (Nov 25: 4/2) happen when bench guards close."
-    },
-    {
-      "rank": 3,
-      "player": "Cam Spencer",
-      "team": "MEM",
-      "opp": "MIL",
-      "game": "MIL @ MEM",
-      "stat": "AST",
-      "side": "Less",
-      "line": 7.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 66,
-      "reasons": [
-        "L10: 6.0 AST, over 7.5 just 1 of 10 (11 on Nov 20); season 6 of 29.",
-        "Line inflated by Ty Jerome OUT, but Spencer has been the starter through that stretch and topped out at 7 in his last 9.",
-        "MEM -9.5 — blowout script trims starters' 4th-quarter minutes.",
-        "DraftKings Under 7.5 at -128 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
-      ],
-      "risk": "Minutes trending up (37 at SAS Dec 9); MIL without Turner/Kuzma could make it a high-assist shootout."
+      "risk": "HOU -10.5 blowout means more bench minutes in garbage time; one 11-point game in L10."
     },
     {
       "rank": 4,
-      "player": "Donovan Mitchell",
-      "team": "CLE",
-      "opp": "GS",
-      "game": "GS @ CLE",
-      "stat": "3PM",
-      "side": "Less",
-      "line": 2.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 64,
-      "reasons": [
-        "L10: 1.9 3PM, over 2.5 just 1 of 10 (4 on Dec 6); season 6 of 26.",
-        "Volume down to ~6 3PA lately; scoring via drives/FTs (20+ in every L10 game).",
-        "Near-even price — best value of the cold-shooting unders.",
-        "DraftKings Under 2.5 at -108 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
-      ],
-      "risk": "Total is 233.5 (highest pace game on the slate); one hot night (4+ makes) beats it."
-    },
-    {
-      "rank": 5,
-      "player": "VJ Edgecombe",
-      "team": "PHI",
-      "opp": "ORL",
-      "game": "ORL @ PHI",
-      "stat": "AST",
-      "side": "More",
-      "line": 3.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 7,
-      "hitPct": 64,
-      "reasons": [
-        "L10: 5.7 AST, 4+ in 9 of 10; 34.7 min L10.",
-        "Jaylen Brown OUT shifts more creation to Edgecombe/Maxey.",
-        "DraftKings Over 3.5 at -129 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
-      ],
-      "risk": "Back-to-back; Orlando's length/defense held him to 3 AST only once in L10 (Dec 11 vs DET)."
-    },
-    {
-      "rank": 6,
-      "player": "Dillon Brooks",
-      "team": "PHX",
-      "opp": "MIN",
-      "game": "MIN @ PHX",
+      "player": "Jabari Smith Jr.",
+      "team": "HOU",
+      "opp": "CHI",
+      "game": "HOU @ CHI",
       "stat": "3PM",
       "side": "More",
       "line": 1.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 7,
+      "hitPct": 66,
+      "reasons": [
+        "L10: 2.4 3PM, 2+ in 7 of 10; season 19 of 27.",
+        "Steady 24–36 min starter; CHI without Norman Powell and Caleb Wilson (both OUT).",
+        "DraftKings Over 1.5 at -192 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
+      ],
+      "risk": "Heavy juice; HOU -10.5 blowout could trim his minutes, and he made just 1 in three of his last 10."
+    },
+    {
+      "rank": 5,
+      "player": "Pascal Siakam",
+      "team": "IND",
+      "opp": "DET",
+      "game": "DET @ IND",
+      "stat": "PTS",
+      "side": "More",
+      "line": 19.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
+      "hitPct": 65,
+      "reasons": [
+        "L10: 21.9 PTS, over 19.5 in 8 of 10; season 19 of 27.",
+        "Tyrese Haliburton questionable (calf); if he sits, Siakam's usage climbs.",
+        "DET short-handed: Cade Cunningham, Jalen Duren, Paul Reed and Taurean Prince all OUT.",
+        "DraftKings Over 19.5 at -119 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
+      ],
+      "risk": "Minutes dipped to 25 in two of his last five; an IND blowout or Haliburton playing well would cap volume."
+    },
+    {
+      "rank": 6,
+      "player": "Kenrich Williams",
+      "team": "OKC",
+      "opp": "TOR",
+      "game": "TOR @ OKC",
+      "stat": "PTS",
+      "side": "More",
+      "line": 7.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 7,
       "hitPct": 64,
       "reasons": [
-        "L10: 2.4 3PM, 2+ in 8 of 10, including 5 straight (5,3,2,3,2).",
-        "Volume 4–6 3PA nightly in 30+ min; Kennard doubtful and M. Williams out leave shots for Brooks.",
-        "DraftKings Over 1.5 at -180 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 10.5 PTS, over 7.5 in 9 of 10; season 17 of 28.",
+        "OKC missing Jalen Williams, Cason Wallace and Holmgren, so Kenrich has a steady 21–28 min rotation role with 1–4 threes.",
+        "DraftKings Over 7.5 at -124 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "Heavy juice; 0-3 nights (Nov 26, Nov 28) show variance on low attempt counts."
+      "risk": "Floor-spacing role scorer; low end is 6–8 points, so the cushion is small."
     },
     {
       "rank": 7,
-      "player": "Ayo Dosunmu",
-      "team": "MIN",
-      "opp": "PHX",
-      "game": "MIN @ PHX",
-      "stat": "REB",
+      "player": "Josh Giddey",
+      "team": "CHI",
+      "opp": "HOU",
+      "game": "HOU @ CHI",
+      "stat": "PA",
       "side": "Less",
-      "line": 4.5,
+      "line": 21.5,
       "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 63,
+      "rating": 7,
+      "hitPct": 64,
       "reasons": [
-        "L10: 3.5 REB, over 4.5 in 2 of 10; season 8 of 29.",
-        "Role is scoring guard (34 min with Edwards, Ball, DiVincenzo OUT) — usage up, not boards.",
-        "DraftKings Under 4.5 at -164 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 19.7 P+A, under 21.5 in 7 of 10; season 20 of 26 under.",
+        "HOU is a strong defensive team and CHI is a 10.5-point underdog.",
+        "DraftKings Under 21.5 at -125 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "34–38 min workload; 5–6 boards happens (Nov 30, Dec 11). Beringer questionable could open more glass."
+      "risk": "Triple-double upside (45 P+A on Nov 23); a big assist night or garbage-time stat padding beats it."
     },
     {
       "rank": 8,
-      "player": "Bones Hyland",
-      "team": "MIN",
-      "opp": "PHX",
-      "game": "MIN @ PHX",
-      "stat": "AST",
-      "side": "Less",
-      "line": 4.5,
+      "player": "Shai Gilgeous-Alexander",
+      "team": "OKC",
+      "opp": "TOR",
+      "game": "TOR @ OKC",
+      "stat": "PA",
+      "side": "More",
+      "line": 35.5,
       "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 62,
+      "rating": 7,
+      "hitPct": 63,
       "reasons": [
-        "L10: 3.7 AST, 5+ in only 2 of 10; season 5 of 30.",
-        "Shooting-first role (6–12 3PA lately); Dosunmu and Kuminga handle much of the creation.",
-        "DraftKings Under 4.5 at -158 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 38.6 P+A, over 35.5 in 9 of 10; 30+ PTS in 7 of last 10.",
+        "OKC's injury list (J. Williams, Holmgren, Wallace OUT) puts even more creation on him; TOR without Kawhi Leonard (OUT).",
+        "DraftKings Over 35.5 at -122 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "With Ball/Edwards out, Hyland is up to 25–28 min — he had 8 AST on Dec 2."
+      "risk": "Season hit rate is only 15 of 26; OKC -4.5 could become a blowout and cost him 4th-quarter minutes."
     },
     {
       "rank": 9,
-      "player": "Tyrese Maxey",
-      "team": "PHI",
-      "opp": "ORL",
-      "game": "ORL @ PHI",
-      "stat": "3PM",
-      "side": "Less",
-      "line": 2.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 62,
-      "reasons": [
-        "L10: 1.4 3PM, 3+ in just 2 of 10; 0-4 and 0-6 in his last two.",
-        "ORL-PHI total 215.5 is among the slate's lowest; Orlando defends the arc well.",
-        "DraftKings Under 2.5 at -190 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
-      ],
-      "risk": "Brown OUT bumps Maxey's usage; a bounce-back 3–4 make night is very possible for a high-volume shooter."
-    },
-    {
-      "rank": 10,
-      "player": "Jamal Murray",
-      "team": "DEN",
-      "opp": "UTAH",
-      "game": "DEN @ UTAH",
-      "stat": "RA",
-      "side": "Less",
-      "line": 9.5,
-      "lineSource": "sportsbook:DraftKings",
-      "rating": 6,
-      "hitPct": 61,
-      "reasons": [
-        "L10: 8.0 R+A, over 9.5 in 1 of 10; season 9 of 25.",
-        "Scoring-heavy stretch (36, 39, 45 pts games) with assists at 3–7.",
-        "DraftKings Under 9.5 at -124 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
-      ],
-      "risk": "Utah is a soft, fast defense (total 235.5); a 7-assist/4-rebound night beats it."
-    },
-    {
-      "rank": 11,
-      "player": "Karl-Anthony Towns",
-      "team": "NY",
-      "opp": "MIA",
-      "game": "NY @ MIA",
-      "stat": "AST",
+      "player": "Jalen Smith",
+      "team": "CHI",
+      "opp": "HOU",
+      "game": "HOU @ CHI",
+      "stat": "PRA",
       "side": "More",
-      "line": 3.5,
+      "line": 21.5,
       "lineSource": "sportsbook:DraftKings",
       "rating": 6,
       "hitPct": 60,
       "reasons": [
-        "L10: 5.0 AST, 4+ in 8 of 10.",
-        "Clarkson and McBride OUT, Anunoby questionable — more offense runs through Towns at the elbow.",
-        "DraftKings Over 3.5 at -147 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 25.0 PRA, over 21.5 in 8 of 10; season 16 of 24.",
+        "Starting big with Leonard Miller questionable (illness); stretch-5 three volume plus rebounds.",
+        "DraftKings Over 21.5 at -113 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "Miami's switching/Adebayo can push him to scoring; 2 AST on Dec 6."
+      "risk": "Dud risk (8 PRA in 18 min on Dec 8); HOU's size and a lopsided game could cut his minutes."
     },
     {
-      "rank": 12,
-      "player": "Zach Edey",
-      "team": "MEM",
-      "opp": "MIL",
-      "game": "MIL @ MEM",
-      "stat": "PTS",
-      "side": "Less",
-      "line": 10.5,
+      "rank": 10,
+      "player": "RJ Barrett",
+      "team": "TOR",
+      "opp": "OKC",
+      "game": "TOR @ OKC",
+      "stat": "PA",
+      "side": "More",
+      "line": 19.5,
       "lineSource": "sportsbook:DraftKings",
-      "rating": 5,
-      "hitPct": 59,
+      "rating": 6,
+      "hitPct": 60,
       "reasons": [
-        "L10: 8.6 PTS, over 10.5 in 2 of 10; only ~19 min/night.",
-        "MEM -9.5 blowout risk caps minutes further.",
-        "DraftKings Under 10.5 at -107 (via ESPN odds feed, ~1:50 AM ET); PrizePicks API returned 403 — confirm PrizePicks number in app."
+        "L10: 25.5 P+A, over 19.5 in 9 of 10; season 16 of 19.",
+        "Kawhi Leonard OUT and Murray-Boyles questionable, so Barrett is a primary option.",
+        "DraftKings Over 19.5 at -120 via ESPN odds feed (~1:50 AM ET). PrizePicks board not pulled this run, so confirm the PrizePicks number in the app."
       ],
-      "risk": "MIL missing Turner and Kuzma — thin frontcourt could let Edey feast (23 pts vs WSH Nov 17)."
+      "risk": "Returned Dec 11 after about three weeks out and played only 23 min; a minutes limit against OKC's defense is the main miss path."
     }
   ],
   "slips": [
@@ -290,89 +240,87 @@
       "type": "Power",
       "legs": [
         {
-          "player": "Kentavious Caldwell-Pope",
-          "team": "PHI",
-          "stat": "3PM",
+          "player": "Aday Mara",
+          "team": "OKC",
+          "stat": "PTS",
           "side": "More",
-          "line": 0.5,
-          "hitPct": 74
+          "line": 9.5,
+          "hitPct": 70
         },
         {
-          "player": "Cam Spencer",
-          "team": "MEM",
-          "stat": "AST",
-          "side": "Less",
-          "line": 7.5,
-          "hitPct": 66
-        },
-        {
-          "player": "Donovan Mitchell",
-          "team": "CLE",
+          "player": "Derrick White",
+          "team": "BOS",
           "stat": "3PM",
           "side": "Less",
           "line": 2.5,
-          "hitPct": 64
+          "hitPct": 70
+        },
+        {
+          "player": "Marcus Smart",
+          "team": "HOU",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 6.5,
+          "hitPct": 66
         }
       ],
-      "fullSlipHitPct": 31.3,
-      "notes": "All 3 must hit: 0.74 × 0.66 × 0.64 = 31.3% (independence assumed). Three different games to limit shared-script risk. If KCP isn't offered at 0.5 on PrizePicks, swap in Anthony Black R+A More 6.5 (66%).",
-      "correlations": [
-        "No same-game legs; all three are independent games (ORL@PHI, MIL@MEM, GS@CLE)."
-      ]
+      "fullSlipHitPct": 32.3,
+      "notes": "Three separate games, so no direct correlation. Full-slip % is the product of the leg estimates.",
+      "correlations": []
     },
     {
       "name": "5-pick Flex",
       "type": "Flex",
       "legs": [
         {
-          "player": "Anthony Black",
-          "team": "ORL",
-          "stat": "RA",
+          "player": "Pascal Siakam",
+          "team": "IND",
+          "stat": "PTS",
           "side": "More",
-          "line": 6.5,
-          "hitPct": 66
+          "line": 19.5,
+          "hitPct": 65
         },
         {
-          "player": "VJ Edgecombe",
-          "team": "PHI",
-          "stat": "AST",
+          "player": "Kenrich Williams",
+          "team": "OKC",
+          "stat": "PTS",
           "side": "More",
-          "line": 3.5,
+          "line": 7.5,
           "hitPct": 64
         },
         {
-          "player": "Dillon Brooks",
-          "team": "PHX",
+          "player": "Josh Giddey",
+          "team": "CHI",
+          "stat": "PA",
+          "side": "Less",
+          "line": 21.5,
+          "hitPct": 64
+        },
+        {
+          "player": "Jabari Smith Jr.",
+          "team": "HOU",
           "stat": "3PM",
           "side": "More",
           "line": 1.5,
-          "hitPct": 64
+          "hitPct": 66
         },
         {
-          "player": "Bones Hyland",
-          "team": "MIN",
-          "stat": "AST",
-          "side": "Less",
-          "line": 4.5,
-          "hitPct": 62
-        },
-        {
-          "player": "Jamal Murray",
-          "team": "DEN",
-          "stat": "RA",
-          "side": "Less",
-          "line": 9.5,
-          "hitPct": 61
+          "player": "Shai Gilgeous-Alexander",
+          "team": "OKC",
+          "stat": "PA",
+          "side": "More",
+          "line": 35.5,
+          "hitPct": 63
         }
       ],
-      "fullSlipHitPct": 10.2,
-      "notes": "All-5 = product of legs (10.2%). Est. P(at least 4 of 5) ≈ 39.8%, P(at least 3 of 5) ≈ 74.0% (independence assumed).",
+      "fullSlipHitPct": 11.1,
+      "notes": "Full-slip (5/5) % is the product of the leg estimates. Independent-leg model: at least 4 of 5 is about 41.7%, at least 3 of 5 about 75.5%.",
       "correlations": [
-        "Opponents, same game: Black (ORL) R+A More and Edgecombe (PHI) AST More — mildly positive (pace/possessions), both on a back-to-back.",
-        "Opponents, same game: Brooks (PHX) 3PM More and Hyland (MIN) AST Less — roughly independent; a MIN shootout would hurt Hyland Less slightly.",
-        "Murray (DEN @ UTAH) independent of the others."
+        "Teammates: Kenrich Williams and Shai Gilgeous-Alexander (OKC), with a slight negative usage overlap.",
+        "Opponents: Josh Giddey PA Less (CHI) and Jabari Smith Jr. 3PM More (HOU). A HOU blowout helps the Giddey Less but can trim Jabari's minutes.",
+        "Siakam's PTS More gets stronger if Haliburton sits."
       ]
     }
   ],
-  "caveat": "Educational research board, not betting advice. Lines are DraftKings numbers pulled ~1:50 AM ET via ESPN; PrizePicks lines may differ. Injury report (1:45 AM ET) and lines are preliminary at this hour — re-check Green, Anunoby, Trent Jr., Nurkic and Lillard before tip."
+  "caveat": "Educational research board, not betting advice. Lines and injury statuses are as of about 1:50 AM ET and are preliminary; check final reports and PrizePicks lines before tip-off."
 }
