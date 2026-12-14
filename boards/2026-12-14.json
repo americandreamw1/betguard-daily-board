@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T06:55:12Z",
+  "slate": [
+    {
+      "away": "TOR",
+      "home": "CHA",
+      "tipoffEt": "7:00 PM",
+      "notes": "TOR -1.5, O/U 210.5 (via ESPN). TOR 10-14, CHA 6-17. TOR on a back-to-back (lost at OKC Sun). CHA: Knueppel out. TOR: Murray-Boyles (leg) and Jackson-Davis out per ESPN; TOR's official report not yet submitted."
+    },
+    {
+      "away": "BKN",
+      "home": "DET",
+      "tipoffEt": "7:00 PM",
+      "notes": "DET -8.5, O/U 212.5. BKN 8-16, DET 15-9. Both teams on a back-to-back. DET: Cunningham (knee) out 2+ weeks; Duren, Reed, Javonte Green missed Sunday. BKN: Traore out. Neither team's official report submitted yet."
+    },
+    {
+      "away": "PHI",
+      "home": "ORL",
+      "tipoffEt": "7:00 PM",
+      "notes": "PHI -2.5, O/U 210.5. PHI 18-8, ORL 12-11. Rematch of Saturday (ORL won 118-100). PHI: Jaylen Brown, Dean Wade, Hukporti out; Barlow probable. ORL: Banchero, Franz Wagner (ankle, injured Saturday), Isaac, Penda, Nelson out; Bitadze available."
+    },
+    {
+      "away": "WSH",
+      "home": "BOS",
+      "tipoffEt": "7:30 PM",
+      "notes": "BOS -10.5, O/U 213.5. WSH 9-16, BOS 17-8. BOS on a back-to-back but rested George, Queta and Pritchard (personal) on Sunday. WSH: Kyshawn George questionable (wrist); Champagnie, Vukcevic, Watkins out. BOS official report not yet submitted."
+    },
+    {
+      "away": "MIA",
+      "home": "CHI",
+      "tipoffEt": "8:00 PM",
+      "notes": "MIA -7.5, O/U 234.5 (highest total on the slate). MIA 16-8, CHI 10-14. CHI on a back-to-back. MIA: Giannis available (toe), Larsson questionable. CHI: Powell (hamstring management) and Leonard Miller missed Sunday; Caleb Wilson out; CHI report not yet submitted."
+    },
+    {
+      "away": "MIL",
+      "home": "DAL",
+      "tipoffEt": "8:00 PM",
+      "notes": "DAL -7.5, O/U 231.5. MIL 5-21, DAL 13-10. MIL: Turner out (MCL), Kuzma questionable, Trent probable. DAL: Kyrie Irving doubtful (thumb), Cisse questionable; Lively, de Larrea, Biberovic out."
+    },
+    {
+      "away": "GS",
+      "home": "MEM",
+      "tipoffEt": "8:00 PM",
+      "notes": "GS -1.5, O/U 223.5. GS 14-10, MEM 17-9. GS: Draymond Green and Payton II questionable; Butler, Moody out; Porzingis away from the team. MEM: Jerome, Boozer, GG Jackson, Karim Lopez, Saunders out."
+    },
+    {
+      "away": "NY",
+      "home": "HOU",
+      "tipoffEt": "8:30 PM",
+      "notes": "HOU -4.5, O/U 212.5. NY 13-12, HOU 19-6. HOU on a back-to-back (lost at CHI). NY: Brunson questionable (wrist); Clarkson, McBride out. HOU report not yet submitted."
+    },
+    {
+      "away": "ATL",
+      "home": "PHX",
+      "tipoffEt": "9:00 PM",
+      "notes": "PHX -2.5, O/U 222.5. ATL 15-9, PHX 10-14. ATL: Jalen Johnson out (ankle), Dort questionable; McCollum, Gueye, Newell, Veesaar out. PHX: Kennard and Mark Williams out, Maluach questionable."
+    },
+    {
+      "away": "MIN",
+      "home": "UTAH",
+      "tipoffEt": "9:00 PM",
+      "notes": "MIN -4.5, O/U 224.5. MIN 19-7, UTAH 7-19. MIN: Edwards and DiVincenzo out; LaMelo Ball, Shannon, Beringer, Clark questionable. UTAH: Jaren Jackson Jr. questionable (knee), Josh Green out. Thin public prop market so far."
+    },
+    {
+      "away": "NO",
+      "home": "LAL",
+      "tipoffEt": "10:00 PM",
+      "notes": "LAL -6.5, O/U 228.5. NO 8-18, LAL 18-6. NO on a back-to-back after a late game at SAC. LAL: Doncic out (calf), Grimes available. NO report not yet submitted (Mathurin and Matkovic missed Sunday)."
+    }
+  ],
+  "ranked": [
+    {
+      "rank": 1,
+      "player": "Derrick White",
+      "team": "BOS",
+      "opp": "WSH",
+      "game": "WSH @ BOS",
+      "stat": "PRA",
+      "side": "Less",
+      "line": 27.5,
+      "lineSource": "sportsbook:BetRivers",
+      "rating": 8,
+      "hitPct": 66,
+      "reasons": [
+        "Last 10 (ESPN, oldest to newest): 22, 18, 16, 24, 21, 24, 26, 22, 25, 26 PRA - under 27.5 in 10 of 10 (avg 22.4); season 21.4, under in 23 of 25.",
+        "Posted 27.5 at BetRivers (under -118) and Hard Rock (over -105) (getoddy.com public prop table, as of 1:46-1:51 AM ET). PrizePicks posts White at PA 23.5 instead (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET) - he is under that in 9 of his last 10.",
+        "His 24.6 PRA over the last five came with heavier usage; Sunday's 26 at Brooklyn (36 min) came with Paul George, Payton Pritchard and Neemias Queta all resting. They should return Monday, which cuts his touches.",
+        "Boston is a 10.5-point home favorite over 9-16 Washington (O/U 213.5), so the starters could sit early, and it's the second night of a back-to-back."
+      ],
+      "risk": "Low-Medium - the line sits 6 points above his average, so the books may expect more usage. If Pritchard (personal) misses again, White's role grows."
+    },
+    {
+      "rank": 2,
+      "player": "Naz Reid",
+      "team": "CHA",
+      "opp": "TOR",
+      "game": "TOR @ CHA",
+      "stat": "3PM",
+      "side": "More",
+      "line": 1.5,
+      "lineSource": "sportsbook:Fanatics",
+      "rating": 7,
+      "hitPct": 64,
+      "reasons": [
+        "Last 10 threes (ESPN): 4, 2, 3, 2, 1, 2, 1, 3, 4, 2 - 2+ in 8 of 10; season 2.4 per game, 2+ in 18 of 23. Last five: 2-5, 1-4, 3-4, 4-11, 2-7 from three.",
+        "Posted 1.5 at Fanatics, over -205 (getoddy.com public prop table, as of 1:46-1:51 AM ET), about 62% no-vig - the most lopsided price on this list. No PrizePicks number is in the public feed.",
+        "He's playing 32-42 minutes as a featured option with Kon Knueppel out (hamstring, no timetable). Toronto is on the second night of a back-to-back after losing at OKC."
+      ],
+      "risk": "Medium - the 210.5 total is the lowest on the slate, and he has two 1-make games in his last 10. Heavy juice, so PrizePicks may post 2.5."
+    },
+    {
+      "rank": 3,
+      "player": "Goga Bitadze",
+      "team": "ORL",
+      "opp": "PHI",
+      "game": "PHI @ ORL",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 8.5,
+      "lineSource": "sportsbook:theScore Bet",
+      "rating": 7,
+      "hitPct": 64,
+      "reasons": [
+        "Last 10 (ESPN): 8, 4, 1, 2, 4, 4, 5, 8, 6, 6 - under 8.5 in 10 of 10 (avg 4.8), even on 25-33 minutes; season 4.9 ppg, under in 19 of 21.",
+        "Posted 8.5 at theScore Bet (under -125) and DraftKings (over +107) (getoddy.com public prop table, as of 1:46-1:51 AM ET) - no-vig about 53% under.",
+        "He's a screen-and-rebound big (cleared on the official report wearing a face mask). Franz Wagner (ankle, 7-10 days) and Paolo Banchero being out sends shots to Bane, Black, Suggs and Porter Jr., not to the backup center."
+      ],
+      "risk": "Medium - with Wagner and Jonathan Isaac out, a bump in minutes and a couple of putbacks could get him to 9+. Rematch of Saturday's game (ORL won 118-100)."
+    },
+    {
+      "rank": 4,
+      "player": "VJ Edgecombe",
+      "team": "PHI",
+      "opp": "ORL",
+      "game": "PHI @ ORL",
+      "stat": "AST",
+      "side": "More",
+      "line": 3.5,
+      "lineSource": "sportsbook:Pinnacle",
+      "rating": 7,
+      "hitPct": 63,
+      "reasons": [
+        "Last 10 assists (ESPN): 6, 7, 5, 7, 7, 6, 4, 6, 3, 6 - 4+ in 9 of 10 (avg 5.7) on 30-38 minutes; season 4.6, 4+ in 16 of 25.",
+        "Posted 3.5 at Pinnacle and FanDuel, over -162 (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET), about 58% no-vig. PrizePicks has 4 (needs 5+, getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET) - he cleared that in 8 of 10 but only 14 of 25 this season, so on PrizePicks this is closer to 55%.",
+        "Jaylen Brown (hamstring) has been out since Nov. 25, so every game in the last 10 was without him and Edgecombe has more of the ball. He had 6 against Orlando on Saturday."
+      ],
+      "risk": "Medium - 3 assists two games ago; LeBron and Maxey control the ball late in close games (PHI -2.5)."
+    },
+    {
+      "rank": 5,
+      "player": "Marcus Smart",
+      "team": "HOU",
+      "opp": "NY",
+      "game": "NY @ HOU",
+      "stat": "PA",
+      "side": "Less",
+      "line": 13.5,
+      "lineSource": "sportsbook:Hard Rock",
+      "rating": 7,
+      "hitPct": 62,
+      "reasons": [
+        "Last 10 PA (ESPN): 8, 5, 7, 7, 12, 7, 15, 4, 6, 13 - under 13.5 in 9 of 10 (avg 8.4); season 9.3, under in 17 of 19.",
+        "Posted 13.5 at Hard Rock (under -125) and theScore Bet (over +100) (getoddy.com public prop table, as of 1:46-1:51 AM ET).",
+        "He plays 18-28 minutes off the bench as a defender, with Sengun, Sheppard and Jabari Smith Jr. as the main ball-handlers and shooters. Houston is on the second night of a back-to-back (lost 115-107 at CHI on Sunday)."
+      ],
+      "risk": "Medium - 15 and 13 in the window; if Brunson (wrist, questionable) sits, the game is more open and Smart's minutes could go up."
+    },
+    {
+      "rank": 6,
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "opp": "NY",
+      "game": "NY @ HOU",
+      "stat": "AST",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "sportsbook:Hard Rock",
+      "rating": 7,
+      "hitPct": 61,
+      "reasons": [
+        "Last 10 assists (ESPN): 1, 10, 7, 11, 4, 8, 8, 8, 11, 11 - 7+ in 8 of 10 (the 1 came in a 14-minute game), all of his last 5 (avg 9.2); season 7.5, 7+ in 17 of 23.",
+        "Posted 6.5 at Hard Rock (over -125) (getoddy.com public prop table, as of 1:46-1:51 AM ET), about 56% no-vig to the over.",
+        "Houston's offense runs through him at the elbow. The Knicks are thin in the backcourt (Clarkson and McBride out, Brunson questionable). HOU is a 4.5-point favorite (O/U 212.5)."
+      ],
+      "risk": "Medium - second night of a back-to-back, slow-paced 212.5 total, and a bigger Knicks front line could cut down his post entries."
+    },
+    {
+      "rank": 7,
+      "player": "LeBron James",
+      "team": "PHI",
+      "opp": "ORL",
+      "game": "PHI @ ORL",
+      "stat": "PRA",
+      "side": "More",
+      "line": 28.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "Last 10 PRA (ESPN): 33, 31, 33, 32, 47, 34, 34, 36, 24, 25 - over 28.5 in 8 of 10 (avg 32.9) on 27-38 minutes; season 30.9, over in 14 of 20.",
+        "Posted PrizePicks 28.5 (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET); Pinnacle and FanDuel 28.5 over -125 (about 52% no-vig).",
+        "With Jaylen Brown out, LeBron handles the ball a lot. Orlando is without Banchero, Franz Wagner and Isaac, which weakens their size and wing defense."
+      ],
+      "risk": "Medium - his last two (24 vs DET, 25 vs ORL on Saturday) both missed. A 2-for-2 skid at his age could mean minutes are being managed."
+    },
+    {
+      "rank": 8,
+      "player": "Miles Bridges",
+      "team": "PHX",
+      "opp": "ATL",
+      "game": "ATL @ PHX",
+      "stat": "RA",
+      "side": "More",
+      "line": 7.5,
+      "lineSource": "sportsbook:betPARX",
+      "rating": 6,
+      "hitPct": 59,
+      "reasons": [
+        "Last 10 RA (ESPN): 13, 16, 12, 5, 8, 10, 8, 10, 5, 8 - over 7.5 in 8 of 10 (avg 9.5); season 9.8, over in 18 of 24.",
+        "Posted 7.5 at betPARX (over -134) (getoddy.com public prop table, as of 1:46-1:51 AM ET), about 54% no-vig to the over.",
+        "Phoenix is short in the frontcourt (Mark Williams out after shoulder surgery, Khaman Maluach questionable), so more boards go to Bridges. Atlanta's frontcourt is depleted too (Jalen Johnson, Gueye, Newell and Veesaar out)."
+      ],
+      "risk": "Medium - two 5s in his last 10; if Maluach plays, he takes some boards."
+    },
+    {
+      "rank": 9,
+      "player": "Payton Pritchard",
+      "team": "BOS",
+      "opp": "WSH",
+      "game": "WSH @ BOS",
+      "stat": "PRA",
+      "side": "Less",
+      "line": 27.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 58,
+      "reasons": [
+        "Last 10 PRA (ESPN): 23, 10, 20, 17, 20, 20, 24, 29, 27, 10 - under 27.5 in 9 of 10 (avg 20.0); season 20.4, under in 20 of 25.",
+        "Posted PrizePicks 27.5 (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET); BetRivers/Hard Rock 27.5 at about -110 each way, FanDuel 28.5.",
+        "Boston is a 10.5-point favorite, so bench minutes come in garbage time rather than as a featured role. White and George share the ball-handling."
+      ],
+      "risk": "Medium-High - he missed Sunday for a personal reason and his status is unconfirmed (BOS hadn't submitted its report at 1:45 AM ET). He's had 29 and 27 recently."
+    },
+    {
+      "rank": 10,
+      "player": "Michael Porter Jr.",
+      "team": "NO",
+      "opp": "LAL",
+      "game": "NO @ LAL",
+      "stat": "3PM",
+      "side": "More",
+      "line": 2.5,
+      "lineSource": "sportsbook:theScore Bet",
+      "rating": 6,
+      "hitPct": 58,
+      "reasons": [
+        "Last 10 threes (ESPN): 3, 0, 2, 3, 4, 6, 6, 5, 3, 3 - 3+ in 8 of 10, all of his last 5 (6-14, 6-12, 5-8, 3-8, 3-6); season 3.3, 3+ in 17 of 23.",
+        "Posted 2.5 at theScore Bet (over -145); FanDuel under +112 (getoddy.com public prop table, as of 1:46-1:51 AM ET) - about 56% no-vig.",
+        "He takes 6-14 threes in 31-42 minutes as New Orleans' top shooter. The Lakers are without Doncic (calf), and the 228.5 total is one of the higher ones."
+      ],
+      "risk": "Medium - second night of a back-to-back after a late game in Sacramento; 0 and 2 earlier in the window."
+    },
+    {
+      "rank": 11,
+      "player": "Anthony Black",
+      "team": "ORL",
+      "opp": "PHI",
+      "game": "PHI @ ORL",
+      "stat": "AST",
+      "side": "More",
+      "line": 4.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "Last 10 assists (ESPN): 7, 6, 6, 2, 2, 5, 8, 3, 6, 6 - 5+ in 7 of 10 (avg 5.1), 4 of his last 5; season 5.3, 5+ in 14 of 19.",
+        "Posted PrizePicks 4.5 (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET); FanDuel over -136, Pinnacle -129 (about 53% no-vig).",
+        "Franz Wagner (ankle) is now out along with Banchero, so more of Orlando's playmaking goes through Black and Suggs."
+      ],
+      "risk": "Medium - two 2-assist games in the window; Suggs and Porter Jr. also handle the ball."
+    },
+    {
+      "rank": 12,
+      "player": "Cooper Flagg",
+      "team": "DAL",
+      "opp": "MIL",
+      "game": "MIL @ DAL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 27.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "Last 10 points (ESPN): 17, 33, 22, 28, 24, 34, 17, 28, 38, 25 - over 27.5 in 5 of 10 (avg 26.6), last five avg 28.4; season 25.2.",
+        "Posted PrizePicks 27.5 (getoddsapi.com public props feed (PrizePicks column), updated 1:50 AM ET); Pinnacle and FanDuel over -128 (about 52% no-vig).",
+        "Kyrie Irving (thumb) is doubtful, so Flagg's usage goes up. Milwaukee is 5-21 and without Myles Turner (MCL); 231.5 total."
+      ],
+      "risk": "High - Dallas is a 7.5-point favorite, so a blowout could cut his fourth-quarter minutes; season hit rate is only 9 of 22."
+    }
+  ],
+  "slips": [
+    {
+      "name": "3-pick Power",
+      "type": "Power",
+      "legs": [
+        {
+          "player": "Derrick White",
+          "team": "BOS",
+          "stat": "PRA",
+          "side": "Less",
+          "line": 27.5,
+          "hitPct": 66
+        },
+        {
+          "player": "Goga Bitadze",
+          "team": "ORL",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 8.5,
+          "hitPct": 64
+        },
+        {
+          "player": "Naz Reid",
+          "team": "CHA",
+          "stat": "3PM",
+          "side": "More",
+          "line": 1.5,
+          "hitPct": 64
+        }
+      ],
+      "fullSlipHitPct": 27,
+      "notes": "Three legs from three games with the strongest form: White and Bitadze unders (10 of 10 under in their last 10) plus Reid's threes. Product of legs = 27.0%. On PrizePicks, check that White is posted at PRA 27.5 (the PrizePicks feed only showed PA 23.5 - swap it in at about 62% if PRA isn't offered) and that Reid isn't posted at 2.5.",
+      "correlations": [
+        "No same-game or teammate overlap: WSH @ BOS, PHI @ ORL and TOR @ CHA are separate games.",
+        "White under is positively tied to a Boston blowout (BOS -10.5)."
+      ]
+    },
+    {
+      "name": "5-pick Flex",
+      "type": "Flex",
+      "legs": [
+        {
+          "player": "VJ Edgecombe",
+          "team": "PHI",
+          "stat": "AST",
+          "side": "More",
+          "line": 3.5,
+          "hitPct": 63
+        },
+        {
+          "player": "Marcus Smart",
+          "team": "HOU",
+          "stat": "PA",
+          "side": "Less",
+          "line": 13.5,
+          "hitPct": 62
+        },
+        {
+          "player": "Alperen Sengun",
+          "team": "HOU",
+          "stat": "AST",
+          "side": "More",
+          "line": 6.5,
+          "hitPct": 61
+        },
+        {
+          "player": "LeBron James",
+          "team": "PHI",
+          "stat": "PRA",
+          "side": "More",
+          "line": 28.5,
+          "hitPct": 60
+        },
+        {
+          "player": "Miles Bridges",
+          "team": "PHX",
+          "stat": "RA",
+          "side": "More",
+          "line": 7.5,
+          "hitPct": 59
+        }
+      ],
+      "fullSlipHitPct": 8.4,
+      "notes": "All 5 hit about 8.4% (product of legs, assuming independence); at least 4 of 5 about 35.4%; at least 3 of 5 about 70.0%. On PrizePicks, Edgecombe is posted at 4 (needs 5+), which lowers that leg to about 55%.",
+      "correlations": [
+        "Teammates: Edgecombe AST More + LeBron PRA More (PHI) - both benefit from Brown's absence and PHI scoring well, but they compete for the same assists (mixed correlation).",
+        "Teammates: Smart PA Less + Sengun AST More (HOU) - mild positive: when the offense runs through Sengun, Smart's touches drop.",
+        "Bridges (ATL @ PHX) is independent of the others."
+      ]
+    }
+  ],
+  "caveat": "Educational research board, not betting advice and not a prediction. BetGuard never places bets. Built about 1:50-2:10 AM ET Mon Dec 14, 2026. PrizePicks lines come from the PrizePicks column of the getoddsapi.com public props feed (Data: getoddsapi.com) because the PrizePicks API blocks automated fetches. Sportsbook lines are from getoddy.com public per-game prop tables (the book named posts the listed price). No estimated lines. Injury info is from the official NBA 1:45 AM ET report and ESPN and is preliminary: 7 teams had not submitted, and Brunson, Draymond Green, LaMelo Ball, Jaren Jackson Jr., Kuzma and Kyshawn George are questionable. Lines move. Form is each player's last 10 games from ESPN game logs. Hit % blends last-10 and season hit rates, pulled toward 50% and toward the no-vig market price, then adjusted for injuries, minutes, rest and spread/total. Slip % assumes independent legs. 21+ where legal."
+}
