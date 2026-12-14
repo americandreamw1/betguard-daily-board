@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T17:45:21.436Z",
+  "stakes": {
+    "pick": 10,
+    "parlay": 10
+  },
+  "oddsDefaults": {
+    "pick": -119,
+    "parlayLeg": -110
+  },
+  "days": [
+    {
+      "date": "2026-12-01",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:17.944Z",
+      "picks": {
+        "count": 10,
+        "wins": 6,
+        "losses": 4,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 100,
+        "returned": 110.42,
+        "profit": 10.42,
+        "winRate": 0.6,
+        "roi": 0.1042
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 1,
+        "losses": 0,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 70,
+        "profit": 50,
+        "winRate": 0.5,
+        "roi": 2.5
+      },
+      "dayProfit": 60.42,
+      "runningProfit": {
+        "picks": 10.42,
+        "parlays": 50,
+        "combined": 60.42
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:18.652Z",
+      "picks": {
+        "count": 12,
+        "wins": 5,
+        "losses": 7,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 91.42,
+        "profit": -28.58,
+        "winRate": 0.4167,
+        "roi": -0.2382
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 4,
+        "profit": -16,
+        "winRate": 0,
+        "roi": -0.8
+      },
+      "dayProfit": -44.58,
+      "runningProfit": {
+        "picks": -18.16,
+        "parlays": 34,
+        "combined": 15.84
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:18.817Z",
+      "picks": {
+        "count": 10,
+        "wins": 5,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 100,
+        "returned": 93.79,
+        "profit": -6.21,
+        "winRate": 0.5,
+        "roi": -0.0621
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 4,
+        "profit": -16,
+        "winRate": 0,
+        "roi": -0.8
+      },
+      "dayProfit": -22.21,
+      "runningProfit": {
+        "picks": -24.37,
+        "parlays": 18,
+        "combined": -6.37
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:18.947Z",
+      "picks": {
+        "count": 10,
+        "wins": 9,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 100,
+        "returned": 164.33,
+        "profit": 64.33,
+        "winRate": 0.9,
+        "roi": 0.6433
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 2,
+        "losses": 0,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 150,
+        "profit": 130,
+        "winRate": 1,
+        "roi": 6.5
+      },
+      "dayProfit": 194.33,
+      "runningProfit": {
+        "picks": 39.96,
+        "parlays": 148,
+        "combined": 187.96
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:19.104Z",
+      "picks": {
+        "count": 11,
+        "wins": 6,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 110,
+        "returned": 94.68,
+        "profit": -15.32,
+        "winRate": 0.5455,
+        "roi": -0.1393
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 1,
+        "losses": 0,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 54,
+        "profit": 34,
+        "winRate": 0.5,
+        "roi": 1.7
+      },
+      "dayProfit": 18.68,
+      "runningProfit": {
+        "picks": 24.64,
+        "parlays": 182,
+        "combined": 206.64
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:19.665Z",
+      "picks": {
+        "count": 12,
+        "wins": 5,
+        "losses": 7,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 92.39,
+        "profit": -27.61,
+        "winRate": 0.4167,
+        "roi": -0.2301
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 0,
+        "profit": -20,
+        "winRate": 0,
+        "roi": -1
+      },
+      "dayProfit": -47.61,
+      "runningProfit": {
+        "picks": -2.97,
+        "parlays": 162,
+        "combined": 159.03
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:19.924Z",
+      "picks": {
+        "count": 12,
+        "wins": 6,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 1,
+        "partials": 0,
+        "pending": 0,
+        "staked": 110,
+        "returned": 108.89,
+        "profit": -1.11,
+        "winRate": 0.5455,
+        "roi": -0.0101
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 15,
+        "profit": -5,
+        "winRate": 0,
+        "roi": -0.25
+      },
+      "dayProfit": -6.11,
+      "runningProfit": {
+        "picks": -4.08,
+        "parlays": 157,
+        "combined": 152.92
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:20.115Z",
+      "picks": {
+        "count": 12,
+        "wins": 4,
+        "losses": 7,
+        "pushes": 0,
+        "voids": 1,
+        "partials": 0,
+        "pending": 0,
+        "staked": 110,
+        "returned": 76,
+        "profit": -34,
+        "winRate": 0.3636,
+        "roi": -0.3091
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 0,
+        "profit": -20,
+        "winRate": 0,
+        "roi": -1
+      },
+      "dayProfit": -54,
+      "runningProfit": {
+        "picks": -38.08,
+        "parlays": 137,
+        "combined": 98.92
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:20.801Z",
+      "picks": {
+        "count": 12,
+        "wins": 6,
+        "losses": 6,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 112.19,
+        "profit": -7.81,
+        "winRate": 0.5,
+        "roi": -0.0651
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 20,
+        "profit": 0,
+        "winRate": 0,
+        "roi": 0
+      },
+      "dayProfit": -7.81,
+      "runningProfit": {
+        "picks": -45.89,
+        "parlays": 137,
+        "combined": 91.11
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:20.858Z",
+      "picks": {
+        "count": 12,
+        "wins": 7,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 122.13,
+        "profit": 2.13,
+        "winRate": 0.5833,
+        "roi": 0.0177
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 4,
+        "profit": -16,
+        "winRate": 0,
+        "roi": -0.8
+      },
+      "dayProfit": -13.87,
+      "runningProfit": {
+        "picks": -43.76,
+        "parlays": 121,
+        "combined": 77.24
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:21.142Z",
+      "picks": {
+        "count": 12,
+        "wins": 7,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 114.99,
+        "profit": -5.01,
+        "winRate": 0.5833,
+        "roi": -0.0417
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 20,
+        "profit": 0,
+        "winRate": 0,
+        "roi": 0
+      },
+      "dayProfit": -5.01,
+      "runningProfit": {
+        "picks": -48.77,
+        "parlays": 121,
+        "combined": 72.23
+      }
+    },
+    {
+      "date": "2026-12-13",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:45:21.409Z",
+      "picks": {
+        "count": 10,
+        "wins": 4,
+        "losses": 6,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 100,
+        "returned": 72.47,
+        "profit": -27.53,
+        "winRate": 0.4,
+        "roi": -0.2753
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 0,
+        "profit": -20,
+        "winRate": 0,
+        "roi": -1
+      },
+      "dayProfit": -47.53,
+      "runningProfit": {
+        "picks": -76.3,
+        "parlays": 101,
+        "combined": 24.7
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "status": "pending",
+      "backfilled": false,
+      "gradedAt": "2026-12-14T17:45:21.431Z",
+      "picks": {
+        "count": 12,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 12,
+        "staked": 0,
+        "returned": 0,
+        "profit": 0,
+        "winRate": null,
+        "roi": null
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 0,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 2,
+        "staked": 0,
+        "returned": 0,
+        "profit": 0,
+        "winRate": null,
+        "roi": null
+      },
+      "dayProfit": 0,
+      "runningProfit": {
+        "picks": -76.3,
+        "parlays": 101,
+        "combined": 24.7
+      }
+    }
+  ],
+  "allTime": {
+    "picks": {
+      "count": 147,
+      "wins": 70,
+      "losses": 63,
+      "pushes": 0,
+      "voids": 2,
+      "partials": 0,
+      "pending": 12,
+      "staked": 1330,
+      "returned": 1253.69,
+      "profit": -76.31,
+      "winRate": 0.5263,
+      "roi": -0.0574
+    },
+    "parlays": {
+      "count": 26,
+      "wins": 4,
+      "losses": 12,
+      "pushes": 0,
+      "voids": 0,
+      "partials": 8,
+      "pending": 2,
+      "staked": 240,
+      "returned": 341,
+      "profit": 101,
+      "winRate": 0.1667,
+      "roi": 0.4208
+    },
+    "combinedProfit": 24.69
+  },
+  "latestResultsLine": "Dec 13 results (backfilled): picks 4-6-0 -$27.53, parlays 0-2-0 -$20.00; all-time picks 70-63-0, 2 void -$76.31 (win 52.6%, ROI -5.7%), parlays 4-12-0 (8 flex partial) +$101.00 (ROI +42.1%) at $10/pick, $10/parlay"
+}

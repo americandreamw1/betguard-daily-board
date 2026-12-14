@@ -13,4 +13,9 @@ Raw URLs (CORS-open):
 
 Publish from the BetGuard repo with `node scripts/publish-daily-board.mjs path/to/board.json`. See [DAILY-BOARD-FEED.md](https://github.com/americandreamw1/BetGuard/blob/master/docs/DAILY-BOARD-FEED.md) for the schema and the 2 AM routine steps.
 
+## Suggestion ledger
+
+- `ledger/YYYY-MM-DD.json`, `ledger/ledger.json`, `ledger/summary.json`: every board suggestion logged and graded from ESPN final box scores, with P/L. See [ledger/README.md](ledger/README.md).
+- Grade yesterday and print the results line: `node scripts/ledger.mjs grade yesterday`
+
 Educational only. Not betting advice. BetGuard does not place bets.
