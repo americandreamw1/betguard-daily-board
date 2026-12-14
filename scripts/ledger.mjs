@@ -41,7 +41,11 @@ export const FLEX_TABLE = {
 /** Original slip shapes the task spec defines payouts for. Anything else is graded as a standard -110 parlay. */
 const SPEC_SHAPES = new Set(['Power2', 'Power3', 'Flex3', 'Flex5', 'Flex6']);
 
-export function payoutBasis(type, legCount) {
+export function payoutBasis(type, legCount, statedMultiplier) {
+  if (statedMultiplier) {
+    return { kind: 'stated', type, legCount, multiplier: statedMultiplier, oddsAssumed: false,
+      description: legCount + '-pick ' + type + ' ' + statedMultiplier + 'x as stated on the board (all-or-nothing)' };
+  }
   if (SPEC_SHAPES.has(type + legCount)) {
     return { kind: 'prizepicks', type, legCount, oddsAssumed: true,
       description: type === 'Power' ? 'PrizePicks ' + legCount + '-pick Power ' + POWER_TABLE[legCount] + 'x'
@@ -65,7 +69,9 @@ export function gradeParlay(basis, legResults) {
   const dropNote = dropped ? dropped + ' leg(s) pushed/void and dropped' : '';
   if (n === 0) return { result: 'void', multiplier: 1, unitProfit: 0, legsActive: 0, legsHit: 0, note: 'every leg pushed or void: stake refunded' };
   let mult; let table;
-  if (basis.kind === 'standard') {
+  if (basis.kind === 'stated' && dropped === 0) {
+    mult = hits === n ? basis.multiplier : 0; table = 'stated ' + basis.multiplier + 'x';
+  } else if (basis.kind === 'standard') {
     mult = hits === n ? Math.pow(americanToDecimal(basis.legOdds ?? DEFAULT_CONFIG.defaultParlayLegOdds), n) : 0;
     table = n + '-leg parlay';
   } else if (n === 1) {
@@ -184,10 +190,10 @@ export function buildDayFromBoard(board, { backfilled = false, boardPath, source
     return g ? g.away + ' @ ' + g.home : null;
   };
   const parlays = board.slips.map((s, i) => {
-    const basis = payoutBasis(s.type, s.legs.length);
+    const basis = payoutBasis(s.type, s.legs.length, s.statedPayout);
     return {
       id: date + '-s' + (i + 1), kind: 'parlay', date, name: s.name, type: s.type, legCount: s.legs.length,
-      payout: basis, oddsAssumed: true, fullSlipHitPct: s.fullSlipHitPct, backfilled, source,
+      payout: basis, oddsAssumed: basis.oddsAssumed, fullSlipHitPct: s.fullSlipHitPct, backfilled, source,
       legs: s.legs.map((l) => {
         const stat = normalizeStat(l.stat);
         const linked = byKey.get(normName(l.player) + '|' + (stat || l.stat)) || null;

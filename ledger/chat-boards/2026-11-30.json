@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:07:39Z",
+  "source": "chat",
+  "sourceNote": "Delivered verbatim in the Sports Betting Performance Researcher chat at 2026-11-30 02:07:39 ET; never published to boards/. Transcribed from /workspace/ledger-chat/2026-11-30-chat-board.md. Ranked-pick hitPct reused for slip legs. risk was not stated on this board.",
+  "slate": [
+    {
+      "away": "WSH",
+      "home": "CHA",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "DEN",
+      "home": "DET",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "OKC",
+      "home": "BKN",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "LAL",
+      "home": "HOU",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "BOS",
+      "home": "DAL",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "SA",
+      "home": "MIL",
+      "tipoffEt": "not stated",
+      "notes": ""
+    },
+    {
+      "away": "NO",
+      "home": "SAC",
+      "tipoffEt": "not stated",
+      "notes": ""
+    }
+  ],
+  "ranked": [
+    {
+      "rank": 1,
+      "player": "Stephon Castle",
+      "team": "SAS",
+      "game": "SA @ MIL",
+      "opp": "MIL",
+      "stat": "AST",
+      "side": "More",
+      "line": 5.5,
+      "lineSource": "estimated",
+      "rating": 8,
+      "hitPct": 62,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Stephon Castle (SAS), Assists MORE 5.5 (est.). Rating 8/10, ~62%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 2,
+      "player": "Walker Kessler",
+      "team": "LAL",
+      "game": "LAL @ HOU",
+      "opp": "HOU",
+      "stat": "REB",
+      "side": "More",
+      "line": 10.5,
+      "lineSource": "estimated",
+      "rating": 7,
+      "hitPct": 60,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Walker Kessler (LAL), Rebounds MORE 10.5 (est.). Rating 7/10, ~60%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 3,
+      "player": "Anthony Davis",
+      "team": "WSH",
+      "game": "WSH @ CHA",
+      "opp": "CHA",
+      "stat": "PTS",
+      "side": "More",
+      "line": 21.5,
+      "lineSource": "PrizePicks",
+      "rating": 7,
+      "hitPct": 58,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Anthony Davis (WSH), Points MORE 21.5 (PrizePicks line). Rating 7/10, ~58%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 4,
+      "player": "Amen Thompson",
+      "team": "HOU",
+      "game": "LAL @ HOU",
+      "opp": "LAL",
+      "stat": "PTS",
+      "side": "More",
+      "line": 15.5,
+      "lineSource": "estimated",
+      "rating": 6,
+      "hitPct": 58,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Amen Thompson (HOU), Points MORE 15.5 (est.). Rating 6/10, ~58%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 5,
+      "player": "Domantas Sabonis",
+      "team": "SAC",
+      "game": "NO @ SAC",
+      "opp": "NO",
+      "stat": "REB",
+      "side": "More",
+      "line": 12.5,
+      "lineSource": "estimated",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Domantas Sabonis (SAC), Rebounds MORE 12.5 (est.). Rating 6/10, ~57%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 6,
+      "player": "Julius Randle",
+      "team": "BKN",
+      "game": "OKC @ BKN",
+      "opp": "OKC",
+      "stat": "PTS",
+      "side": "More",
+      "line": 19.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Julius Randle (BKN), Points MORE 19.5 (PrizePicks line). Rating 6/10, ~57%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 7,
+      "player": "Isaiah Hartenstein",
+      "team": "OKC",
+      "game": "OKC @ BKN",
+      "opp": "BKN",
+      "stat": "PTS",
+      "side": "Less",
+      "line": 10.5,
+      "lineSource": "PrizePicks",
+      "rating": 6,
+      "hitPct": 57,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Isaiah Hartenstein (OKC), Points LESS 10.5 (PrizePicks line). Rating 6/10, ~57%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 8,
+      "player": "Kevin Durant",
+      "team": "HOU",
+      "game": "LAL @ HOU",
+      "opp": "LAL",
+      "stat": "AST",
+      "side": "More",
+      "line": 3.5,
+      "lineSource": "estimated",
+      "rating": 5,
+      "hitPct": 56,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Kevin Durant (HOU), Assists MORE 3.5 (est.). Rating 5/10, ~56%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 9,
+      "player": "Alperen Sengun",
+      "team": "HOU",
+      "game": "LAL @ HOU",
+      "opp": "LAL",
+      "stat": "PA",
+      "side": "Less",
+      "line": 27.5,
+      "lineSource": "sportsbook:unspecified",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Alperen Sengun (HOU), Points + Assists LESS 27.5 (sportsbook line; books give over 44.5%). Rating 5/10, ~55%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 10,
+      "player": "AJ Dybantsa",
+      "team": "WSH",
+      "game": "WSH @ CHA",
+      "opp": "CHA",
+      "stat": "REB",
+      "side": "More",
+      "line": 6.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: AJ Dybantsa (WSH), Rebounds MORE 6.5 (PrizePicks line). Rating 5/10, ~55%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 11,
+      "player": "Darius Acuff Jr.",
+      "team": "SAC",
+      "game": "NO @ SAC",
+      "opp": "NO",
+      "stat": "PTS",
+      "side": "More",
+      "line": 23.5,
+      "lineSource": "estimated",
+      "rating": 5,
+      "hitPct": 55,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Darius Acuff Jr. (SAC), Points MORE 23.5 (est.). Rating 5/10, ~55%."
+      ],
+      "risk": "not stated"
+    },
+    {
+      "rank": 12,
+      "player": "Trae Young",
+      "team": "WSH",
+      "game": "WSH @ CHA",
+      "opp": "CHA",
+      "stat": "PTS",
+      "side": "More",
+      "line": 15.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 53,
+      "reasons": [
+        "As delivered in chat 2026-11-30 02:07 ET: Trae Young (WSH), Points MORE 15.5 (PrizePicks line). Rating 5/10, ~53%."
+      ],
+      "risk": "not stated"
+    }
+  ],
+  "slips": [
+    {
+      "name": "3-pick Power",
+      "type": "Power",
+      "statedPayout": 6,
+      "legs": [
+        {
+          "player": "Anthony Davis",
+          "team": "WSH",
+          "stat": "PTS",
+          "side": "More",
+          "line": 21.5,
+          "hitPct": 58
+        },
+        {
+          "player": "Julius Randle",
+          "team": "BKN",
+          "stat": "PTS",
+          "side": "More",
+          "line": 19.5,
+          "hitPct": 57
+        },
+        {
+          "player": "Isaiah Hartenstein",
+          "team": "OKC",
+          "stat": "PTS",
+          "side": "Less",
+          "line": 10.5,
+          "hitPct": 57
+        }
+      ],
+      "fullSlipHitPct": 18.8,
+      "notes": "Posted lines only. Board stated \"a 6x Power play\".",
+      "correlations": []
+    },
+    {
+      "name": "5-pick Power",
+      "type": "Power",
+      "statedPayout": 20,
+      "legs": [
+        {
+          "player": "Stephon Castle",
+          "team": "SAS",
+          "stat": "AST",
+          "side": "More",
+          "line": 5.5,
+          "hitPct": 62
+        },
+        {
+          "player": "Walker Kessler",
+          "team": "LAL",
+          "stat": "REB",
+          "side": "More",
+          "line": 10.5,
+          "hitPct": 60
+        },
+        {
+          "player": "Anthony Davis",
+          "team": "WSH",
+          "stat": "PTS",
+          "side": "More",
+          "line": 21.5,
+          "hitPct": 58
+        },
+        {
+          "player": "Amen Thompson",
+          "team": "HOU",
+          "stat": "PTS",
+          "side": "More",
+          "line": 15.5,
+          "hitPct": 58
+        },
+        {
+          "player": "Domantas Sabonis",
+          "team": "SAC",
+          "stat": "REB",
+          "side": "More",
+          "line": 12.5,
+          "hitPct": 57
+        }
+      ],
+      "fullSlipHitPct": 7.1,
+      "notes": "Board stated \"a 20x Power play\" (all-or-nothing); ~32% 4+ of 5.",
+      "correlations": []
+    }
+  ],
+  "caveat": "Educational research board delivered in chat, not betting advice. Logged after the fact (backfilled)."
+}

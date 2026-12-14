@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T17:48:32.417Z",
+  "generatedAt": "2026-12-14T17:52:29.390Z",
   "stakes": {
     "pick": 10,
     "parlay": 10
@@ -10,6 +10,46 @@
     "parlayLeg": -110
   },
   "days": [
+    {
+      "date": "2026-11-30",
+      "status": "graded",
+      "backfilled": true,
+      "gradedAt": "2026-12-14T17:52:29.385Z",
+      "picks": {
+        "count": 12,
+        "wins": 7,
+        "losses": 5,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 128.82,
+        "profit": 8.82,
+        "winRate": 0.5833,
+        "roi": 0.0735
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 0,
+        "profit": -20,
+        "winRate": 0,
+        "roi": -1
+      },
+      "dayProfit": -11.18,
+      "runningProfit": {
+        "picks": 8.82,
+        "parlays": -20,
+        "combined": -11.18
+      }
+    },
     {
       "date": "2026-12-01",
       "status": "graded",
@@ -45,9 +85,9 @@
       },
       "dayProfit": 60.42,
       "runningProfit": {
-        "picks": 10.42,
-        "parlays": 50,
-        "combined": 60.42
+        "picks": 19.24,
+        "parlays": 30,
+        "combined": 49.24
       }
     },
     {
@@ -85,9 +125,9 @@
       },
       "dayProfit": -44.58,
       "runningProfit": {
-        "picks": -18.16,
-        "parlays": 34,
-        "combined": 15.84
+        "picks": -9.34,
+        "parlays": 14,
+        "combined": 4.66
       }
     },
     {
@@ -125,9 +165,9 @@
       },
       "dayProfit": -22.21,
       "runningProfit": {
-        "picks": -24.37,
-        "parlays": 18,
-        "combined": -6.37
+        "picks": -15.55,
+        "parlays": -2,
+        "combined": -17.55
       }
     },
     {
@@ -165,9 +205,9 @@
       },
       "dayProfit": 194.33,
       "runningProfit": {
-        "picks": 39.96,
-        "parlays": 148,
-        "combined": 187.96
+        "picks": 48.78,
+        "parlays": 128,
+        "combined": 176.78
       }
     },
     {
@@ -205,9 +245,9 @@
       },
       "dayProfit": 18.68,
       "runningProfit": {
-        "picks": 24.64,
-        "parlays": 182,
-        "combined": 206.64
+        "picks": 33.46,
+        "parlays": 162,
+        "combined": 195.46
       }
     },
     {
@@ -245,9 +285,9 @@
       },
       "dayProfit": -47.61,
       "runningProfit": {
-        "picks": -2.97,
-        "parlays": 162,
-        "combined": 159.03
+        "picks": 5.85,
+        "parlays": 142,
+        "combined": 147.85
       }
     },
     {
@@ -285,9 +325,9 @@
       },
       "dayProfit": -6.11,
       "runningProfit": {
-        "picks": -4.08,
-        "parlays": 157,
-        "combined": 152.92
+        "picks": 4.74,
+        "parlays": 137,
+        "combined": 141.74
       }
     },
     {
@@ -325,9 +365,9 @@
       },
       "dayProfit": -54,
       "runningProfit": {
-        "picks": -38.08,
-        "parlays": 137,
-        "combined": 98.92
+        "picks": -29.26,
+        "parlays": 117,
+        "combined": 87.74
       }
     },
     {
@@ -365,9 +405,9 @@
       },
       "dayProfit": -7.81,
       "runningProfit": {
-        "picks": -45.89,
-        "parlays": 137,
-        "combined": 91.11
+        "picks": -37.07,
+        "parlays": 117,
+        "combined": 79.93
       }
     },
     {
@@ -405,9 +445,9 @@
       },
       "dayProfit": -13.87,
       "runningProfit": {
-        "picks": -43.76,
-        "parlays": 121,
-        "combined": 77.24
+        "picks": -34.94,
+        "parlays": 101,
+        "combined": 66.06
       }
     },
     {
@@ -445,9 +485,9 @@
       },
       "dayProfit": -5.01,
       "runningProfit": {
-        "picks": -48.77,
-        "parlays": 121,
-        "combined": 72.23
+        "picks": -39.95,
+        "parlays": 101,
+        "combined": 61.05
       }
     },
     {
@@ -485,9 +525,9 @@
       },
       "dayProfit": -47.53,
       "runningProfit": {
-        "picks": -76.3,
-        "parlays": 101,
-        "combined": 24.7
+        "picks": -67.48,
+        "parlays": 81,
+        "combined": 13.52
       }
     },
     {
@@ -525,42 +565,42 @@
       },
       "dayProfit": 0,
       "runningProfit": {
-        "picks": -76.3,
-        "parlays": 101,
-        "combined": 24.7
+        "picks": -67.48,
+        "parlays": 81,
+        "combined": 13.52
       }
     }
   ],
   "allTime": {
     "picks": {
-      "count": 147,
-      "wins": 70,
-      "losses": 63,
+      "count": 159,
+      "wins": 77,
+      "losses": 68,
       "pushes": 0,
       "voids": 2,
       "partials": 0,
       "pending": 12,
-      "staked": 1330,
-      "returned": 1253.69,
-      "profit": -76.31,
-      "winRate": 0.5263,
-      "roi": -0.0574
+      "staked": 1450,
+      "returned": 1382.51,
+      "profit": -67.49,
+      "winRate": 0.531,
+      "roi": -0.0465
     },
     "parlays": {
-      "count": 26,
+      "count": 28,
       "wins": 4,
-      "losses": 12,
+      "losses": 14,
       "pushes": 0,
       "voids": 0,
       "partials": 8,
       "pending": 2,
-      "staked": 240,
+      "staked": 260,
       "returned": 341,
-      "profit": 101,
-      "winRate": 0.1667,
-      "roi": 0.4208
+      "profit": 81,
+      "winRate": 0.1538,
+      "roi": 0.3115
     },
-    "combinedProfit": 24.69
+    "combinedProfit": 13.51
   },
-  "latestResultsLine": "Dec 13 results (backfilled): picks 4-6-0 -$27.53, parlays 0-2-0 -$20.00; all-time picks 70-63-0, 2 void -$76.31 (win 52.6%, ROI -5.7%), parlays 4-12-0 (8 flex partial) +$101.00 (ROI +42.1%) at $10/pick, $10/parlay"
+  "latestResultsLine": "Dec 13 results (backfilled): picks 4-6-0 -$27.53, parlays 0-2-0 -$20.00; all-time picks 77-68-0, 2 void -$67.49 (win 53.1%, ROI -4.7%), parlays 4-14-0 (8 flex partial) +$81.00 (ROI +31.1%) at $10/pick, $10/parlay"
 }

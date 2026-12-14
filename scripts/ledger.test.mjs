@@ -71,6 +71,14 @@ test('tally: win rate, ROI, voids not staked', () => {
   const t20 = tally([{ result: 'win', unitProfit: 0.84 }], 20); close(t20.profit, 16.8);
 });
 
+test('stated slip payout: all-or-nothing, falls back to Power table when a leg drops', () => {
+  const b = payoutBasis('Power', 5, 20);
+  assert.equal(b.kind, 'stated'); assert.equal(b.oddsAssumed, false);
+  assert.equal(gradeParlay(b, ['win', 'win', 'win', 'win', 'win']).multiplier, 20);
+  assert.equal(gradeParlay(b, ['win', 'win', 'win', 'win', 'loss']).result, 'loss');
+  const g = gradeParlay(b, ['win', 'win', 'win', 'win', 'void']); assert.equal(g.multiplier, 10); assert.equal(g.result, 'win');
+});
+
 test('stated odds parsing', () => {
   assert.equal(extractStatedOdds(['DraftKings under -133 (best under), FanDuel over +118'], 'Less').odds, -133);
   assert.equal(extractStatedOdds(['DraftKings 5.5 (Over -140 / Under +107, via ESPN)'], 'Less').odds, 107);
