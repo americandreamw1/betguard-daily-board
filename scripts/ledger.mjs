@@ -5,7 +5,9 @@
 // slips = parlays) into ledger/YYYY-MM-DD.json, grades them from ESPN's public final box
 // scores, and computes P/L, win rate and ROI. Rebuilds ledger/ledger.json and ledger/summary.json.
 //
-//   node scripts/ledger.mjs log <boards/YYYY-MM-DD.json | YYYY-MM-DD> [--backfill] [--force] [--commit] [--push]
+//   node scripts/ledger.mjs log <boards/YYYY-MM-DD.json | YYYY-MM-DD> [--backfill] [--force] [--source=chat] [--commit] [--push]
+//     --source=chat: a board that was delivered in chat but never published to boards/ (always backfilled: true).
+//     Log it exactly as delivered (schemaVersion 1 JSON transcribed verbatim); never reconstruct picks.
 //   node scripts/ledger.mjs grade <YYYY-MM-DD | yesterday | today | pending | all> [--pick-stake 10] [--parlay-stake 10] [--no-commit] [--no-push]
 //   node scripts/ledger.mjs summary [--pick-stake N] [--parlay-stake N]     # rebuild ledger.json/summary.json, print the latest results line
 //   node scripts/ledger.mjs line [YYYY-MM-DD]                               # print the results line for a graded date
@@ -159,7 +161,7 @@ const writeJSON = (f, o) => { mkdirSync(dirname(f), { recursive: true }); writeF
 export const listDays = () => existsSync(LEDGER_DIR()) ? readdirSync(LEDGER_DIR()).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map((f) => f.slice(0, 10)).sort() : [];
 
 // ---------- logging ----------
-export function buildDayFromBoard(board, { backfilled = false, boardPath, now = new Date().toISOString() } = {}) {
+export function buildDayFromBoard(board, { backfilled = false, boardPath, source = 'feed', now = new Date().toISOString() } = {}) {
   const date = board.date;
   const byKey = new Map();
   const picks = board.ranked.slice().sort((a, b) => a.rank - b.rank).map((p) => {
@@ -172,7 +174,7 @@ export function buildDayFromBoard(board, { backfilled = false, boardPath, now = 
       stat: p.stat, market: MARKETS[stat] || p.stat, side: p.side, line: p.line, lineSource: p.lineSource,
       odds: stated ? stated.odds : DEFAULT_CONFIG.defaultPickOdds, oddsAssumed: !stated,
       oddsNote: stated ? stated.note : 'no price on the board: assumed ' + DEFAULT_CONFIG.defaultPickOdds + ' (PrizePicks-style single pick)',
-      rating: p.rating, hitPct: p.hitPct, risk: p.risk, backfilled,
+      rating: p.rating, hitPct: p.hitPct, risk: p.risk, backfilled, source,
       result: 'pending', actual: null, minutes: null, note: null, unitProfit: null,
     };
   });
@@ -185,7 +187,7 @@ export function buildDayFromBoard(board, { backfilled = false, boardPath, now = 
     const basis = payoutBasis(s.type, s.legs.length);
     return {
       id: date + '-s' + (i + 1), kind: 'parlay', date, name: s.name, type: s.type, legCount: s.legs.length,
-      payout: basis, oddsAssumed: true, fullSlipHitPct: s.fullSlipHitPct, backfilled,
+      payout: basis, oddsAssumed: true, fullSlipHitPct: s.fullSlipHitPct, backfilled, source,
       legs: s.legs.map((l) => {
         const stat = normalizeStat(l.stat);
         const linked = byKey.get(normName(l.player) + '|' + (stat || l.stat)) || null;
@@ -197,11 +199,11 @@ export function buildDayFromBoard(board, { backfilled = false, boardPath, now = 
       result: 'pending', multiplier: null, unitProfit: null, legsActive: null, legsHit: null, note: null,
     };
   });
-  return { schemaVersion: SCHEMA_VERSION, date, backfilled, board: { file: boardPath || 'boards/' + date + '.json', generatedAt: board.generatedAt },
+  return { schemaVersion: SCHEMA_VERSION, date, backfilled, source, board: { file: boardPath || 'boards/' + date + '.json', generatedAt: board.generatedAt },
     loggedAt: now, gradedAt: null, status: 'pending', picks, parlays };
 }
 
-export function logBoard(boardFile, { backfilled = false, force = false } = {}) {
+export function logBoard(boardFile, { backfilled = false, force = false, source = 'feed' } = {}) {
   const board = readJSON(boardFile);
   if (board.schemaVersion !== 1 || !board.date) throw new Error('not a schemaVersion 1 board: ' + boardFile);
   const f = dayFile(board.date);
@@ -211,7 +213,8 @@ export function logBoard(boardFile, { backfilled = false, force = false } = {}) 
     if (graded) { console.log('Ledger ' + board.date + ' already has graded entries; kept as is (use --force to re-log).'); return prev; }
     backfilled = backfilled || prev.backfilled;
   }
-  const day = buildDayFromBoard(board, { backfilled, boardPath: 'boards/' + board.date + '.json' });
+  if (source === 'chat') backfilled = true; // chat-only boards are always logged after the fact
+  const day = buildDayFromBoard(board, { backfilled, source, boardPath: source === 'chat' ? 'chat:' + board.date : 'boards/' + board.date + '.json' });
   writeJSON(f, day);
   console.log('Logged ' + day.picks.length + ' picks and ' + day.parlays.length + ' parlays for ' + board.date + (backfilled ? ' (backfilled)' : '') + ' -> ledger/' + board.date + '.json');
   return day;
@@ -418,7 +421,7 @@ async function main() {
   if (cmd === 'log') {
     const arg = pos[0]; if (!arg) throw new Error('log needs a board file or date');
     const file = /^\d{4}-\d{2}-\d{2}$/.test(arg) ? resolve(REPO_DIR, 'boards', arg + '.json') : resolve(arg);
-    const day = logBoard(file, { backfilled: !!flags.backfill, force: !!flags.force });
+    const day = logBoard(file, { backfilled: !!flags.backfill, force: !!flags.force, source: flags.source === 'chat' ? 'chat' : 'feed' });
     rebuild(cfg);
     // log does not commit unless asked: the publisher commits boards + ledger together.
     if (flags.commit) commitAndPush('ledger log ' + day.date, { commit: true, push: !!flags.push });
