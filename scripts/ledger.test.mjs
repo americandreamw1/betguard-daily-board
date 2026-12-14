@@ -106,3 +106,41 @@ test('names, teams and DNP/void handling', () => {
   assert.equal(gradeProp({ player: 'LeBron James', team: 'LAL', stat: 'PRA', side: 'More', line: 30.5 }, games).result, 'void');
   assert.equal(gradeProp({ player: 'Kelly Oubre Jr.', team: 'PHI', stat: 'DUNKS', side: 'More', line: 1.5 }, games).result, 'void');
 });
+
+import { buildDayFromBoard, legBreakEven as lbe, pickPrice, tally as tally2, payoutBasis as pb, gradeParlay as gp } from './ledger.mjs';
+const fixture = (extra = {}) => ({ schemaVersion: 1, date: '2000-01-01', generatedAt: '2000-01-01T07:00:00Z', slate: [{ away: 'AAA', home: 'BBB', tipoffEt: '7:00 PM', notes: '' }],
+  ranked: [{ rank: 1, player: 'Test One', team: 'AAA', opp: 'BBB', game: 'AAA @ BBB', stat: 'PTS', side: 'More', line: 10.5, lineSource: 'PrizePicks', rating: 6, hitPct: 60, reasons: ['x'], risk: 'Low' }],
+  slips: [], caveat: 'test fixture only', ...extra });
+
+test('rulesVersion: flag > board > v1 default, on every entry', () => {
+  assert.equal(buildDayFromBoard(fixture()).picks[0].rulesVersion, 'v1');
+  assert.equal(buildDayFromBoard(fixture({ rulesVersion: 'v2-2026-12-14' })).picks[0].rulesVersion, 'v2-2026-12-14');
+  assert.equal(buildDayFromBoard(fixture({ rulesVersion: 'v2-2026-12-14' }), { rulesVersion: 'v3' }).rulesVersion, 'v3');
+});
+
+test('hr80 track: entries tagged, stated payouts, goblin pricing, break-even', () => {
+  const b = fixture({ hr80: { rulesVersion: 'hr80-2026-12-14',
+    ranked: [{ rank: 1, player: 'Test Two', team: 'BBB', opp: 'AAA', game: 'AAA @ BBB', stat: 'REB', side: 'More', line: 4.5, lineSource: 'PrizePicks', oddsType: 'goblin', rating: 9, hitPct: 82, reasons: ['x'], risk: 'Low' },
+             { rank: 2, player: 'Test Three', team: 'BBB', opp: 'AAA', game: 'AAA @ BBB', stat: 'PTS', side: 'More', line: 8.5, lineSource: 'PrizePicks', odds: -300, rating: 9, hitPct: 80, reasons: ['x'], risk: 'Low' }],
+    slips: [{ name: '2-pick Goblin Power', type: 'Power', payout: 2, legs: [{ player: 'Test Two', team: 'BBB', stat: 'REB', side: 'More', line: 4.5, hitPct: 82, oddsType: 'goblin' }, { player: 'Test Three', team: 'BBB', stat: 'PTS', side: 'More', line: 8.5, hitPct: 80 }], fullSlipHitPct: 65, notes: '', correlations: [] }] } });
+  const d = buildDayFromBoard(b);
+  const hp = d.picks.filter((e) => e.track === 'hr80'); const hs = d.parlays.filter((e) => e.track === 'hr80');
+  assert.equal(d.picks.find((e) => e.track === 'main').rulesVersion, 'v1');
+  assert.equal(hp.length, 2); assert.equal(hp[0].id, '2000-01-01-h01'); assert.equal(hp[0].rulesVersion, 'hr80-2026-12-14');
+  assert.equal(hp[0].odds, -250); assert.equal(hp[0].oddsAssumed, true);
+  assert.equal(hp[1].odds, -300); assert.equal(hp[1].oddsAssumed, false); close(hp[1].breakEven, 0.75);
+  assert.equal(hs[0].payout.kind, 'stated'); assert.equal(hs[0].oddsAssumed, false); close(hs[0].legBreakEven, Math.sqrt(0.5));
+  assert.equal(pickPrice({ payout: 1.5, side: 'More', reasons: [] }).odds, -200);
+  const t = tally2([{ kind: 'pick', result: 'win', unitProfit: 1 / 3, breakEven: 0.75 }, { kind: 'pick', result: 'loss', unitProfit: -1, breakEven: 0.75 }], 10);
+  assert.equal(t.breakEven, 0.75);
+});
+
+test('stated payout table (Flex-style) and break-even of standard tables', () => {
+  const b = pb('Flex', 3, { 3: 1.8, 2: 1 });
+  assert.equal(b.kind, 'statedTable');
+  assert.equal(gp(b, ['win', 'win', 'loss']).result, 'partial');
+  assert.equal(gp(b, ['win', 'win', 'win']).multiplier, 1.8);
+  close(lbe(pb('Power', 3)), Math.cbrt(1 / 5));
+  close(lbe(pb('Power', 2)), Math.sqrt(1 / 3));
+  const f5 = lbe(pb('Flex', 5)); assert.ok(f5 > 0.5 && f5 < 0.6, String(f5));
+});

@@ -49,7 +49,10 @@
         "to": 1,
         "fg3m": 0
       },
-      "espnEvent": "401910099"
+      "espnEvent": "401910099",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5575
     },
     {
       "id": "2026-12-13-p02",
@@ -89,7 +92,10 @@
         "to": 2,
         "fg3m": 3
       },
-      "espnEvent": "401910098"
+      "espnEvent": "401910098",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.6283
     },
     {
       "id": "2026-12-13-p03",
@@ -129,7 +135,10 @@
         "to": 1,
         "fg3m": 1
       },
-      "espnEvent": "401910101"
+      "espnEvent": "401910101",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5283
     },
     {
       "id": "2026-12-13-p04",
@@ -169,7 +178,10 @@
         "to": 1,
         "fg3m": 0
       },
-      "espnEvent": "401910101"
+      "espnEvent": "401910101",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.6575
     },
     {
       "id": "2026-12-13-p05",
@@ -209,7 +221,10 @@
         "to": 1,
         "fg3m": 2
       },
-      "espnEvent": "401910100"
+      "espnEvent": "401910100",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-13-p06",
@@ -249,7 +264,10 @@
         "to": 0,
         "fg3m": 1
       },
-      "espnEvent": "401910099"
+      "espnEvent": "401910099",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5536
     },
     {
       "id": "2026-12-13-p07",
@@ -289,7 +307,10 @@
         "to": 3,
         "fg3m": 1
       },
-      "espnEvent": "401910101"
+      "espnEvent": "401910101",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5556
     },
     {
       "id": "2026-12-13-p08",
@@ -329,7 +350,10 @@
         "to": 2,
         "fg3m": 0
       },
-      "espnEvent": "401910099"
+      "espnEvent": "401910099",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5495
     },
     {
       "id": "2026-12-13-p09",
@@ -369,7 +393,10 @@
         "to": 0,
         "fg3m": 0
       },
-      "espnEvent": "401910101"
+      "espnEvent": "401910101",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5305
     },
     {
       "id": "2026-12-13-p10",
@@ -409,7 +436,10 @@
         "to": 3,
         "fg3m": 2
       },
-      "espnEvent": "401910099"
+      "espnEvent": "401910099",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5455
     }
   ],
   "parlays": [
@@ -485,7 +515,10 @@
       "legsHit": 1,
       "note": null,
       "stake": 10,
-      "profit": -10
+      "profit": -10,
+      "rulesVersion": "v1",
+      "track": "main",
+      "legBreakEven": 0.5848
     },
     {
       "id": "2026-12-13-s2",
@@ -589,7 +622,10 @@
       "legsHit": 2,
       "note": null,
       "stake": 10,
-      "profit": -10
+      "profit": -10,
+      "rulesVersion": "v1",
+      "track": "main",
+      "legBreakEven": 0.5425
     }
   ],
   "totals": {
@@ -605,7 +641,8 @@
       "returned": 72.47,
       "profit": -27.53,
       "winRate": 0.4,
-      "roi": -0.2753
+      "roi": -0.2753,
+      "breakEven": 0.565
     },
     "parlays": {
       "count": 2,
@@ -619,7 +656,45 @@
       "returned": 0,
       "profit": -20,
       "winRate": 0,
-      "roi": -1
+      "roi": -1,
+      "breakEven": 0.5637,
+      "legHitRate": 0.375
+    }
+  },
+  "rulesVersion": "v1",
+  "totalsByTrack": {
+    "main": {
+      "picks": {
+        "count": 10,
+        "wins": 4,
+        "losses": 6,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 100,
+        "returned": 72.47,
+        "profit": -27.53,
+        "winRate": 0.4,
+        "roi": -0.2753,
+        "breakEven": 0.565
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 2,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 20,
+        "returned": 0,
+        "profit": -20,
+        "winRate": 0,
+        "roi": -1,
+        "breakEven": 0.5637,
+        "legHitRate": 0.375
+      }
     }
   }
 }

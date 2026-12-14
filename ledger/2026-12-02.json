@@ -49,7 +49,10 @@
         "to": 5,
         "fg3m": 2
       },
-      "espnEvent": "401910076"
+      "espnEvent": "401910076",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p02",
@@ -89,7 +92,10 @@
         "to": 1,
         "fg3m": 0
       },
-      "espnEvent": "401910081"
+      "espnEvent": "401910081",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p03",
@@ -129,7 +135,10 @@
         "to": 2,
         "fg3m": 1
       },
-      "espnEvent": "401910082"
+      "espnEvent": "401910082",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5614
     },
     {
       "id": "2026-12-02-p04",
@@ -169,7 +178,10 @@
         "to": 0,
         "fg3m": 1
       },
-      "espnEvent": "401910077"
+      "espnEvent": "401910077",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p05",
@@ -209,7 +221,10 @@
         "to": 2,
         "fg3m": 0
       },
-      "espnEvent": "401910079"
+      "espnEvent": "401910079",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p06",
@@ -249,7 +264,10 @@
         "to": 2,
         "fg3m": 0
       },
-      "espnEvent": "401910085"
+      "espnEvent": "401910085",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p07",
@@ -289,7 +307,10 @@
         "to": 0,
         "fg3m": 0
       },
-      "espnEvent": "401910082"
+      "espnEvent": "401910082",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p08",
@@ -329,7 +350,10 @@
         "to": 3,
         "fg3m": 0
       },
-      "espnEvent": "401910079"
+      "espnEvent": "401910079",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5763
     },
     {
       "id": "2026-12-02-p09",
@@ -369,7 +393,10 @@
         "to": 4,
         "fg3m": 1
       },
-      "espnEvent": "401910078"
+      "espnEvent": "401910078",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p10",
@@ -409,7 +436,10 @@
         "to": 0,
         "fg3m": 1
       },
-      "espnEvent": "401910084"
+      "espnEvent": "401910084",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p11",
@@ -449,7 +479,10 @@
         "to": 2,
         "fg3m": 3
       },
-      "espnEvent": "401910088"
+      "espnEvent": "401910088",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     },
     {
       "id": "2026-12-02-p12",
@@ -489,7 +522,10 @@
         "to": 1,
         "fg3m": 1
       },
-      "espnEvent": "401910080"
+      "espnEvent": "401910080",
+      "rulesVersion": "v1",
+      "track": "main",
+      "breakEven": 0.5434
     }
   ],
   "parlays": [
@@ -565,7 +601,10 @@
       "legsHit": 1,
       "note": null,
       "stake": 10,
-      "profit": -10
+      "profit": -10,
+      "rulesVersion": "v1",
+      "track": "main",
+      "legBreakEven": 0.5848
     },
     {
       "id": "2026-12-02-s2",
@@ -669,7 +708,10 @@
       "legsHit": 3,
       "note": "Flex partial payout 3/5 = 0.4x",
       "stake": 10,
-      "profit": -6
+      "profit": -6,
+      "rulesVersion": "v1",
+      "track": "main",
+      "legBreakEven": 0.5425
     }
   ],
   "totals": {
@@ -685,7 +727,8 @@
       "returned": 91.42,
       "profit": -28.58,
       "winRate": 0.4167,
-      "roi": -0.2382
+      "roi": -0.2382,
+      "breakEven": 0.5476
     },
     "parlays": {
       "count": 2,
@@ -699,7 +742,45 @@
       "returned": 4,
       "profit": -16,
       "winRate": 0,
-      "roi": -0.8
+      "roi": -0.8,
+      "breakEven": 0.5637,
+      "legHitRate": 0.5
+    }
+  },
+  "rulesVersion": "v1",
+  "totalsByTrack": {
+    "main": {
+      "picks": {
+        "count": 12,
+        "wins": 5,
+        "losses": 7,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 0,
+        "pending": 0,
+        "staked": 120,
+        "returned": 91.42,
+        "profit": -28.58,
+        "winRate": 0.4167,
+        "roi": -0.2382,
+        "breakEven": 0.5476
+      },
+      "parlays": {
+        "count": 2,
+        "wins": 0,
+        "losses": 1,
+        "pushes": 0,
+        "voids": 0,
+        "partials": 1,
+        "pending": 0,
+        "staked": 20,
+        "returned": 4,
+        "profit": -16,
+        "winRate": 0,
+        "roi": -0.8,
+        "breakEven": 0.5637,
+        "legHitRate": 0.5
+      }
     }
   }
 }
