@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:57:46Z",
+  "rulesVersion": "v2-2026-12-14",
+  "slate": [
+    {
+      "away": "WSH",
+      "home": "BOS",
+      "tipoffEt": "7:00 PM",
+      "notes": "BOS -11.5, O/U 218.5. Skipped: spread 10+. Derrick White doubtful (rest), Alex Sarr questionable."
+    },
+    {
+      "away": "LAC",
+      "home": "CHA",
+      "tipoffEt": "7:00 PM",
+      "notes": "CHA -3.5, O/U 213.5. LAC: Beal, Jordan Miller, Niederhauser out. CHA: Knueppel out."
+    },
+    {
+      "away": "PHX",
+      "home": "DET",
+      "tipoffEt": "7:00 PM",
+      "notes": "DET -4.5, O/U 216.5. DET: Cunningham, Reed, Javonte Green, Prince out; Duren questionable (DET bigs not used). PHX: Gillespie, Peat, Mark Williams out; Kennard doubtful."
+    },
+    {
+      "away": "GS",
+      "home": "IND",
+      "tipoffEt": "7:00 PM",
+      "notes": "IND -1.5, O/U 232.5. Skipped: Draymond Green and Haliburton questionable. GS: Butler, Moody, Porzingis out."
+    },
+    {
+      "away": "CLE",
+      "home": "ORL",
+      "tipoffEt": "7:00 PM",
+      "notes": "ORL -3.5, O/U 217.5. CLE on a back-to-back (played SA Tue); CLE report not yet submitted. ORL: Banchero, Franz Wagner, Isaac, Penda, Nelson out."
+    },
+    {
+      "away": "DAL",
+      "home": "BKN",
+      "tipoffEt": "7:30 PM",
+      "notes": "DAL -3.5, O/U 225.5. DAL: Irving questionable, P.J. Washington doubtful, Lively out, so DAL props skipped. BKN: Traore out, Sharpe probable."
+    },
+    {
+      "away": "SA",
+      "home": "TOR",
+      "tipoffEt": "7:30 PM",
+      "notes": "SA -1.5, O/U 218.5. SA on a back-to-back; SA report not yet submitted. TOR: Leonard and Jackson-Davis out, Murray-Boyles questionable."
+    },
+    {
+      "away": "UTAH",
+      "home": "CHI",
+      "tipoffEt": "8:00 PM",
+      "notes": "CHI -2.5, O/U 235.5. UTAH: Peterson and Josh Green out. CHI: Caleb Wilson out, Leonard Miller questionable. Thin public prop market."
+    },
+    {
+      "away": "MIA",
+      "home": "MEM",
+      "tipoffEt": "8:00 PM",
+      "notes": "MIA -1.5, O/U 229.5. MIA: Jovic questionable, Larsson available. MEM: Jerome, Boozer, GG Jackson, Karim Lopez, Saunders out."
+    },
+    {
+      "away": "NY",
+      "home": "NO",
+      "tipoffEt": "8:00 PM",
+      "notes": "NY -6.5, O/U 224.5. NO: Keegan Murray questionable, Mathurin and Matkovic out. NY: Clarkson, McBride, Diawara out; Brunson not listed. Thin prop market."
+    },
+    {
+      "away": "SAC",
+      "home": "OKC",
+      "tipoffEt": "8:00 PM",
+      "notes": "OKC -14.5, O/U 227.5. Skipped: spread 10+."
+    },
+    {
+      "away": "MIL",
+      "home": "HOU",
+      "tipoffEt": "8:30 PM",
+      "notes": "HOU -14.5, O/U 228.5. Skipped: spread 10+. Sengun questionable, Turner out."
+    },
+    {
+      "away": "LAL",
+      "home": "MIN",
+      "tipoffEt": "9:30 PM",
+      "notes": "MIN -2.5, O/U 225.5. Skipped: Doncic questionable; MIN has Shannon, Beringer and Clark questionable, Edwards and DiVincenzo out."
+    }
+  ],
+  "ranked": [
+    {
+      "player": "Moussa Diabate",
+      "team": "CHA",
+      "opp": "LAC",
+      "game": "LAC @ CHA",
+      "stat": "AST",
+      "side": "More",
+      "line": 1.5,
+      "lineSource": "sportsbook:betPARX",
+      "rating": 7,
+      "hitPct": 57,
+      "reasons": [
+        "2+ assists in 9 of last 10 (2,2,3,2,6,3,2,3,1,2) and 81% of 21 games",
+        "31 min a game over last 10; Knueppel out (already ruled out) keeps the playmaking load",
+        "Price -148 at betPARX (getoddy.com public prop table, 1:53 AM ET); market no-vig about 59% over",
+        "Raw model 65%, shown after 8-pt haircut"
+      ],
+      "risk": "Medium: one-assist floor nights happen for a big; no PrizePicks line posted",
+      "odds": -148,
+      "rank": 1
+    },
+    {
+      "player": "Duncan Robinson",
+      "team": "DET",
+      "opp": "PHX",
+      "game": "PHX @ DET",
+      "stat": "AST",
+      "side": "Less",
+      "line": 2.5,
+      "lineSource": "sportsbook:Hard Rock",
+      "rating": 7,
+      "hitPct": 57,
+      "reasons": [
+        "2 or fewer assists in 8 of last 10 (3,2,1,1,2,1,3,2,2,2), 78% of 18 games",
+        "29 min avg, spot-up role even with Cunningham out",
+        "Under -175 at Hard Rock (getoddy.com public prop table, 1:53 AM ET); market about 62% under",
+        "Raw model 65%, after 8-pt haircut"
+      ],
+      "risk": "Medium: heavy juice; on PrizePicks 2.5 is a Demon (More only)",
+      "odds": -175,
+      "rank": 2
+    },
+    {
+      "player": "Cedric Coward",
+      "team": "MEM",
+      "opp": "MIA",
+      "game": "MIA @ MEM",
+      "stat": "AST",
+      "side": "Less",
+      "line": 4.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 56,
+      "reasons": [
+        "4 or fewer assists in 8 of last 10 and 81% of 26 games",
+        "30 min avg; MIA -1.5, total 229.5",
+        "Under -154 at DraftKings (getoddy.com public prop table, 1:53 AM ET); market about 60% under",
+        "Raw model 64%, after 8-pt haircut"
+      ],
+      "risk": "Medium-High: 7 and 6 assists in his last two with Ty Jerome out; trend is against",
+      "odds": -154,
+      "rank": 3
+    },
+    {
+      "player": "Bam Adebayo",
+      "team": "MIA",
+      "opp": "MEM",
+      "game": "MIA @ MEM",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 1.5,
+      "lineSource": "sportsbook:DraftKings",
+      "rating": 6,
+      "hitPct": 55,
+      "reasons": [
+        "1 or fewer threes in 6 of last 10, 72% of 25 games",
+        "34 min avg; volume 3PA is low",
+        "Under -220 at DraftKings (getoddy.com public prop table, 1:53 AM ET); market about 66% under",
+        "Raw model 63%, after 8-pt haircut"
+      ],
+      "risk": "Medium: very heavy price; two 2-three games and a 3-three game in last 10",
+      "odds": -220,
+      "rank": 4
+    },
+    {
+      "player": "Derrick Jones Jr.",
+      "team": "LAC",
+      "opp": "CHA",
+      "game": "LAC @ CHA",
+      "stat": "3PM",
+      "side": "More",
+      "line": 0.5,
+      "lineSource": "sportsbook:Novig",
+      "rating": 6,
+      "hitPct": 54,
+      "reasons": [
+        "Hit a three in 6 of last 10 and 70% of 23 games",
+        "28 min avg; Beal out (ruled out) opens wing shots",
+        "Over -205 at Novig after fees (getoddy.com public prop table, 1:53 AM ET); market about 65% over",
+        "Raw model 62%, after 8-pt haircut"
+      ],
+      "risk": "Medium: 0-for nights in 4 of last 10; on PrizePicks 0.5 is a Goblin",
+      "odds": -205,
+      "rank": 5
+    },
+    {
+      "player": "Kevin Huerter",
+      "team": "DET",
+      "opp": "PHX",
+      "game": "PHX @ DET",
+      "stat": "3PM",
+      "side": "Less",
+      "line": 1.5,
+      "lineSource": "sportsbook:Novig",
+      "rating": 6,
+      "hitPct": 54,
+      "reasons": [
+        "1 or fewer threes in 7 of last 10, 67% of 24 games",
+        "28 min avg",
+        "Under -168 at Novig after fees (getoddy.com public prop table, 1:53 AM ET); market about 63% under",
+        "Raw model 62%, after 8-pt haircut"
+      ],
+      "risk": "Medium: 4-three and 2-three games in last 10; shooter variance",
+      "odds": -168,
+      "rank": 6
+    },
+    {
+      "player": "Noah Clowney",
+      "team": "BKN",
+      "opp": "DAL",
+      "game": "DAL @ BKN",
+      "stat": "REB",
+      "side": "Less",
+      "line": 4.5,
+      "lineSource": "sportsbook:betPARX",
+      "rating": 6,
+      "hitPct": 54,
+      "reasons": [
+        "4 or fewer rebounds in 8 of last 10, 72% of 25 games",
+        "27 min avg; Sharpe probable, Wagner out",
+        "Under -157 at betPARX (getoddy.com public prop table, 1:53 AM ET); market about 58% under",
+        "Raw model 62%, after 8-pt haircut"
+      ],
+      "risk": "Medium: DAL frontcourt thin (Lively out, P.J. Washington doubtful) could open boards",
+      "odds": -157,
+      "rank": 7
+    },
+    {
+      "player": "Rui Hachimura",
+      "team": "LAC",
+      "opp": "CHA",
+      "game": "LAC @ CHA",
+      "stat": "3PM",
+      "side": "More",
+      "line": 1.5,
+      "lineSource": "sportsbook:Novig",
+      "rating": 6,
+      "hitPct": 54,
+      "reasons": [
+        "2+ threes in 8 of last 10, 71% of 21 games",
+        "32 min avg; Beal out (ruled out)",
+        "Over -151 at Novig after fees (getoddy.com public prop table, 1:53 AM ET); market about 58% over",
+        "Raw model 62%, after 8-pt haircut"
+      ],
+      "risk": "Medium: one-three nights twice in last 10; total only 213.5",
+      "odds": -151,
+      "rank": 8
+    },
+    {
+      "player": "Pelle Larsson",
+      "team": "MIA",
+      "opp": "MEM",
+      "game": "MIA @ MEM",
+      "stat": "REB",
+      "side": "Less",
+      "line": 3.5,
+      "lineSource": "sportsbook:betPARX",
+      "rating": 5,
+      "hitPct": 53,
+      "reasons": [
+        "3 or fewer rebounds in 7 of last 10, 71% of 21 games",
+        "26 min avg; listed Available (left ankle) on the 1:30 AM report",
+        "Under -157 at betPARX (getoddy.com public prop table, 1:53 AM ET); market about 60% under",
+        "Raw model 61%, after 8-pt haircut"
+      ],
+      "risk": "Medium: 6-rebound game in last 10; minutes near the 24 floor",
+      "odds": -157,
+      "rank": 9
+    },
+    {
+      "player": "Cam Spencer",
+      "team": "MEM",
+      "opp": "MIA",
+      "game": "MIA @ MEM",
+      "stat": "AST",
+      "side": "Less",
+      "line": 7.5,
+      "lineSource": "PrizePicks",
+      "rating": 5,
+      "hitPct": 52,
+      "reasons": [
+        "7 or fewer assists in 9 of last 10 (5,4,4,6,7,5,7,6,8,6), 74% of 27 games",
+        "29 min avg; Jerome out (ruled out) already priced into the recent sample",
+        "PrizePicks standard 7.5; FanDuel and Pinnacle 7.5 at -114/-114 (market 50/50)",
+        "Raw model 60%, after 8-pt haircut"
+      ],
+      "risk": "Medium: same-game with Coward AST Less (both MEM assist unders move together)",
+      "rank": 10
+    }
+  ],
+  "slips": [],
+  "caveat": "Educational research board, not betting advice. BetGuard never places bets. Built about 1:55-2:30 AM ET Wed Dec 16, 2026 under rules v2-2026-12-14. hitPct is shown after an 8-point haircut (raw model minus 8). Lines: PrizePicks from its public projections feed; sportsbook lines and prices from getoddy.com public prop tables (book named). No estimated lines. Injury info from the official NBA 1:30 AM ET report and ESPN, preliminary (CLE and SA not yet submitted). Line-move check not possible this early. No parlay tonight: no 2-leg pair clears the 3x Power break-even (57.7% per leg) after the haircut. 80% Board skipped: Goblin lines are posted but PrizePicks does not state per-pick payouts. 21+ where legal."
+}
