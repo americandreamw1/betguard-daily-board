@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T06:57:52.987Z",
+  "generatedAt": "2026-12-16T16:06:42.926Z",
   "stakes": {
-    "pick": 10,
-    "parlay": 10
+    "pick": 25,
+    "parlay": 25
   },
   "oddsDefaults": {
     "pick": -119,
@@ -27,9 +27,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 128.82,
-        "profit": 8.82,
+        "staked": 300,
+        "returned": 322.05,
+        "profit": 22.05,
         "winRate": 0.5833,
         "roi": 0.0735,
         "breakEven": 0.5434
@@ -42,19 +42,19 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 20,
+        "staked": 50,
         "returned": 0,
-        "profit": -20,
+        "profit": -50,
         "winRate": 0,
         "roi": -1,
         "breakEven": 0.5498,
         "legHitRate": 0.625
       },
-      "dayProfit": -11.18,
+      "dayProfit": -27.95,
       "runningProfit": {
-        "picks": 8.82,
-        "parlays": -20,
-        "combined": -11.18
+        "picks": 22.05,
+        "parlays": -50,
+        "combined": -27.95
       },
       "byTrack": {
         "main": {
@@ -66,9 +66,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 128.82,
-            "profit": 8.82,
+            "staked": 300,
+            "returned": 322.05,
+            "profit": 22.05,
             "winRate": 0.5833,
             "roi": 0.0735,
             "breakEven": 0.5434
@@ -81,16 +81,16 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 20,
+            "staked": 50,
             "returned": 0,
-            "profit": -20,
+            "profit": -50,
             "winRate": 0,
             "roi": -1,
             "breakEven": 0.5498,
             "legHitRate": 0.625
           },
-          "dayProfit": -11.18,
-          "runningProfit": -11.18
+          "dayProfit": -27.95,
+          "runningProfit": -27.95
         }
       }
     },
@@ -109,9 +109,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 100,
-        "returned": 110.42,
-        "profit": 10.42,
+        "staked": 250,
+        "returned": 276.04,
+        "profit": 26.04,
         "winRate": 0.6,
         "roi": 0.1042,
         "breakEven": 0.5434
@@ -124,19 +124,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 70,
-        "profit": 50,
+        "staked": 50,
+        "returned": 175,
+        "profit": 125,
         "winRate": 0.5,
         "roi": 2.5,
         "breakEven": 0.5637,
         "legHitRate": 0.875
       },
-      "dayProfit": 60.42,
+      "dayProfit": 151.04,
       "runningProfit": {
-        "picks": 19.24,
-        "parlays": 30,
-        "combined": 49.24
+        "picks": 48.09,
+        "parlays": 75,
+        "combined": 123.09
       },
       "byTrack": {
         "main": {
@@ -148,9 +148,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 100,
-            "returned": 110.42,
-            "profit": 10.42,
+            "staked": 250,
+            "returned": 276.04,
+            "profit": 26.04,
             "winRate": 0.6,
             "roi": 0.1042,
             "breakEven": 0.5434
@@ -163,16 +163,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 70,
-            "profit": 50,
+            "staked": 50,
+            "returned": 175,
+            "profit": 125,
             "winRate": 0.5,
             "roi": 2.5,
             "breakEven": 0.5637,
             "legHitRate": 0.875
           },
-          "dayProfit": 60.42,
-          "runningProfit": 49.24
+          "dayProfit": 151.04,
+          "runningProfit": 123.09
         }
       }
     },
@@ -191,11 +191,11 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 91.42,
-        "profit": -28.58,
+        "staked": 300,
+        "returned": 228.56,
+        "profit": -71.44,
         "winRate": 0.4167,
-        "roi": -0.2382,
+        "roi": -0.2381,
         "breakEven": 0.5476
       },
       "parlays": {
@@ -206,19 +206,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 4,
-        "profit": -16,
+        "staked": 50,
+        "returned": 10,
+        "profit": -40,
         "winRate": 0,
         "roi": -0.8,
         "breakEven": 0.5637,
         "legHitRate": 0.5
       },
-      "dayProfit": -44.58,
+      "dayProfit": -111.44,
       "runningProfit": {
-        "picks": -9.34,
-        "parlays": 14,
-        "combined": 4.66
+        "picks": -23.35,
+        "parlays": 35,
+        "combined": 11.65
       },
       "byTrack": {
         "main": {
@@ -230,11 +230,11 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 91.42,
-            "profit": -28.58,
+            "staked": 300,
+            "returned": 228.56,
+            "profit": -71.44,
             "winRate": 0.4167,
-            "roi": -0.2382,
+            "roi": -0.2381,
             "breakEven": 0.5476
           },
           "parlays": {
@@ -245,16 +245,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 4,
-            "profit": -16,
+            "staked": 50,
+            "returned": 10,
+            "profit": -40,
             "winRate": 0,
             "roi": -0.8,
             "breakEven": 0.5637,
             "legHitRate": 0.5
           },
-          "dayProfit": -44.58,
-          "runningProfit": 4.66
+          "dayProfit": -111.44,
+          "runningProfit": 11.65
         }
       }
     },
@@ -273,9 +273,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 100,
-        "returned": 93.79,
-        "profit": -6.21,
+        "staked": 250,
+        "returned": 234.48,
+        "profit": -15.52,
         "winRate": 0.5,
         "roi": -0.0621,
         "breakEven": 0.5373
@@ -288,19 +288,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 4,
-        "profit": -16,
+        "staked": 50,
+        "returned": 10,
+        "profit": -40,
         "winRate": 0,
         "roi": -0.8,
         "breakEven": 0.5637,
         "legHitRate": 0.5
       },
-      "dayProfit": -22.21,
+      "dayProfit": -55.52,
       "runningProfit": {
-        "picks": -15.55,
-        "parlays": -2,
-        "combined": -17.55
+        "picks": -38.87,
+        "parlays": -5,
+        "combined": -43.87
       },
       "byTrack": {
         "main": {
@@ -312,9 +312,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 100,
-            "returned": 93.79,
-            "profit": -6.21,
+            "staked": 250,
+            "returned": 234.48,
+            "profit": -15.52,
             "winRate": 0.5,
             "roi": -0.0621,
             "breakEven": 0.5373
@@ -327,16 +327,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 4,
-            "profit": -16,
+            "staked": 50,
+            "returned": 10,
+            "profit": -40,
             "winRate": 0,
             "roi": -0.8,
             "breakEven": 0.5637,
             "legHitRate": 0.5
           },
-          "dayProfit": -22.21,
-          "runningProfit": -17.55
+          "dayProfit": -55.52,
+          "runningProfit": -43.87
         }
       }
     },
@@ -355,9 +355,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 100,
-        "returned": 164.33,
-        "profit": 64.33,
+        "staked": 250,
+        "returned": 410.82,
+        "profit": 160.82,
         "winRate": 0.9,
         "roi": 0.6433,
         "breakEven": 0.5535
@@ -370,19 +370,19 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 20,
-        "returned": 150,
-        "profit": 130,
+        "staked": 50,
+        "returned": 375,
+        "profit": 325,
         "winRate": 1,
         "roi": 6.5,
         "breakEven": 0.5637,
         "legHitRate": 1
       },
-      "dayProfit": 194.33,
+      "dayProfit": 485.82,
       "runningProfit": {
-        "picks": 48.78,
-        "parlays": 128,
-        "combined": 176.78
+        "picks": 121.95,
+        "parlays": 320,
+        "combined": 441.95
       },
       "byTrack": {
         "main": {
@@ -394,9 +394,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 100,
-            "returned": 164.33,
-            "profit": 64.33,
+            "staked": 250,
+            "returned": 410.82,
+            "profit": 160.82,
             "winRate": 0.9,
             "roi": 0.6433,
             "breakEven": 0.5535
@@ -409,16 +409,16 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 20,
-            "returned": 150,
-            "profit": 130,
+            "staked": 50,
+            "returned": 375,
+            "profit": 325,
             "winRate": 1,
             "roi": 6.5,
             "breakEven": 0.5637,
             "legHitRate": 1
           },
-          "dayProfit": 194.33,
-          "runningProfit": 176.78
+          "dayProfit": 485.82,
+          "runningProfit": 441.95
         }
       }
     },
@@ -437,9 +437,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 110,
-        "returned": 94.68,
-        "profit": -15.32,
+        "staked": 275,
+        "returned": 236.7,
+        "profit": -38.3,
         "winRate": 0.5455,
         "roi": -0.1393,
         "breakEven": 0.5982
@@ -452,19 +452,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 54,
-        "profit": 34,
+        "staked": 50,
+        "returned": 135,
+        "profit": 85,
         "winRate": 0.5,
         "roi": 1.7,
         "breakEven": 0.5637,
         "legHitRate": 0.75
       },
-      "dayProfit": 18.68,
+      "dayProfit": 46.7,
       "runningProfit": {
-        "picks": 33.46,
-        "parlays": 162,
-        "combined": 195.46
+        "picks": 83.65,
+        "parlays": 405,
+        "combined": 488.65
       },
       "byTrack": {
         "main": {
@@ -476,9 +476,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 110,
-            "returned": 94.68,
-            "profit": -15.32,
+            "staked": 275,
+            "returned": 236.7,
+            "profit": -38.3,
             "winRate": 0.5455,
             "roi": -0.1393,
             "breakEven": 0.5982
@@ -491,16 +491,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 54,
-            "profit": 34,
+            "staked": 50,
+            "returned": 135,
+            "profit": 85,
             "winRate": 0.5,
             "roi": 1.7,
             "breakEven": 0.5637,
             "legHitRate": 0.75
           },
-          "dayProfit": 18.68,
-          "runningProfit": 195.46
+          "dayProfit": 46.7,
+          "runningProfit": 488.65
         }
       }
     },
@@ -519,9 +519,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 92.39,
-        "profit": -27.61,
+        "staked": 300,
+        "returned": 230.97,
+        "profit": -69.03,
         "winRate": 0.4167,
         "roi": -0.2301,
         "breakEven": 0.5372
@@ -534,19 +534,19 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 20,
+        "staked": 50,
         "returned": 0,
-        "profit": -20,
+        "profit": -50,
         "winRate": 0,
         "roi": -1,
         "breakEven": 0.5637,
         "legHitRate": 0.25
       },
-      "dayProfit": -47.61,
+      "dayProfit": -119.03,
       "runningProfit": {
-        "picks": 5.85,
-        "parlays": 142,
-        "combined": 147.85
+        "picks": 14.62,
+        "parlays": 355,
+        "combined": 369.62
       },
       "byTrack": {
         "main": {
@@ -558,9 +558,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 92.39,
-            "profit": -27.61,
+            "staked": 300,
+            "returned": 230.97,
+            "profit": -69.03,
             "winRate": 0.4167,
             "roi": -0.2301,
             "breakEven": 0.5372
@@ -573,16 +573,16 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 20,
+            "staked": 50,
             "returned": 0,
-            "profit": -20,
+            "profit": -50,
             "winRate": 0,
             "roi": -1,
             "breakEven": 0.5637,
             "legHitRate": 0.25
           },
-          "dayProfit": -47.61,
-          "runningProfit": 147.85
+          "dayProfit": -119.03,
+          "runningProfit": 369.62
         }
       }
     },
@@ -601,9 +601,9 @@
         "voids": 1,
         "partials": 0,
         "pending": 0,
-        "staked": 110,
-        "returned": 108.89,
-        "profit": -1.11,
+        "staked": 275,
+        "returned": 272.22,
+        "profit": -2.78,
         "winRate": 0.5455,
         "roi": -0.0101,
         "breakEven": 0.5563
@@ -616,19 +616,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 15,
-        "profit": -5,
+        "staked": 50,
+        "returned": 37.5,
+        "profit": -12.5,
         "winRate": 0,
         "roi": -0.25,
         "breakEven": 0.5637,
         "legHitRate": 0.5714
       },
-      "dayProfit": -6.11,
+      "dayProfit": -15.28,
       "runningProfit": {
-        "picks": 4.74,
-        "parlays": 137,
-        "combined": 141.74
+        "picks": 11.84,
+        "parlays": 342.5,
+        "combined": 354.34
       },
       "byTrack": {
         "main": {
@@ -640,9 +640,9 @@
             "voids": 1,
             "partials": 0,
             "pending": 0,
-            "staked": 110,
-            "returned": 108.89,
-            "profit": -1.11,
+            "staked": 275,
+            "returned": 272.22,
+            "profit": -2.78,
             "winRate": 0.5455,
             "roi": -0.0101,
             "breakEven": 0.5563
@@ -655,16 +655,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 15,
-            "profit": -5,
+            "staked": 50,
+            "returned": 37.5,
+            "profit": -12.5,
             "winRate": 0,
             "roi": -0.25,
             "breakEven": 0.5637,
             "legHitRate": 0.5714
           },
-          "dayProfit": -6.11,
-          "runningProfit": 141.74
+          "dayProfit": -15.28,
+          "runningProfit": 354.34
         }
       }
     },
@@ -683,9 +683,9 @@
         "voids": 1,
         "partials": 0,
         "pending": 0,
-        "staked": 110,
-        "returned": 76,
-        "profit": -34,
+        "staked": 275,
+        "returned": 190,
+        "profit": -85,
         "winRate": 0.3636,
         "roi": -0.3091,
         "breakEven": 0.5423
@@ -698,19 +698,19 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 20,
+        "staked": 50,
         "returned": 0,
-        "profit": -20,
+        "profit": -50,
         "winRate": 0,
         "roi": -1,
         "breakEven": 0.5637,
         "legHitRate": 0.25
       },
-      "dayProfit": -54,
+      "dayProfit": -135,
       "runningProfit": {
-        "picks": -29.26,
-        "parlays": 117,
-        "combined": 87.74
+        "picks": -73.16,
+        "parlays": 292.5,
+        "combined": 219.34
       },
       "byTrack": {
         "main": {
@@ -722,9 +722,9 @@
             "voids": 1,
             "partials": 0,
             "pending": 0,
-            "staked": 110,
-            "returned": 76,
-            "profit": -34,
+            "staked": 275,
+            "returned": 190,
+            "profit": -85,
             "winRate": 0.3636,
             "roi": -0.3091,
             "breakEven": 0.5423
@@ -737,16 +737,16 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 20,
+            "staked": 50,
             "returned": 0,
-            "profit": -20,
+            "profit": -50,
             "winRate": 0,
             "roi": -1,
             "breakEven": 0.5637,
             "legHitRate": 0.25
           },
-          "dayProfit": -54,
-          "runningProfit": 87.74
+          "dayProfit": -135,
+          "runningProfit": 219.34
         }
       }
     },
@@ -765,9 +765,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 112.19,
-        "profit": -7.81,
+        "staked": 300,
+        "returned": 280.48,
+        "profit": -19.52,
         "winRate": 0.5,
         "roi": -0.0651,
         "breakEven": 0.5401
@@ -780,19 +780,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 20,
+        "staked": 50,
+        "returned": 50,
         "profit": 0,
         "winRate": 0,
         "roi": 0,
         "breakEven": 0.5637,
         "legHitRate": 0.5
       },
-      "dayProfit": -7.81,
+      "dayProfit": -19.52,
       "runningProfit": {
-        "picks": -37.07,
-        "parlays": 117,
-        "combined": 79.93
+        "picks": -92.68,
+        "parlays": 292.5,
+        "combined": 199.82
       },
       "byTrack": {
         "main": {
@@ -804,9 +804,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 112.19,
-            "profit": -7.81,
+            "staked": 300,
+            "returned": 280.48,
+            "profit": -19.52,
             "winRate": 0.5,
             "roi": -0.0651,
             "breakEven": 0.5401
@@ -819,16 +819,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 20,
+            "staked": 50,
+            "returned": 50,
             "profit": 0,
             "winRate": 0,
             "roi": 0,
             "breakEven": 0.5637,
             "legHitRate": 0.5
           },
-          "dayProfit": -7.81,
-          "runningProfit": 79.93
+          "dayProfit": -19.52,
+          "runningProfit": 199.82
         }
       }
     },
@@ -847,9 +847,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 122.13,
-        "profit": 2.13,
+        "staked": 300,
+        "returned": 305.31,
+        "profit": 5.31,
         "winRate": 0.5833,
         "roi": 0.0177,
         "breakEven": 0.5638
@@ -862,19 +862,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 4,
-        "profit": -16,
+        "staked": 50,
+        "returned": 10,
+        "profit": -40,
         "winRate": 0,
         "roi": -0.8,
         "breakEven": 0.5637,
         "legHitRate": 0.625
       },
-      "dayProfit": -13.87,
+      "dayProfit": -34.69,
       "runningProfit": {
-        "picks": -34.94,
-        "parlays": 101,
-        "combined": 66.06
+        "picks": -87.37,
+        "parlays": 252.5,
+        "combined": 165.13
       },
       "byTrack": {
         "main": {
@@ -886,9 +886,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 122.13,
-            "profit": 2.13,
+            "staked": 300,
+            "returned": 305.31,
+            "profit": 5.31,
             "winRate": 0.5833,
             "roi": 0.0177,
             "breakEven": 0.5638
@@ -901,16 +901,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 4,
-            "profit": -16,
+            "staked": 50,
+            "returned": 10,
+            "profit": -40,
             "winRate": 0,
             "roi": -0.8,
             "breakEven": 0.5637,
             "legHitRate": 0.625
           },
-          "dayProfit": -13.87,
-          "runningProfit": 66.06
+          "dayProfit": -34.69,
+          "runningProfit": 165.13
         }
       }
     },
@@ -929,9 +929,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 120,
-        "returned": 114.99,
-        "profit": -5.01,
+        "staked": 300,
+        "returned": 287.48,
+        "profit": -12.52,
         "winRate": 0.5833,
         "roi": -0.0417,
         "breakEven": 0.5912
@@ -944,19 +944,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 20,
+        "staked": 50,
+        "returned": 50,
         "profit": 0,
         "winRate": 0,
         "roi": 0,
         "breakEven": 0.5637,
         "legHitRate": 0.625
       },
-      "dayProfit": -5.01,
+      "dayProfit": -12.52,
       "runningProfit": {
-        "picks": -39.95,
-        "parlays": 101,
-        "combined": 61.05
+        "picks": -99.89,
+        "parlays": 252.5,
+        "combined": 152.61
       },
       "byTrack": {
         "main": {
@@ -968,9 +968,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 120,
-            "returned": 114.99,
-            "profit": -5.01,
+            "staked": 300,
+            "returned": 287.48,
+            "profit": -12.52,
             "winRate": 0.5833,
             "roi": -0.0417,
             "breakEven": 0.5912
@@ -983,16 +983,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 20,
+            "staked": 50,
+            "returned": 50,
             "profit": 0,
             "winRate": 0,
             "roi": 0,
             "breakEven": 0.5637,
             "legHitRate": 0.625
           },
-          "dayProfit": -5.01,
-          "runningProfit": 61.05
+          "dayProfit": -12.52,
+          "runningProfit": 152.61
         }
       }
     },
@@ -1011,9 +1011,9 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 100,
-        "returned": 72.47,
-        "profit": -27.53,
+        "staked": 250,
+        "returned": 181.17,
+        "profit": -68.83,
         "winRate": 0.4,
         "roi": -0.2753,
         "breakEven": 0.565
@@ -1026,19 +1026,19 @@
         "voids": 0,
         "partials": 0,
         "pending": 0,
-        "staked": 20,
+        "staked": 50,
         "returned": 0,
-        "profit": -20,
+        "profit": -50,
         "winRate": 0,
         "roi": -1,
         "breakEven": 0.5637,
         "legHitRate": 0.375
       },
-      "dayProfit": -47.53,
+      "dayProfit": -118.83,
       "runningProfit": {
-        "picks": -67.48,
-        "parlays": 81,
-        "combined": 13.52
+        "picks": -168.72,
+        "parlays": 202.5,
+        "combined": 33.78
       },
       "byTrack": {
         "main": {
@@ -1050,9 +1050,9 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 100,
-            "returned": 72.47,
-            "profit": -27.53,
+            "staked": 250,
+            "returned": 181.17,
+            "profit": -68.83,
             "winRate": 0.4,
             "roi": -0.2753,
             "breakEven": 0.565
@@ -1065,16 +1065,16 @@
             "voids": 0,
             "partials": 0,
             "pending": 0,
-            "staked": 20,
+            "staked": 50,
             "returned": 0,
-            "profit": -20,
+            "profit": -50,
             "winRate": 0,
             "roi": -1,
             "breakEven": 0.5637,
             "legHitRate": 0.375
           },
-          "dayProfit": -47.53,
-          "runningProfit": 13.52
+          "dayProfit": -118.83,
+          "runningProfit": 33.78
         }
       }
     },
@@ -1093,9 +1093,9 @@
         "voids": 2,
         "partials": 0,
         "pending": 0,
-        "staked": 100,
-        "returned": 103.7,
-        "profit": 3.7,
+        "staked": 250,
+        "returned": 259.25,
+        "profit": 9.25,
         "winRate": 0.6,
         "roi": 0.037,
         "breakEven": 0.575
@@ -1108,19 +1108,19 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 15,
-        "profit": -5,
+        "staked": 50,
+        "returned": 37.5,
+        "profit": -12.5,
         "winRate": 0,
         "roi": -0.25,
         "breakEven": 0.5637,
         "legHitRate": 0.4286
       },
-      "dayProfit": -1.3,
+      "dayProfit": -3.25,
       "runningProfit": {
-        "picks": -63.78,
-        "parlays": 76,
-        "combined": 12.22
+        "picks": -159.47,
+        "parlays": 190,
+        "combined": 30.53
       },
       "byTrack": {
         "main": {
@@ -1132,9 +1132,9 @@
             "voids": 2,
             "partials": 0,
             "pending": 0,
-            "staked": 100,
-            "returned": 103.7,
-            "profit": 3.7,
+            "staked": 250,
+            "returned": 259.25,
+            "profit": 9.25,
             "winRate": 0.6,
             "roi": 0.037,
             "breakEven": 0.575
@@ -1147,16 +1147,16 @@
             "voids": 0,
             "partials": 1,
             "pending": 0,
-            "staked": 20,
-            "returned": 15,
-            "profit": -5,
+            "staked": 50,
+            "returned": 37.5,
+            "profit": -12.5,
             "winRate": 0,
             "roi": -0.25,
             "breakEven": 0.5637,
             "legHitRate": 0.4286
           },
-          "dayProfit": -1.3,
-          "runningProfit": 12.22
+          "dayProfit": -3.25,
+          "runningProfit": 30.53
         }
       }
     },
@@ -1199,9 +1199,9 @@
       },
       "dayProfit": 0,
       "runningProfit": {
-        "picks": -63.78,
-        "parlays": 76,
-        "combined": 12.22
+        "picks": -159.47,
+        "parlays": 190,
+        "combined": 30.53
       },
       "byTrack": {
         "main": {
@@ -1236,7 +1236,7 @@
             "breakEven": null
           },
           "dayProfit": 0,
-          "runningProfit": 12.22
+          "runningProfit": 30.53
         }
       }
     }
@@ -1251,9 +1251,9 @@
       "voids": 4,
       "partials": 0,
       "pending": 10,
-      "staked": 1550,
-      "returned": 1486.21,
-      "profit": -63.79,
+      "staked": 3875,
+      "returned": 3715.53,
+      "profit": -159.47,
       "winRate": 0.5355,
       "roi": -0.0412,
       "breakEven": 0.5605
@@ -1266,15 +1266,15 @@
       "voids": 0,
       "partials": 9,
       "pending": 0,
-      "staked": 280,
-      "returned": 356,
-      "profit": 76,
+      "staked": 700,
+      "returned": 890,
+      "profit": 190,
       "winRate": 0.1429,
       "roi": 0.2714,
       "breakEven": 0.5627,
       "legHitRate": 0.5636
     },
-    "combinedProfit": 12.21
+    "combinedProfit": 30.53
   },
   "byTrack": {
     "main": {
@@ -1286,9 +1286,9 @@
         "voids": 4,
         "partials": 0,
         "pending": 10,
-        "staked": 1550,
-        "returned": 1486.21,
-        "profit": -63.79,
+        "staked": 3875,
+        "returned": 3715.53,
+        "profit": -159.47,
         "winRate": 0.5355,
         "roi": -0.0412,
         "breakEven": 0.5605
@@ -1301,15 +1301,15 @@
         "voids": 0,
         "partials": 9,
         "pending": 0,
-        "staked": 280,
-        "returned": 356,
-        "profit": 76,
+        "staked": 700,
+        "returned": 890,
+        "profit": 190,
         "winRate": 0.1429,
         "roi": 0.2714,
         "breakEven": 0.5627,
         "legHitRate": 0.5636
       },
-      "combinedProfit": 12.21,
+      "combinedProfit": 30.53,
       "label": "Main board"
     }
   },
@@ -1323,9 +1323,9 @@
         "voids": 4,
         "partials": 0,
         "pending": 0,
-        "staked": 1550,
-        "returned": 1486.21,
-        "profit": -63.79,
+        "staked": 3875,
+        "returned": 3715.53,
+        "profit": -159.47,
         "winRate": 0.5355,
         "roi": -0.0412,
         "breakEven": 0.5568
@@ -1338,15 +1338,15 @@
         "voids": 0,
         "partials": 9,
         "pending": 0,
-        "staked": 280,
-        "returned": 356,
-        "profit": 76,
+        "staked": 700,
+        "returned": 890,
+        "profit": 190,
         "winRate": 0.1429,
         "roi": 0.2714,
         "breakEven": 0.5627,
         "legHitRate": 0.5636
       },
-      "combinedProfit": 12.21
+      "combinedProfit": 30.53
     },
     "v2-2026-12-14": {
       "picks": {
@@ -1392,9 +1392,9 @@
         "voids": 2,
         "partials": 0,
         "pending": 0,
-        "staked": 1450,
-        "returned": 1382.51,
-        "profit": -67.49,
+        "staked": 3625,
+        "returned": 3456.28,
+        "profit": -168.72,
         "winRate": 0.531,
         "roi": -0.0465,
         "breakEven": 0.5553
@@ -1407,15 +1407,15 @@
         "voids": 0,
         "partials": 8,
         "pending": 0,
-        "staked": 260,
-        "returned": 341,
-        "profit": 81,
+        "staked": 650,
+        "returned": 852.5,
+        "profit": 202.5,
         "winRate": 0.1538,
         "roi": 0.3115,
         "breakEven": 0.5626,
         "legHitRate": 0.5728
       },
-      "combinedProfit": 13.51
+      "combinedProfit": 33.78
     },
     "live": {
       "picks": {
@@ -1426,9 +1426,9 @@
         "voids": 2,
         "partials": 0,
         "pending": 10,
-        "staked": 100,
-        "returned": 103.7,
-        "profit": 3.7,
+        "staked": 250,
+        "returned": 259.25,
+        "profit": 9.25,
         "winRate": 0.6,
         "roi": 0.037,
         "breakEven": 0.5946
@@ -1441,17 +1441,17 @@
         "voids": 0,
         "partials": 1,
         "pending": 0,
-        "staked": 20,
-        "returned": 15,
-        "profit": -5,
+        "staked": 50,
+        "returned": 37.5,
+        "profit": -12.5,
         "winRate": 0,
         "roi": -0.25,
         "breakEven": 0.5637,
         "legHitRate": 0.4286
       },
-      "combinedProfit": -1.3
+      "combinedProfit": -3.25
     }
   },
   "currentRulesVersion": "v2-2026-12-14",
-  "latestResultsLine": "Dec 14 results: picks 6-4-0, 2 void +$3.70, parlays 0-1-0 (1 flex partial) -$5.00; all-time picks 83-72-0, 4 void -$63.79 (win 53.5%, ROI -4.1%), parlays 4-15-0 (9 flex partial) +$76.00 (ROI +27.1%) at $10/pick, $10/parlay"
+  "latestResultsLine": "Dec 14 results: picks 6-4-0, 2 void +$9.25, parlays 0-1-0 (1 flex partial) -$12.50; all-time picks 83-72-0, 4 void -$159.47 (win 53.5%, ROI -4.1%), parlays 4-15-0 (9 flex partial) +$190.00 (ROI +27.1%) at $25/pick, $25/parlay"
 }

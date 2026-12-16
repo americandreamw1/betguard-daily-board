@@ -1,6 +1,6 @@
 {
-  "pickStake": 10,
-  "parlayStake": 10,
+  "pickStake": 25,
+  "parlayStake": 25,
   "defaultPickOdds": -119,
   "defaultParlayLegOdds": -110,
   "defaultGoblinPickOdds": -250
