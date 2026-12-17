@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T16:06:42.926Z",
+  "generatedAt": "2026-12-17T06:54:35.740Z",
   "stakes": {
     "pick": 25,
     "parlay": 25
@@ -1162,24 +1162,24 @@
     },
     {
       "date": "2026-12-16",
-      "status": "pending",
+      "status": "graded",
       "backfilled": false,
       "source": "feed",
       "rulesVersion": "v2-2026-12-14",
-      "gradedAt": null,
+      "gradedAt": "2026-12-17T06:54:35.730Z",
       "picks": {
         "count": 10,
-        "wins": 0,
-        "losses": 0,
+        "wins": 4,
+        "losses": 6,
         "pushes": 0,
         "voids": 0,
         "partials": 0,
-        "pending": 10,
-        "staked": 0,
-        "returned": 0,
-        "profit": 0,
-        "winRate": null,
-        "roi": null,
+        "pending": 0,
+        "staked": 250,
+        "returned": 163.6,
+        "profit": -86.4,
+        "winRate": 0.4,
+        "roi": -0.3456,
         "breakEven": 0.6182
       },
       "parlays": {
@@ -1197,27 +1197,27 @@
         "roi": null,
         "breakEven": null
       },
-      "dayProfit": 0,
+      "dayProfit": -86.4,
       "runningProfit": {
-        "picks": -159.47,
+        "picks": -245.87,
         "parlays": 190,
-        "combined": 30.53
+        "combined": -55.87
       },
       "byTrack": {
         "main": {
           "picks": {
             "count": 10,
-            "wins": 0,
-            "losses": 0,
+            "wins": 4,
+            "losses": 6,
             "pushes": 0,
             "voids": 0,
             "partials": 0,
-            "pending": 10,
-            "staked": 0,
-            "returned": 0,
-            "profit": 0,
-            "winRate": null,
-            "roi": null,
+            "pending": 0,
+            "staked": 250,
+            "returned": 163.6,
+            "profit": -86.4,
+            "winRate": 0.4,
+            "roi": -0.3456,
             "breakEven": 0.6182
           },
           "parlays": {
@@ -1235,8 +1235,8 @@
             "roi": null,
             "breakEven": null
           },
-          "dayProfit": 0,
-          "runningProfit": 30.53
+          "dayProfit": -86.4,
+          "runningProfit": -55.87
         }
       }
     }
@@ -1245,17 +1245,17 @@
     "track": "main",
     "picks": {
       "count": 169,
-      "wins": 83,
-      "losses": 72,
+      "wins": 87,
+      "losses": 78,
       "pushes": 0,
       "voids": 4,
       "partials": 0,
-      "pending": 10,
-      "staked": 3875,
-      "returned": 3715.53,
-      "profit": -159.47,
-      "winRate": 0.5355,
-      "roi": -0.0412,
+      "pending": 0,
+      "staked": 4125,
+      "returned": 3879.13,
+      "profit": -245.87,
+      "winRate": 0.5273,
+      "roi": -0.0596,
       "breakEven": 0.5605
     },
     "parlays": {
@@ -1274,23 +1274,23 @@
       "breakEven": 0.5627,
       "legHitRate": 0.5636
     },
-    "combinedProfit": 30.53
+    "combinedProfit": -55.87
   },
   "byTrack": {
     "main": {
       "picks": {
         "count": 169,
-        "wins": 83,
-        "losses": 72,
+        "wins": 87,
+        "losses": 78,
         "pushes": 0,
         "voids": 4,
         "partials": 0,
-        "pending": 10,
-        "staked": 3875,
-        "returned": 3715.53,
-        "profit": -159.47,
-        "winRate": 0.5355,
-        "roi": -0.0412,
+        "pending": 0,
+        "staked": 4125,
+        "returned": 3879.13,
+        "profit": -245.87,
+        "winRate": 0.5273,
+        "roi": -0.0596,
         "breakEven": 0.5605
       },
       "parlays": {
@@ -1309,7 +1309,7 @@
         "breakEven": 0.5627,
         "legHitRate": 0.5636
       },
-      "combinedProfit": 30.53,
+      "combinedProfit": -55.87,
       "label": "Main board"
     }
   },
@@ -1351,17 +1351,17 @@
     "v2-2026-12-14": {
       "picks": {
         "count": 10,
-        "wins": 0,
-        "losses": 0,
+        "wins": 4,
+        "losses": 6,
         "pushes": 0,
         "voids": 0,
         "partials": 0,
-        "pending": 10,
-        "staked": 0,
-        "returned": 0,
-        "profit": 0,
-        "winRate": null,
-        "roi": null,
+        "pending": 0,
+        "staked": 250,
+        "returned": 163.6,
+        "profit": -86.4,
+        "winRate": 0.4,
+        "roi": -0.3456,
         "breakEven": 0.6182
       },
       "parlays": {
@@ -1379,7 +1379,7 @@
         "roi": null,
         "breakEven": null
       },
-      "combinedProfit": 0
+      "combinedProfit": -86.4
     }
   },
   "byOrigin": {
@@ -1420,17 +1420,17 @@
     "live": {
       "picks": {
         "count": 22,
-        "wins": 6,
-        "losses": 4,
+        "wins": 10,
+        "losses": 10,
         "pushes": 0,
         "voids": 2,
         "partials": 0,
-        "pending": 10,
-        "staked": 250,
-        "returned": 259.25,
-        "profit": 9.25,
-        "winRate": 0.6,
-        "roi": 0.037,
+        "pending": 0,
+        "staked": 500,
+        "returned": 422.84,
+        "profit": -77.16,
+        "winRate": 0.5,
+        "roi": -0.1543,
         "breakEven": 0.5946
       },
       "parlays": {
@@ -1449,9 +1449,9 @@
         "breakEven": 0.5637,
         "legHitRate": 0.4286
       },
-      "combinedProfit": -3.25
+      "combinedProfit": -89.66
     }
   },
   "currentRulesVersion": "v2-2026-12-14",
-  "latestResultsLine": "Dec 14 results: picks 6-4-0, 2 void +$9.25, parlays 0-1-0 (1 flex partial) -$12.50; all-time picks 83-72-0, 4 void -$159.47 (win 53.5%, ROI -4.1%), parlays 4-15-0 (9 flex partial) +$190.00 (ROI +27.1%) at $25/pick, $25/parlay"
+  "latestResultsLine": "Dec 16 results: picks 4-6-0 -$86.40, parlays 0-0-0 +$0.00; all-time picks 87-78-0, 4 void -$245.87 (win 52.7%, ROI -6.0%), parlays 4-15-0 (9 flex partial) +$190.00 (ROI +27.1%); rules v2-2026-12-14 picks 4-6-0 -$86.40 (ROI -34.6%), parlays 0-0-0 +$0.00 at $25/pick, $25/parlay"
 }
