@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:54:25.245Z",
+  "generatedAt": "2026-12-23T06:55:35.214Z",
   "stakes": {
     "pick": 25,
     "parlay": 25
@@ -11127,8 +11127,8 @@
         "generatedAt": "2026-12-18T06:54:23Z"
       },
       "loggedAt": "2026-12-18T06:54:25.234Z",
-      "gradedAt": null,
-      "status": "pending",
+      "gradedAt": "2026-12-23T06:55:35.203Z",
+      "status": "graded",
       "picks": [
         {
           "id": "2026-12-18-p01",
@@ -11156,13 +11156,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 4,
+          "minutes": 31,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.6623,
           "stake": 25,
-          "profit": null
+          "profit": 16.56,
+          "box": {
+            "pts": 24,
+            "reb": 6,
+            "ast": 3,
+            "stl": 0,
+            "blk": 1,
+            "to": 0,
+            "fg3m": 4
+          },
+          "espnEvent": "401910143"
         },
         {
           "id": "2026-12-18-p02",
@@ -11190,13 +11200,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "loss",
+          "actual": 0,
+          "minutes": 16,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": -1,
           "stake": 25,
-          "profit": null
+          "profit": -25,
+          "box": {
+            "pts": 7,
+            "reb": 4,
+            "ast": 0,
+            "stl": 1,
+            "blk": 0,
+            "to": 3,
+            "fg3m": 0
+          },
+          "espnEvent": "401910133"
         },
         {
           "id": "2026-12-18-p03",
@@ -11224,13 +11244,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 4,
+          "minutes": 29,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.6061,
           "stake": 25,
-          "profit": null
+          "profit": 15.15,
+          "box": {
+            "pts": 12,
+            "reb": 6,
+            "ast": 4,
+            "stl": 0,
+            "blk": 0,
+            "to": 3,
+            "fg3m": 0
+          },
+          "espnEvent": "401910138"
         },
         {
           "id": "2026-12-18-p04",
@@ -11258,13 +11288,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 2,
+          "minutes": 32,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.8929,
           "stake": 25,
-          "profit": null
+          "profit": 22.32,
+          "box": {
+            "pts": 20,
+            "reb": 2,
+            "ast": 4,
+            "stl": 1,
+            "blk": 0,
+            "to": 3,
+            "fg3m": 4
+          },
+          "espnEvent": "401910137"
         },
         {
           "id": "2026-12-18-p05",
@@ -11292,13 +11332,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 3,
+          "minutes": 27,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.7143,
           "stake": 25,
-          "profit": null
+          "profit": 17.86,
+          "box": {
+            "pts": 25,
+            "reb": 5,
+            "ast": 3,
+            "stl": 1,
+            "blk": 1,
+            "to": 5,
+            "fg3m": 2
+          },
+          "espnEvent": "401910140"
         },
         {
           "id": "2026-12-18-p06",
@@ -11326,13 +11376,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 5,
+          "minutes": 32,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.6329,
           "stake": 25,
-          "profit": null
+          "profit": 15.82,
+          "box": {
+            "pts": 6,
+            "reb": 3,
+            "ast": 5,
+            "stl": 2,
+            "blk": 0,
+            "to": 2,
+            "fg3m": 2
+          },
+          "espnEvent": "401910138"
         },
         {
           "id": "2026-12-18-p07",
@@ -11360,13 +11420,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "loss",
+          "actual": 11,
+          "minutes": 37,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": -1,
           "stake": 25,
-          "profit": null
+          "profit": -25,
+          "box": {
+            "pts": 20,
+            "reb": 3,
+            "ast": 11,
+            "stl": 0,
+            "blk": 0,
+            "to": 2,
+            "fg3m": 1
+          },
+          "espnEvent": "401910143"
         },
         {
           "id": "2026-12-18-p08",
@@ -11394,13 +11464,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 3,
+          "minutes": 33,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.7194,
           "stake": 25,
-          "profit": null
+          "profit": 17.99,
+          "box": {
+            "pts": 12,
+            "reb": 4,
+            "ast": 1,
+            "stl": 0,
+            "blk": 0,
+            "to": 0,
+            "fg3m": 3
+          },
+          "espnEvent": "401910137"
         },
         {
           "id": "2026-12-18-p09",
@@ -11428,13 +11508,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "loss",
+          "actual": 4,
+          "minutes": 31,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": -1,
           "stake": 25,
-          "profit": null
+          "profit": -25,
+          "box": {
+            "pts": 23,
+            "reb": 1,
+            "ast": 5,
+            "stl": 0,
+            "blk": 0,
+            "to": 0,
+            "fg3m": 4
+          },
+          "espnEvent": "401910133"
         },
         {
           "id": "2026-12-18-p10",
@@ -11462,13 +11552,15 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "v2-2026-12-14",
-          "result": "pending",
+          "result": "void",
           "actual": null,
           "minutes": null,
-          "note": null,
-          "unitProfit": null,
+          "note": "not on the NY @ WSH box score (inactive)",
+          "unitProfit": 0,
           "stake": 25,
-          "profit": null
+          "profit": 0,
+          "box": null,
+          "espnEvent": "401910135"
         }
       ],
       "parlays": [
@@ -11507,8 +11599,8 @@
               "oddsType": "standard",
               "lineSource": "sportsbook:Novig",
               "linkedPick": "2026-12-18-p01",
-              "result": "pending",
-              "actual": null,
+              "result": "win",
+              "actual": 4,
               "note": null
             },
             {
@@ -11523,86 +11615,86 @@
               "oddsType": "standard",
               "lineSource": "sportsbook:Novig",
               "linkedPick": "2026-12-18-p02",
-              "result": "pending",
-              "actual": null,
+              "result": "loss",
+              "actual": 0,
               "note": null
             }
           ],
-          "result": "pending",
-          "multiplier": null,
-          "unitProfit": null,
-          "legsActive": null,
-          "legsHit": null,
+          "result": "loss",
+          "multiplier": 0,
+          "unitProfit": -1,
+          "legsActive": 2,
+          "legsHit": 1,
           "note": null,
           "stake": 25,
-          "profit": null
+          "profit": -25
         }
       ],
       "totals": {
         "picks": {
           "count": 10,
-          "wins": 0,
-          "losses": 0,
+          "wins": 6,
+          "losses": 3,
           "pushes": 0,
-          "voids": 0,
+          "voids": 1,
           "partials": 0,
-          "pending": 10,
-          "staked": 0,
-          "returned": 0,
-          "profit": 0,
-          "winRate": null,
-          "roi": null,
+          "pending": 0,
+          "staked": 225,
+          "returned": 255.7,
+          "profit": 30.7,
+          "winRate": 0.6667,
+          "roi": 0.1364,
           "breakEven": 0.5844
         },
         "parlays": {
           "count": 1,
           "wins": 0,
-          "losses": 0,
+          "losses": 1,
           "pushes": 0,
           "voids": 0,
           "partials": 0,
-          "pending": 1,
-          "staked": 0,
+          "pending": 0,
+          "staked": 25,
           "returned": 0,
-          "profit": 0,
-          "winRate": null,
-          "roi": null,
+          "profit": -25,
+          "winRate": 0,
+          "roi": -1,
           "breakEven": 0.5774,
-          "legHitRate": null
+          "legHitRate": 0.5
         }
       },
       "totalsByTrack": {
         "main": {
           "picks": {
             "count": 10,
-            "wins": 0,
-            "losses": 0,
+            "wins": 6,
+            "losses": 3,
             "pushes": 0,
-            "voids": 0,
+            "voids": 1,
             "partials": 0,
-            "pending": 10,
-            "staked": 0,
-            "returned": 0,
-            "profit": 0,
-            "winRate": null,
-            "roi": null,
+            "pending": 0,
+            "staked": 225,
+            "returned": 255.7,
+            "profit": 30.7,
+            "winRate": 0.6667,
+            "roi": 0.1364,
             "breakEven": 0.5844
           },
           "parlays": {
             "count": 1,
             "wins": 0,
-            "losses": 0,
+            "losses": 1,
             "pushes": 0,
             "voids": 0,
             "partials": 0,
-            "pending": 1,
-            "staked": 0,
+            "pending": 0,
+            "staked": 25,
             "returned": 0,
-            "profit": 0,
-            "winRate": null,
-            "roi": null,
+            "profit": -25,
+            "winRate": 0,
+            "roi": -1,
             "breakEven": 0.5774,
-            "legHitRate": null
+            "legHitRate": 0.5
           }
         }
       }
