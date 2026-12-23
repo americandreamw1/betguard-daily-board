@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T06:55:35.214Z",
+  "generatedAt": "2026-12-23T07:00:41.726Z",
   "stakes": {
     "pick": 25,
     "parlay": 25
@@ -11695,6 +11695,158 @@
             "roi": -1,
             "breakEven": 0.5774,
             "legHitRate": 0.5
+          }
+        }
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "date": "2026-12-23",
+      "backfilled": false,
+      "source": "feed",
+      "rulesVersion": "v1",
+      "hr80RulesVersion": "hr80-2026-12-14",
+      "board": {
+        "file": "boards/2026-12-23.json",
+        "generatedAt": "2026-12-23T07:00:37Z"
+      },
+      "loggedAt": "2026-12-23T07:00:41.715Z",
+      "gradedAt": null,
+      "status": "pending",
+      "picks": [
+        {
+          "id": "2026-12-23-h01",
+          "kind": "pick",
+          "track": "hr80",
+          "date": "2026-12-23",
+          "rank": 1,
+          "player": "Desmond Bane",
+          "team": "ORL",
+          "opp": "CHA",
+          "game": "CHA @ ORL",
+          "stat": "PTS",
+          "market": "Points",
+          "side": "More",
+          "line": 14.5,
+          "lineSource": "sportsbook:DraftKings",
+          "oddsType": "alt",
+          "odds": -308,
+          "oddsAssumed": false,
+          "oddsNote": "payout 1.3246753247x stated on the board entry",
+          "breakEven": 0.7549,
+          "rating": 8,
+          "hitPct": 82,
+          "risk": "Low-medium: two sub-15 games in last 20 (7 and 12 pts); blowout could trim minutes",
+          "backfilled": false,
+          "source": "feed",
+          "rulesVersion": "hr80-2026-12-14",
+          "result": "pending",
+          "actual": null,
+          "minutes": null,
+          "note": null,
+          "unitProfit": null,
+          "stake": 25,
+          "profit": null
+        },
+        {
+          "id": "2026-12-23-h02",
+          "kind": "pick",
+          "track": "hr80",
+          "date": "2026-12-23",
+          "rank": 2,
+          "player": "Karl-Anthony Towns",
+          "team": "NY",
+          "opp": "UTAH",
+          "game": "UTAH @ NY",
+          "stat": "REB",
+          "market": "Rebounds",
+          "side": "More",
+          "line": 9.5,
+          "lineSource": "sportsbook:DraftKings",
+          "oddsType": "alt",
+          "odds": -523,
+          "oddsAssumed": false,
+          "oddsNote": "payout 1.1912045889x stated on the board entry",
+          "breakEven": 0.8395,
+          "rating": 9,
+          "hitPct": 89,
+          "risk": "Low: foul trouble or a blowout could cut minutes; Brunson questionable (wrist) may shift usage",
+          "backfilled": false,
+          "source": "feed",
+          "rulesVersion": "hr80-2026-12-14",
+          "result": "pending",
+          "actual": null,
+          "minutes": null,
+          "note": null,
+          "unitProfit": null,
+          "stake": 25,
+          "profit": null
+        }
+      ],
+      "parlays": [],
+      "totals": {
+        "picks": {
+          "count": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "voids": 0,
+          "partials": 0,
+          "pending": 0,
+          "staked": 0,
+          "returned": 0,
+          "profit": 0,
+          "winRate": null,
+          "roi": null,
+          "breakEven": null
+        },
+        "parlays": {
+          "count": 0,
+          "wins": 0,
+          "losses": 0,
+          "pushes": 0,
+          "voids": 0,
+          "partials": 0,
+          "pending": 0,
+          "staked": 0,
+          "returned": 0,
+          "profit": 0,
+          "winRate": null,
+          "roi": null,
+          "breakEven": null
+        }
+      },
+      "totalsByTrack": {
+        "hr80": {
+          "picks": {
+            "count": 2,
+            "wins": 0,
+            "losses": 0,
+            "pushes": 0,
+            "voids": 0,
+            "partials": 0,
+            "pending": 2,
+            "staked": 0,
+            "returned": 0,
+            "profit": 0,
+            "winRate": null,
+            "roi": null,
+            "breakEven": 0.7972
+          },
+          "parlays": {
+            "count": 0,
+            "wins": 0,
+            "losses": 0,
+            "pushes": 0,
+            "voids": 0,
+            "partials": 0,
+            "pending": 0,
+            "staked": 0,
+            "returned": 0,
+            "profit": 0,
+            "winRate": null,
+            "roi": null,
+            "breakEven": null
           }
         }
       }
