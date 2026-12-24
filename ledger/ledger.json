@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T07:00:41.726Z",
+  "generatedAt": "2026-12-24T06:49:27.956Z",
   "stakes": {
     "pick": 25,
     "parlay": 25
@@ -11711,8 +11711,8 @@
         "generatedAt": "2026-12-23T07:00:37Z"
       },
       "loggedAt": "2026-12-23T07:00:41.715Z",
-      "gradedAt": null,
-      "status": "pending",
+      "gradedAt": "2026-12-24T06:49:27.945Z",
+      "status": "graded",
       "picks": [
         {
           "id": "2026-12-23-h01",
@@ -11740,13 +11740,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "hr80-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 28,
+          "minutes": 39,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.3247,
           "stake": 25,
-          "profit": null
+          "profit": 8.12,
+          "box": {
+            "pts": 28,
+            "reb": 3,
+            "ast": 4,
+            "stl": 0,
+            "blk": 0,
+            "to": 3,
+            "fg3m": 4
+          },
+          "espnEvent": "401910173"
         },
         {
           "id": "2026-12-23-h02",
@@ -11774,13 +11784,23 @@
           "backfilled": false,
           "source": "feed",
           "rulesVersion": "hr80-2026-12-14",
-          "result": "pending",
-          "actual": null,
-          "minutes": null,
+          "result": "win",
+          "actual": 15,
+          "minutes": 38,
           "note": null,
-          "unitProfit": null,
+          "unitProfit": 0.1912,
           "stake": 25,
-          "profit": null
+          "profit": 4.78,
+          "box": {
+            "pts": 22,
+            "reb": 15,
+            "ast": 3,
+            "stl": 2,
+            "blk": 2,
+            "to": 2,
+            "fg3m": 0
+          },
+          "espnEvent": "401910178"
         }
       ],
       "parlays": [],
@@ -11820,17 +11840,17 @@
         "hr80": {
           "picks": {
             "count": 2,
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
             "pushes": 0,
             "voids": 0,
             "partials": 0,
-            "pending": 2,
-            "staked": 0,
-            "returned": 0,
-            "profit": 0,
-            "winRate": null,
-            "roi": null,
+            "pending": 0,
+            "staked": 50,
+            "returned": 62.9,
+            "profit": 12.9,
+            "winRate": 1,
+            "roi": 0.258,
             "breakEven": 0.7972
           },
           "parlays": {
