@@ -10,8 +10,8 @@
     "generatedAt": "2026-12-25T06:51:12.838Z"
   },
   "loggedAt": "2026-12-25T06:51:14.705Z",
-  "gradedAt": null,
-  "status": "pending",
+  "gradedAt": "2026-12-26T06:49:27.527Z",
+  "status": "graded",
   "picks": [
     {
       "id": "2026-12-25-h01",
@@ -39,13 +39,23 @@
       "backfilled": false,
       "source": "feed",
       "rulesVersion": "hr80-2026-12-14",
-      "result": "pending",
-      "actual": null,
-      "minutes": null,
+      "result": "win",
+      "actual": 11,
+      "minutes": 35,
       "note": null,
-      "unitProfit": null,
+      "unitProfit": 0.2326,
       "stake": 25,
-      "profit": null
+      "profit": 5.82,
+      "box": {
+        "pts": 15,
+        "reb": 11,
+        "ast": 2,
+        "stl": 2,
+        "blk": 0,
+        "to": 1,
+        "fg3m": 1
+      },
+      "espnEvent": "401909097"
     },
     {
       "id": "2026-12-25-h02",
@@ -73,13 +83,23 @@
       "backfilled": false,
       "source": "feed",
       "rulesVersion": "hr80-2026-12-14",
-      "result": "pending",
-      "actual": null,
-      "minutes": null,
+      "result": "loss",
+      "actual": 4,
+      "minutes": 35,
       "note": null,
-      "unitProfit": null,
+      "unitProfit": -1,
       "stake": 25,
-      "profit": null
+      "profit": -25,
+      "box": {
+        "pts": 4,
+        "reb": 3,
+        "ast": 7,
+        "stl": 2,
+        "blk": 1,
+        "to": 5,
+        "fg3m": 1
+      },
+      "espnEvent": "401909097"
     }
   ],
   "parlays": [],
@@ -119,17 +139,17 @@
     "hr80": {
       "picks": {
         "count": 2,
-        "wins": 0,
-        "losses": 0,
+        "wins": 1,
+        "losses": 1,
         "pushes": 0,
         "voids": 0,
         "partials": 0,
-        "pending": 2,
-        "staked": 0,
-        "returned": 0,
-        "profit": 0,
-        "winRate": null,
-        "roi": null,
+        "pending": 0,
+        "staked": 50,
+        "returned": 30.82,
+        "profit": -19.18,
+        "winRate": 0.5,
+        "roi": -0.3836,
         "breakEven": 0.7926
       },
       "parlays": {
